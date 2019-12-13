@@ -23,7 +23,8 @@
   * ePSXe-Lin
   * ePSXe-Win
 
-## 3. Other, bonus-content
+## 3. Other
+###### Bonus-content
 ### Links
 ### Game Franchises
 ### Reviews. Games-native
