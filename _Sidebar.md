@@ -26,7 +26,6 @@
   * ePSXe-Win (ePSXe-Win + WINE)
 
 ## 3. Other, bonus-content
-### Reviews
-* Games-native
-  * 2017 [Wonder Boy: The Dragon's Trap](2017_WB)
+### Reviews. Games-native
+2017 [Wonder Boy: The Dragon's Trap](2017_WB)
 * Game Franchises
