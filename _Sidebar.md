@@ -1,4 +1,4 @@
-###### Slackware and
+###### Slackware and RetroGaming
 * Gamepad-tool: AntiMicro
 * Front-end: EmulationStation
 * Multi-System, Mednafen
