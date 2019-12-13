@@ -6,6 +6,7 @@
 
 ## libRETRO
 * RetroArch
+* Input
 
 ## Emulators
 * Arcade: MAME
