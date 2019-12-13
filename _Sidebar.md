@@ -4,7 +4,7 @@
 * Multi-System, Mednafen
 * RetroAchievements
 
-|------------------------------------------------|
+|-----------------------------------------------|
 ## 1. libRETRO
 * RetroArch
 * Input
