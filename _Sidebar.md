@@ -27,6 +27,6 @@
 ## 3. Other, bonus-content
 ### Game Franchises
 ### Reviews. Games-native
-2014 Shovel Knight
-2015 Super Cyborg
-2017 [WB: The Dragon's Trap](2017_WB)
+* 2014 Shovel Knight
+* 2015 Super Cyborg
+* 2017 [WB: The Dragon's Trap](2017_WB)
