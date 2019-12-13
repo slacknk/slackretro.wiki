@@ -1,4 +1,4 @@
-* Gamepad-tool: AntiMicro
+* Gamepad: AntiMicro
 * Front-end: EmulationStation
 * Multi-System, Mednafen
 * RetroAchievements
