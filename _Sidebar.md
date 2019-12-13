@@ -29,4 +29,4 @@
 ### Reviews. Games-native
 * 2014 Shovel Knight
 * 2015 Super Cyborg
-* 2017 [WB: The Dragon's Trap](2017_WB)
+* 2017 [Wonder Boy](2017_WB)
