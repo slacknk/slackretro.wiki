@@ -3,7 +3,7 @@
 * Front-end: EmulationStation
 * Multi-System: Mednafen
 
-## libRETRO-RetroArch
+## libRETRO
 * RetroArch
 
 ## Emulators
