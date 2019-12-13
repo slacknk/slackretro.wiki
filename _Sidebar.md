@@ -1,7 +1,7 @@
 # FAQ
 * Gamepad-tool: AntiMicro
 * Front-end: EmulationStation
-* Multi-System: Mednafen
+* Multi-System, Mednafen
 * RetroAchievements
 
 ## 1. libRETRO
@@ -9,6 +9,7 @@
 * Input
 
 ## 2. Emulators
+
 * Arcade: MAME
 * DOS: ScummVM
 * SNES: Snes9x
