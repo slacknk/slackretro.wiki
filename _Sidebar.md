@@ -4,11 +4,11 @@
 * Multi-System: Mednafen
 * RetroAchievements
 
-## libRETRO
+## 1. libRETRO
 * RetroArch
 * Input
 
-## Emulators
+## 2. Emulators
 * Arcade: MAME
 * DOS: ScummVM
 * SNES: Snes9x
@@ -24,7 +24,7 @@
   * ePSXe-Lin
   * ePSXe-Win (ePSXe-Win + WINE)
 
-## Other, bonus-content
+## 3. Other, bonus-content
 ### Reviews
 * Games-native
   * 2017 [Wonder Boy: The Dragon's Trap](2017_WB)
