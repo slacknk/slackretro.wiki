@@ -1,5 +1,5 @@
 # FAQ
-* Gamepad-tool:AntiMicro
+* Gamepad-tool: AntiMicro
 * Front-end: EmulationStation
 * Multi-System: Mednafen
 * RetroAchievements
