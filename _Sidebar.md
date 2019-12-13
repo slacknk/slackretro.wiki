@@ -5,8 +5,8 @@
 * RetroAchievements
 
 ## 1. libRETRO
-RetroArch
-Input
+* RetroArch
+* Input
 
 ## 2. Emulators
 * Arcade: MAME
