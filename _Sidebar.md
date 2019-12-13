@@ -1,12 +1,14 @@
 # FAQ
 * Gamepad-tool:AntiMicro
 * Front-end: EmulationStation
+* Multi-System: Mednafen
 
 ## libRETRO-RetroArch
 * RetroArch
 
 ## Emulators
 * Arcade: MAME
+* DOS: ScummVM
 * SNES: Snes9x
 
 * GBA: mGBA
