@@ -23,7 +23,7 @@ Input
   * Gens-GS
 * PS1: PCSX-R
   * ePSXe-Lin
-  * ePSXe-Win (ePSXe-Win + WINE)
+  * ePSXe-Win
 
 ## 3. Other, bonus-content
 ### Game Franchises
