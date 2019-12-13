@@ -1,4 +1,4 @@
-###### FAQ
+###### Slackware and
 * Gamepad-tool: AntiMicro
 * Front-end: EmulationStation
 * Multi-System, Mednafen
