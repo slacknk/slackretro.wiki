@@ -1,7 +1,9 @@
-![](https://raw.githubusercontent.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/master/matefaenza/apps/48/smc.png)
-![](https://github.com/RetroPie/EmulationStation/blob/master/resources/cartridge.svg)
-![](https://camo.githubusercontent.com/6e536f22f11fb369c570e825bc6cdf27b2f6a1ca/68747470733a2f2f646f63732e6c6962726574726f2e636f6d2f696d6167652f6272616e64696e672f696e76616465722e706e67)
-
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/preferences-desktop-gaming.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/fceux.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/zsnes.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/smc.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/gens-gs.svg)
 
 ## Recommend
 Console       |Libretro                                                             |Other Emulators
@@ -17,3 +19,6 @@ Console       |Libretro                                                         
 
 * Gamepad-tool: [antimicro](https://github.com/AntiMicro/antimicro)
 * Graphical Front-End: [RetroArch](https://www.retroarch.com/), [EmulationStation](https://emulationstation.org/), [Mednaffe](https://github.com/AmatCoder/mednaffe)
+
+![](https://github.com/RetroPie/EmulationStation/blob/master/resources/cartridge.svg)
+![](https://camo.githubusercontent.com/6e536f22f11fb369c570e825bc6cdf27b2f6a1ca/68747470733a2f2f646f63732e6c6962726574726f2e636f6d2f696d6167652f6272616e64696e672f696e76616465722e706e67)
