@@ -27,4 +27,4 @@
 ## 3. Other, bonus-content
 ### Game Franchises
 ### Reviews. Games-native
-2017 [Wonder Boy: The Dragon's Trap](2017_WB)
+2017 [WB: The Dragon's Trap](2017_WB)
