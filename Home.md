@@ -5,6 +5,10 @@
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/smc.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/gens-gs.svg)
 
+![](https://github.com/OrancheloTeam/oranchelo-icon-theme/blob/master/Oranchelo/apps/scalable/zsnes.svg)
+
+
+
 ## Recommend
 Console       |Libretro                                                             |Other Emulators
 :---:         |:---:                                                                |:---: 
