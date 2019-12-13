@@ -8,18 +8,14 @@
 * Arcade: MAME
 * SNES: Snes9x
 
-* GBA:
-  * mGBA
+* GBA: mGBA
   * vba-m
-* NES:
-  * puNES
+* NES: puNES
   * Nestopia-UE
   * FCEU-X
-* SMD:
-  * Kega-Fusion
+* SMD: Kega-Fusion
   * Gens-GS
-* PS1:
-  * PCSX-R
+* PS1: PCSX-R
   * ePSXe-Lin
   * ePSXe-Win (ePSXe-Win + WINE)
 
