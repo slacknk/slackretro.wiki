@@ -1,8 +1,8 @@
-# FAQ | Multi-System
+# FAQ
 * Gamepad-tool:AntiMicro
 * Front-end: EmulationStation
 * Multi-System: Mednafen
-* Achievements: RetroAchievements
+* RetroAchievements
 
 ## libRETRO
 * RetroArch
