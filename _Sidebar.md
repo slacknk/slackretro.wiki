@@ -10,5 +10,5 @@
 
 ## Other, bonus-content
 ### Reviews
-###### Games-native
-###### Game Franchises
+* Games-native
+* Game Franchises
