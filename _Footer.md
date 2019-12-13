@@ -1,0 +1,1 @@
+[Collection of Packages for Slackware-stable](https://github.com/slacknk/slackretro)
