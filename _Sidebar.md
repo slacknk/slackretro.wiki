@@ -1,10 +1,11 @@
 # FAQ
-* AntiMicro
-* Front-end
-  * RetroArch
-  * EmulationStation
+* Gamepad-tool:AntiMicro
+* Front-end: EmulationStation
 
-##### Emulators
+## libRETRO-RetroArch
+* RetroArch
+
+## Emulators
 * Arcade: MAME
 * SNES: Snes9x
 
