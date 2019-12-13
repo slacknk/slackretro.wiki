@@ -1,10 +1,10 @@
 ###### _**Slackware and RetroGaming**_
-|----------------------------------------------|
 * Gamepad-tool: AntiMicro
 * Front-end: EmulationStation
 * Multi-System, Mednafen
 * RetroAchievements
 
+|----------------------------------------------|
 ## 1. libRETRO
 * RetroArch
 * Input
