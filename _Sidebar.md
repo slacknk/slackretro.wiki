@@ -13,13 +13,13 @@
 * Arcade: MAME
 * DOS: ScummVM
 * SNES: Snes9x
+* SMD: Kega-Fusion
+  * Gens-GS
 * GBA: mGBA
   * vba-m
 * NES: puNES
   * Nestopia-UE
   * FCEU-X
-* SMD: Kega-Fusion
-  * Gens-GS
 * PS1: PCSX-R
   * ePSXe-Lin
   * ePSXe-Win
