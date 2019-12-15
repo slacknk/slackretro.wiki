@@ -29,6 +29,8 @@
 ### [Icons](0031-icons)
 ### Links
 ### Game Franchises
+### Reviews. Retro
+* 1995 Tales of Phantasia
 ### Reviews. Games-native
 * 2014 Shovel Knight
 * 2015 Super Cyborg
