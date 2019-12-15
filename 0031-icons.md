@@ -18,9 +18,6 @@
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
-![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
-![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
-![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/openarena.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/0ad.svg)
@@ -32,9 +29,6 @@
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/teeworlds.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/amnesia-dark-decent.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/xonotic.svg)
-![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam.svg)
-![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/angry-birds.svg)
-![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_80.svg)
 
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/openarena.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/0ad.png)
@@ -46,7 +40,6 @@
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/teeworlds.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/amnesia-dark-decent.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/xonotic.png)
-![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/openarena.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/0ad.svg)
@@ -58,10 +51,6 @@
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/teeworlds.svg)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
-![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/steam.svg)
-![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/angry-birds.svg)
-![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/counter-strike.svg)
-![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
 
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/openarena.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/0ad.svg)
@@ -73,6 +62,25 @@
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/amnesia-dark-descent.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/xonotic.svg)
+
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/angry-birds.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_80.svg)
+
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/steam.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/angry-birds.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/counter-strike.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
+
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/steam.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/angry-birds.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/cs-condition-zero.svg)
