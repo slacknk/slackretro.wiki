@@ -63,9 +63,15 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/amnesia-dark-descent.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/xonotic.svg)
 
+
+
+***
+
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+
+
 
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
