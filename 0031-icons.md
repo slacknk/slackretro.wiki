@@ -1,8 +1,10 @@
 ## Linux-icons:
+
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/playonlinux.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/wine.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/wine-winetricks.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/places/48/folder-wine.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/status/48/ibus-keyboard.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/devices/48/keyboard.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/devices/48/input-mouse.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/jockey.png)
@@ -13,6 +15,7 @@
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/wine.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/wine-winetricks.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/places/folder-wine.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/ibus.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/preferences-desktop-keyboard.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/input-mouse.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/jockey.svg)
@@ -26,6 +29,7 @@
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/winetricks.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/winefile.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/gucharmap.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/gucharmap.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/devices/48/input-mouse.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/video-card.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/brasero.svg)
@@ -38,6 +42,7 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/wine.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/wine-winetricks.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/places/48/folder-wine.svg)
+![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/preferences-desktop-keyboard-shortcuts.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/preferences-desktop-keyboard-shortcuts.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/devices/48/input-mouse.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/jockey.svg)
@@ -69,6 +74,9 @@
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pychess.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/tali.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-cardgames.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-arcade.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-simulation.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-sports.svg)
 
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/fceux.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/onboard.svg)
@@ -166,6 +174,9 @@
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/winemine.svg)
 
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/gensgs.svg)
+
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/mame.png)
+
 
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/Darwinia.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/chromium-bsu.svg)
