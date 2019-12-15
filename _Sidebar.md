@@ -26,7 +26,7 @@
 
 ## 3. Other
 ###### Bonus-content
-### Icons
+### [Icons](0031-icons)
 ### Links
 ### Game Franchises
 ### Reviews. Games-native
