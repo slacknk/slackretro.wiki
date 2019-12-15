@@ -57,9 +57,11 @@
 
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/angry-birds.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_80.svg)
+
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/angry-birds.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/counter-strike.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
+
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/angry-birds.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/cs-condition-zero.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/antimicro.svg)
