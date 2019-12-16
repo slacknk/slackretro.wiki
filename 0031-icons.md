@@ -1,18 +1,21 @@
 ## Emulator-icons:
 
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/visualboyadvance.svg)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/pcsx-icon.svg)
-![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/ppsspp.svg)
-
-
-![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx-icon.svg)
-![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx2.svg)
-
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/pcsx-icon.svg)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/pcsx2.svg)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mame.svg)
-![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/mame.png)
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mess.svg)
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/lutris.svg)
+
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/ppsspp.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/gens-gs.svg)
+
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx-icon.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx2.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/gensgs.svg)
+
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/apps/48/mame.png)
 
 
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/categories/48/applications-games.png)
