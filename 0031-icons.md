@@ -1,23 +1,33 @@
 ## GamePad-logo
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/categories/48/applications-games.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
-![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-games.svg)
+![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
 
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/DeSmuME.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/fceux.svg)
-![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/devices/input-gaming.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx-icon.svg)
+![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
 
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/preferences-desktop-gaming.svg)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/zsnes.png)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/zsnes.svg)
+
+![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/antimicro.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/lutris.svg)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/snes9x.svg)
+
+![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/zsnes.svg)
+![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/zsnes.svg)
 
 ## Retro-label
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/preferences-desktop-gaming.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/retroarch.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/dosbox.svg)
-![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/preferences-desktop-gaming.svg)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/applications-games.svg)
 
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/retropie.svg)
