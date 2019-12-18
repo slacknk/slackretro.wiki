@@ -82,6 +82,7 @@
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/applications-games.svg)
 
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/retropie.svg)
+![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/mimetypes/mime-gamerom.png)
 ***
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/mupen64plus-qt.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/worms.svg)
