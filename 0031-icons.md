@@ -1,6 +1,12 @@
 ## Emulator-icons:
 * nes / dos /visualboy /
 
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/dosbox.png)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/dolphin-emu.png)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/zsnes.png)
+
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/dosbox.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/desmume.svg)
