@@ -27,6 +27,7 @@
 ## 3. Other
 ###### Bonus-content
 ### [Icons](0031-icons)
+* [Emulator icons](0031_1-Emulator-icons)
 ### Links
 ### Game Franchises
 ### Reviews. Retro
