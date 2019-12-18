@@ -26,6 +26,13 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/flare.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/octopi_yellow.svg)
 
+![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/play-store.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/google-play.svg)
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/google-play.svg)
+![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/chrome-store.svg)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/web/web-google.png)
+
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/software-store.png)
 
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/WorldOfGoo.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_22000.svg)
@@ -37,11 +44,6 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/braid.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/braid.svg)
 
-
-![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/play-store.svg)
-![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/google-play.svg)
-![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/google-play.svg)
-![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/chrome-store.svg)
 
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/zaz.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/zaz.svg)
@@ -61,6 +63,7 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/fading-hearts.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/32x32/categories/application-community.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/emblems/emblem-favorite.svg)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/emblems/emblem-favorite.png)
 
 
 ***
