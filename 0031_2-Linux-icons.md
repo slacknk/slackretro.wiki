@@ -1,5 +1,5 @@
 ## Linux-icons:
-![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/wine-help.png)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/web/web-microsoft.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/wine.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/winecfg.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/preferences-desktop-keyboard-shortcuts.png)
