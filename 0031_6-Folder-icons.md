@@ -1,6 +1,7 @@
-
-
 ## Folder-icons
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/wine-folder.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/sparkleshare.png)
+
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/places/folder-blue-wine.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/places/folder-blue-games.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/places/folder-blue-steam.svg)
