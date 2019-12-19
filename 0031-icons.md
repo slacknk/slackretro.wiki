@@ -78,6 +78,7 @@
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/google-play.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/chrome-store.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/web/web-google.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/web/web-google-play.png)
 
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/software-store.png)
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/apps/software-store.svg)
@@ -100,6 +101,7 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/grooveshark.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/grooveshark.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/unity-editor-icon.svg)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/web/web-grooveshark.png)
 
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_40800.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_41070.svg)
@@ -107,6 +109,8 @@
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_219150.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/kpat.svg)
 
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/serious-sam3-bfe.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/fez.png)
 
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/mimetypes/scalable/application-x-love-game.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/fading-hearts.svg)
