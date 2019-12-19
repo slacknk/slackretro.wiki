@@ -1,4 +1,15 @@
 ## GNOME-icons:
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/onboard.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/mahjongg.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gnomines.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/sudoku.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/chess.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/chess.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gnome-tali.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/aisleriot.png)
+
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/gnome-mahjongg.png)
