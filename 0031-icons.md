@@ -5,6 +5,7 @@
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-games.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-gaming.svg)
 
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/gnome-games.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/DeSmuME.svg)
@@ -12,6 +13,7 @@
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/devices/input-gaming.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx-icon.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-x-gba-rom.svg)
 
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/visualboyadvance.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
