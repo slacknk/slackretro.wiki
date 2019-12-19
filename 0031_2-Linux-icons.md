@@ -1,4 +1,7 @@
 ## Linux-icons:
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/apps/preferences-desktop-keyboard.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-mouse.svg)
+
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/web/web-microsoft.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/wine.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/winecfg.png)
