@@ -1,9 +1,13 @@
 ## Emulator-icons:
 * nes / dos /visualboy /
 
-![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-gaming.svg)
-![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-vnd.nintendo.snes.rom.svg)
-![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-x-gba-rom.svg)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/dosbox.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/ds-emulator.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/dolphin-emu.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/zsnes.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gba.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gensgs.png)
 
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/dosbox.png)
@@ -85,3 +89,7 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-gaming.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-vnd.nintendo.snes.rom.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-x-gba-rom.svg)
