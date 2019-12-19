@@ -2,7 +2,10 @@
 ![](https://retroachievements.github.io/assets/images/retroachievements-logo-large.png)
 
 Попался вот такой проект [RetroAchievements.org](http://retroachievements.org/) по старым консольным играм.
-* [What is RetroAchievements.org?](http://retroachievements.org/faq.php)
+* [What is RetroAchievements.org?](http://retroachievements.org/faq.php) ![](http://i.retroachievements.org/Badge/00199.png)
+![](http://i.retroachievements.org/Badge/60799.png)
+![](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Badge/62775.png)
+![](https://user-images.githubusercontent.com/8508804/37221162-b9d7a802-23a7-11e8-9b69-3e91594c1ba4.png)
 
 По сути он представляет собой сбор awarded achievements / "ачив'ок" / достижений, что-то подобное есть в Steam и у|в PS[-Network] (возможно и у других приставок нового поколения). Огорчило то что в Загрузках предлагается ряд эмуляторов: [Use our modified emulators and you will be awarded achievements as you play!](http://retroachievements.org/download.php), но все они в основном for Windows.
 
