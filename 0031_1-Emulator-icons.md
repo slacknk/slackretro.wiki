@@ -4,9 +4,11 @@
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/dosbox.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/ds-emulator.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/dolphin-emu.png)
-![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/zsnes.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gba.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/zsnes.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gensgs.png)
 
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
@@ -15,6 +17,7 @@
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/dolphin-emu.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/zsnes.png)
 
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/zsnes.svg)
