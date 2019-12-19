@@ -10,6 +10,7 @@
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-gaming.svg)
 ![](https://github.com/tonylambiris/boston-icons/blob/master/48x48/apps/snes9x.svg)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gba.png)
+![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/categories/48/applications-games.png)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-gameboy.png)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/gnome-games.svg)
