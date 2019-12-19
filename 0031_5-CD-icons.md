@@ -1,4 +1,8 @@
 ## CD-icons:
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/devices/drive-optical.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/acetoneiso.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/disk-burner.png)
+
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/drive-optical.svg)
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/media-optical.svg)
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/apps/disk-burner.svg)
