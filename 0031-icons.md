@@ -1,35 +1,46 @@
 ## GamePad-logo
+![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-lutris.png)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/applications-games.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/categories/48/applications-games.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-games.svg)
+![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/applications-games.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-gaming.svg)
+![](https://github.com/tonylambiris/boston-icons/blob/master/48x48/apps/snes9x.svg)
 
+![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-gameboy.png)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/gnome-games.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/DeSmuME.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/fceux.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/devices/input-gaming.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx-icon.svg)
+![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/antimicro.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-x-gba-rom.svg)
 
+![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-snes.png)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/visualboyadvance.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/preferences-desktop-gaming.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/zsnes.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/zsnes.svg)
+![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nestopia.svg)
 
+![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/devices/device-gamepad.png)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mame.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/antimicro.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/lutris.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/snes9x.svg)
+![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/lutris.svg)
 
+![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-ppsspp.png)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mess.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/zsnes.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/zsnes.svg)
+
 
 ## Retro-label
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/preferences-desktop-gaming.svg)
@@ -40,6 +51,8 @@
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/retropie.svg)
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/mimetypes/mime-gamerom.png)
 ***
+![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/m64py.svg)
+
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/mupen64plus-qt.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/worms.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/winemine.svg)
