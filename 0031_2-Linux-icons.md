@@ -1,6 +1,15 @@
 ## Linux-icons:
-![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/apps/preferences-desktop-keyboard.svg)
-![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-mouse.svg)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/playonlinux.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/wine.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/winetricks.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/devices/input-keyboard.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/preferences-desktop-keyboard-shortcuts.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/devices/input-mouse.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/jockey.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/octopi.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/virtualbox.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/places/distributor-logo-android.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
 
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/web/web-microsoft.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/wine.png)
@@ -80,3 +89,6 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/virtualbox.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/android-studio.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/categories/48/applications-games.svg)
+
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/apps/preferences-desktop-keyboard.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-mouse.svg)
