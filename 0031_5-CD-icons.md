@@ -1,4 +1,9 @@
 ## CD-icons:
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/drive-optical.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/media-optical.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/apps/disk-burner.svg)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/actions/media-optical-video-new.svg)
+
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/devices/drive-optical.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/mimetypes/application-x-cd-image.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/disk-burner.png)
