@@ -63,6 +63,8 @@
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/web/web-google.png)
 
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/software-store.png)
+![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/apps/software-store.svg)
+
 
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/WorldOfGoo.svg)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/steam_icon_22000.svg)
