@@ -1,5 +1,4 @@
 ![](https://github.com/RetroPie/EmulationStation/blob/master/resources/cartridge.svg)
-
 Welcome to the slackretro.wiki !
 
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/lutris.svg)
