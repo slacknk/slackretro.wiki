@@ -6,6 +6,7 @@
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/categories/applications-games.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/zsnes.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-gaming.svg)
 ![](https://github.com/linuxmint/mint-y-icons/blob/master/usr/share/icons/Mint-Y/devices/48/input-gaming.png)
@@ -20,6 +21,7 @@
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/fceux.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/devices/input-gaming.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/pcsx-icon.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/antimicro.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-x-gba-rom.svg)
 
