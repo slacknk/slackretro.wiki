@@ -1,4 +1,12 @@
 ## CD-icons:
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/furiusisomount.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/devices/48/cdwriter_unmount.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/devices/48/media-cdrom-audio.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/mimetypes/48/application-x-cd-image.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/brasero.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/acetoneiso.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/isomaster.svg)
+
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/devices/drive-optical.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/acetoneiso.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/disk-burner.png)
