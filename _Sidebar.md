@@ -33,7 +33,7 @@
 * [GNOME-icons](0031_4-GNOME-icons)
 * [CD-icons](0031_5-CD-icons)
 * [Folder-icons](0031_6-Folder-icons)
-### Links
+### [Links](0032-links)
 ### Game Franchises
 ### Reviews. Retro
 * 1995 Tales of Phantasia
