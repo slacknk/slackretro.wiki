@@ -1,4 +1,17 @@
 ## GNOME-icons:
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/categories/48/applications-games.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/onboard.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/mahjongg.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/gnomine.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/gnome-glines.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/gnome-sudoku.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/chess.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/chess.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/gnome-aisleriot.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/bygfoot.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/8-ball-pool.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/places/48/start-here.svg)
+
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/onboard.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/mahjongg.png)
