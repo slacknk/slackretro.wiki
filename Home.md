@@ -1,9 +1,9 @@
 #### Welcome to the ` slackretro.wiki ` !
 
-![](https://github.com/RetroPie/EmulationStation/blob/master/resources/cartridge.svg) ![](https://github.com/0ldsk00l/nestopia/blob/master/icons/128/nestopia.png)
+![RetroPie](https://github.com/RetroPie/EmulationStation/blob/master/resources/cartridge.svg) ![nestopia](https://github.com/0ldsk00l/nestopia/blob/master/icons/128/nestopia.png)
 
-![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/lutris.svg)
-![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/distributor-logo-slackware.svg)
-![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nestopia.svg)
-![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/antimicro.svg)
-![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/applications-games.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/lutris.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/distributor-logo-slackware.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nestopia.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/antimicro.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/applications-games.svg)
