@@ -1,4 +1,7 @@
 ## Folder-icons
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/places/48/folder-wine.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/places/48/folder-sparkleshare.svg)
+
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/wine-folder.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/sparkleshare.png)
 
