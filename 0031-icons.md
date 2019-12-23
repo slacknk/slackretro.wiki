@@ -28,7 +28,7 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nestopia.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/preferences-desktop-gaming.svg)
-![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/zsnes.png)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/antimicro.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/zsnes.svg)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/devices/device-gamepad.png)
@@ -36,7 +36,7 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/antimicro.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/fceux.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/lutris.svg)
-![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/zsnes.png)
 ![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/snes9x.svg)
 
 
@@ -45,6 +45,7 @@
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/zsnes.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/lutris.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/zsnes.svg)
+![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
 
 ## Retro-label
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
