@@ -1,6 +1,16 @@
 ## Emulator-icons:
 * nes / dos /visualboy /
 
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/categories/48/applications-games.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/dosbox.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/DeSmuME.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/scummvm.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/dolphin-emu.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/vbam.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/vbam.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/zsnes.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/antimicro.svg)
+
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/dosbox.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/ds-emulator.png)
