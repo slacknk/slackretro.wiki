@@ -1,1 +1,1 @@
-[Exit] [Collection of Packages for Slackware-stable](https://github.com/slacknk/slackretro) | [Main Wiki-page](https://github.com/slacknk/slackretro/wiki)
+[Exit] [Collection of Packages for Slackware-stable](https://github.com/slacknk/slackretro) | [Go Back] [Main Wiki-page](https://github.com/slacknk/slackretro/wiki)
