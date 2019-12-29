@@ -3,9 +3,9 @@
 
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/categories/48/applications-games.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/dosbox.svg)
-![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/DeSmuME.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/scummvm.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/dolphin-emu.svg)
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/DeSmuME.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/vbam.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/vbam.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/zsnes.svg)
@@ -13,9 +13,9 @@
 
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/dosbox.png)
-![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/ds-emulator.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/dolphin-emu.png)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/ds-emulator.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gba.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/zsnes.png)
@@ -23,7 +23,6 @@
 
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/categories/applications-games.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/dosbox.png)
-![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/mimetypes/48/empty.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/dolphin-emu.png)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
@@ -49,7 +48,7 @@
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/dolphin-emu.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/mgba.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/vbam.svg)
-![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
+![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/snes9x.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/ppsspp.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
