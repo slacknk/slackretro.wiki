@@ -1,4 +1,9 @@
 ## Original-icon
+![](https://github.com/0ldsk00l/nestopia/blob/master/icons/32/nestopia.png)
+![](https://github.com/0ldsk00l/nestopia/blob/master/icons/48/nestopia.png)
+![](https://github.com/0ldsk00l/nestopia/blob/master/icons/64/nestopia.png)
+![](https://github.com/0ldsk00l/nestopia/blob/master/icons/96/nestopia.png)
+
 ![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam32.svg)
 ![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam48.svg)
 ![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam64.svg)
