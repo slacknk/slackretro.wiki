@@ -7,6 +7,7 @@
 ![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam32.svg)
 ![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam48.svg)
 ![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam64.svg)
+![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam96.svg)
 
 ![](https://github.com/snes9xgit/snes9x/blob/448d7e66607533604033bb0235d7aef34ac53abf/gtk/data/snes9x_16x16.png)
 ![](https://github.com/snes9xgit/snes9x/blob/448d7e66607533604033bb0235d7aef34ac53abf/gtk/data/snes9x_24x24.png)
