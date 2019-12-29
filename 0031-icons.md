@@ -1,3 +1,20 @@
+## Original-icon
+![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam32.svg)
+![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam48.svg)
+![](https://github.com/visualboyadvance-m/visualboyadvance-m/blob/master/src/art/vbam64.svg)
+
+![](https://github.com/snes9xgit/snes9x/blob/448d7e66607533604033bb0235d7aef34ac53abf/gtk/data/snes9x_16x16.png)
+![](https://github.com/snes9xgit/snes9x/blob/448d7e66607533604033bb0235d7aef34ac53abf/gtk/data/snes9x_24x24.png)
+![](https://github.com/snes9xgit/snes9x/blob/448d7e66607533604033bb0235d7aef34ac53abf/gtk/data/snes9x_32x32.png)
+![](https://github.com/snes9xgit/snes9x/blob/448d7e66607533604033bb0235d7aef34ac53abf/gtk/data/snes9x.svg)
+
+![](https://github.com/snes9xgit/snes9x/blob/master/gtk/data/snes9x_16x16.png)
+![](https://github.com/snes9xgit/snes9x/blob/master/gtk/data/snes9x_24x24.png)
+![](https://github.com/snes9xgit/snes9x/blob/master/gtk/data/snes9x_32x32.png)
+![](https://github.com/snes9xgit/snes9x/blob/master/gtk/data/snes9x.svg)
+
+
+
 ## GamePad-logo
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-lutris.png)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/applications-games.svg)
