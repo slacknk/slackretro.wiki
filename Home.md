@@ -7,3 +7,5 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nestopia.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/antimicro.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/applications-games.svg)
+
+`#RetroEmulation #RetroGaming #Tutorials`
