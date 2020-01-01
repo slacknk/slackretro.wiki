@@ -1,6 +1,5 @@
 # Ссылки
-Ссылки на прохождения, сейвы, карты, читы
-
+Ссылки на прохождения, сейвы, карты, читы, настройки, описания &etc.
 
 ## Databases
 * [GOG Database](https://www.gogdb.org/) (Пример: [Blasphemous](https://www.gogdb.org/product/2068474256))
@@ -15,3 +14,8 @@
 * [ramix57](https://www.youtube.com/user/ramix5782/about) - частенько проходит редкие jRPG
 * [Raph](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/about) - прохождение игр по написанному сценарию
 * [grisha92 (streams only)](https://www.youtube.com/channel/UCvS__camh-bzNYN3vPtpbng/videos?view=0&sort=dd&shelf_id=0) - попадаются прохождения на 100%, а так же на канале замечено прохождение SMT: Persona 3 [PS2]
+##### YouTube-Настройка и обзор
+* [ETA PRIME](https://www.youtube.com/user/Mretaprime/) - Tutorials, Retro Emulation and Gameplay
+
+# Special Links
+* Настройка цветов на NES: [Обзор AV Famicom с установленным RGB Mod](https://www.youtube.com/watch?v=cXfyGRYB7J4) - YouTube: Oleg Kerman
