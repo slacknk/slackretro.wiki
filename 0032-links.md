@@ -2,6 +2,10 @@
 Ссылки на прохождения, сейвы, карты, читы
 
 
+## Databases
+* [GOG Database](https://www.gogdb.org/) (Пример: [Blasphemous](https://www.gogdb.org/product/2068474256))
+* [Libretro Database](https://db.libretro.com/) (Пример: Franchise - [Persona](https://db.libretro.com/franchise/Persona.html))
+
 ## YouTube
 ##### YouTube-Walkthrough-100%
 * [Kain](https://www.youtube.com/user/Kain999999/about)
