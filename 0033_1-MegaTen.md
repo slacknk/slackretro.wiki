@@ -9,5 +9,6 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
-* [История серии Persona. Часть 0. Megami Tensei I & II, SMT I & If...](https://www.youtube.com/watch?v=vzkL4nQU8bk) [JasonTheBlend]
-* [Ретроспектива серии Shin Megami Tensei: Persona](https://www.youtube.com/playlist?list=PLyuNPZH4smSOvcgrdT31vr3E0Mmgif_dN) [Filinov's Place]
+* [История серии Persona. MegaTen -> SMT -> SMT: If...](https://www.youtube.com/watch?v=vzkL4nQU8bk) [JasonTheBlend]
+* [Ретроспектива серии SMT: Persona](https://www.youtube.com/playlist?list=PLyuNPZH4smSOvcgrdT31vr3E0Mmgif_dN) [Filinov's Place]
+* [ИСТОРИЯ СЕРИИ PERSONA](https://www.youtube.com/watch?v=P_fXbOL0iNI&list=PLGibcvdMMQ7xjQu_mcI7HuQqhe4xNUAGi&index=2&t=0s) [ИГРОЛОГИЯ]
