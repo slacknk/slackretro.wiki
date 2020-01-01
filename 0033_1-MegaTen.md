@@ -3,6 +3,11 @@
 * Shin Megami Tensei 1, 2,  if -> Persona...
 
 ## Kyūyaku Megami Tensei
-NES: ![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)
-![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)
-SNES: ![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)
+NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei)
+[![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
+SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)](https://www.mobygames.com/game/kyyaku-megami-tensei-megami-tensei-i-ii)
+
+## Видео
+* [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
+* [История серии Persona. Часть 0. Megami Tensei I & II, SMT I & If...](https://www.youtube.com/watch?v=vzkL4nQU8bk) [JasonTheBlend]
+* [Ретроспектива серии Shin Megami Tensei: Persona](https://www.youtube.com/playlist?list=PLyuNPZH4smSOvcgrdT31vr3E0Mmgif_dN) [Filinov's Place]
