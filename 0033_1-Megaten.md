@@ -9,7 +9,7 @@
 ### Обзоры
 * [Хроника Megaten и SMT](http://squarefaction.ru/game/digital-devil-story-megami-tensei/articles/19442-megami-tensei-i-shin-megami-tensei-a-chto-eto-takoe) [Square Faction]
 
-## Kyūyaku Megami Tensei
+## DDM/Kyūyaku Megami Tensei
 NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei)
 [![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
 SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)](https://www.mobygames.com/game/kyyaku-megami-tensei-megami-tensei-i-ii)
