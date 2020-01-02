@@ -35,7 +35,7 @@
 * [Folder-icons](0031_6-Folder-icons)
 ### [Links](0032-links)
 ### Game Franchises
-* [MegaTen](0033_1-Megaten)
+* [Megaten](0033_1-Megaten)
 ### Reviews. Retro
 * 1995 Tales of Phantasia
 ### Reviews. Games-native
