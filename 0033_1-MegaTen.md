@@ -7,6 +7,8 @@ NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-m
 [![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
 SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)](https://www.mobygames.com/game/kyyaku-megami-tensei-megami-tensei-i-ii)
 
+* [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
+
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
 * [История серии Persona. MegaTen -> SMT -> SMT: If...](https://www.youtube.com/watch?v=vzkL4nQU8bk) [JasonTheBlend]
