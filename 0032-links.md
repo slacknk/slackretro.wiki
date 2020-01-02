@@ -4,6 +4,7 @@
 * Карты уровней: [VGMaps.com](https://vgmaps.com/) (The Video Game Atlas)
 
 ## Databases
+* [PlayStation DataCenter](https://psxdatacenter.com/) (Пример: [Shin Megami Tensei II [SLPM-86924]](https://psxdatacenter.com/games/J/S/SLPM-86924.html))
 * [GOG Database](https://www.gogdb.org/) (Пример: [Blasphemous](https://www.gogdb.org/product/2068474256))
 * [Libretro Database](https://db.libretro.com/) (Пример: Franchise - [Persona](https://db.libretro.com/franchise/Persona.html))
 
