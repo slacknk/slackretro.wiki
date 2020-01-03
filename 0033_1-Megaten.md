@@ -14,7 +14,9 @@ NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-m
 [![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
 SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)](https://www.mobygames.com/game/kyyaku-megami-tensei-megami-tensei-i-ii)
 
-* [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
+* [NES] Unofficial translation patch [J2E_ROMhacking.net]
+  * [Digital Devil Story: Megami Tensei](http://www.romhacking.net/translations/2287/) [EsperKnight, Stardust Crusaders, Tom]
+* Бестиарий: [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
 * Карты: [DDM: MT-1](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs) [GameFAQs]
 * Прохождение: Видео: 
   * [NES] [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PLdP6c6zU41TOBQ0iP0HEVIN1bMsLEu4kP) [raph]
