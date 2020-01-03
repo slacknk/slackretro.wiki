@@ -16,10 +16,13 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 
 * [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
 * Карты: [DDM: MT-1](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs) [GameFAQs]
-* Прохождение: Видео: Kyuuyaku Megami Tensei:
-  * [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PL6BLLBh7--iYyPjS4gO99h8azlezuFJkN), [Megami Tensei II](https://www.youtube.com/playlist?list=PL6BLLBh7--iY9r2XGLTwTtydfHBwq-AG5) [ramix]
+* Прохождение: Видео: 
+  * [NES] [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PLdP6c6zU41TOBQ0iP0HEVIN1bMsLEu4kP) [raph]
+  * [SNES] Kyuuyaku Megami Tensei: [DDM: MT-I](https://www.youtube.com/playlist?list=PL6BLLBh7--iYyPjS4gO99h8azlezuFJkN) + [MT-II](https://www.youtube.com/playlist?list=PL6BLLBh7--iY9r2XGLTwTtydfHBwq-AG5) [ramix]
 
-[![](https://i.ytimg.com/vi/ygJbEuymuOU/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDak5daXkNuwKbGKO1y5ASo-xoZbQ) ![](https://i.ytimg.com/vi/3d_KUEbN4DM/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdre-e38qzsigzz8TQIx6F6_hM0g)](https://www.youtube.com/user/ramix5782/playlists?disable_polymer=1)
+[![](https://i.ytimg.com/vi/uSHMC41o-yY/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEuVQQ-rgT5_Njhh4wL4heTYBDIw) ![](https://i.ytimg.com/vi/5U3lJSXUBAc/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDkUX7PW0zAhFlGSSiZ66vUYiw50w)](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/playlists?disable_polymer=1) - NES
+
+[![](https://i.ytimg.com/vi/ygJbEuymuOU/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDak5daXkNuwKbGKO1y5ASo-xoZbQ) ![](https://i.ytimg.com/vi/3d_KUEbN4DM/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdre-e38qzsigzz8TQIx6F6_hM0g)](https://www.youtube.com/user/ramix5782/playlists?disable_polymer=1) - SNES
 
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
