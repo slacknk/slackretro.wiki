@@ -27,9 +27,9 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 
 ## Shin Megami Tensei [JAP] [PS1]
 
-[![](https://psxdatacenter.com/images/covers/J/S/SLPS-03170.jpg)](https://psxdatacenter.com/games/J/S/SLPS-03170.html)
-[![](https://psxdatacenter.com/images/covers/J/S/SLPM-86924.jpg)](https://psxdatacenter.com/games/J/S/SLPM-86924.html)
-[![](https://psxdatacenter.com/images/covers/J/S/SLPM-87154.jpg)](https://psxdatacenter.com/games/J/S/SLPM-87154.html)
+[![](https://psxdatacenter.com/images/thumbs/J/S/SLPS-03170/SLPS-03170-F-ALL.jpg)](https://psxdatacenter.com/games/J/S/SLPS-03170.html)
+[![](https://psxdatacenter.com/images/thumbs/J/S/SLPM-86924/SLPM-86924-F-ALL.jpg)](https://psxdatacenter.com/games/J/S/SLPM-86924.html)
+[![](https://psxdatacenter.com/images/thumbs/J/S/SLPM-87154/SLPM-87154-F-ALL.jpg)](https://psxdatacenter.com/games/J/S/SLPM-87154.html)
 
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
