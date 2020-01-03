@@ -9,7 +9,7 @@
 ### Обзоры
 * [Хроника Megaten и SMT](http://squarefaction.ru/game/digital-devil-story-megami-tensei/articles/19442-megami-tensei-i-shin-megami-tensei-a-chto-eto-takoe) [Square Faction]
 
-## DDM/Kyūyaku Megami Tensei
+## Megami Tensei [DDM/Kyūyaku]
 NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei)
 [![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
 SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)](https://www.mobygames.com/game/kyyaku-megami-tensei-megami-tensei-i-ii)
@@ -23,6 +23,13 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 [![](https://i.ytimg.com/vi/uSHMC41o-yY/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEuVQQ-rgT5_Njhh4wL4heTYBDIw) ![](https://i.ytimg.com/vi/5U3lJSXUBAc/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDkUX7PW0zAhFlGSSiZ66vUYiw50w)](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/playlists?disable_polymer=1) - NES
 
 [![](https://i.ytimg.com/vi/ygJbEuymuOU/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDak5daXkNuwKbGKO1y5ASo-xoZbQ) ![](https://i.ytimg.com/vi/3d_KUEbN4DM/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdre-e38qzsigzz8TQIx6F6_hM0g)](https://www.youtube.com/user/ramix5782/playlists?disable_polymer=1) - SNES
+
+
+## Shin Megami Tensei [JAP] [PS1]
+
+[![](https://psxdatacenter.com/images/covers/J/S/SLPS-03170.jpg)](https://psxdatacenter.com/games/J/S/SLPS-03170.html)
+[![](https://psxdatacenter.com/images/covers/J/S/SLPM-86924.jpg)](https://psxdatacenter.com/games/J/S/SLPM-86924.html)
+[![](https://psxdatacenter.com/images/covers/J/S/SLPM-87154.jpg)](https://psxdatacenter.com/games/J/S/SLPM-87154.html)
 
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
