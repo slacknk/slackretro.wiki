@@ -16,6 +16,10 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 
 * [NES] Unofficial translation patch [J2E_ROMhacking.net]
   * [Digital Devil Story: Megami Tensei](http://www.romhacking.net/translations/2287/) [EsperKnight, Stardust Crusaders, Tom]
+
+![](http://www.romhacking.net/translations/nes/images/2287titlescreen.png)
+![](http://www.romhacking.net/translations/nes/images/2287screenshot1.png)
+
 * Бестиарий: [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
 * Карты: [DDM: MT-1](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs) [GameFAQs]
 * Прохождение: Видео: 
@@ -32,6 +36,10 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 [![](https://psxdatacenter.com/images/thumbs/J/S/SLPS-03170/SLPS-03170-F-ALL.jpg)](https://psxdatacenter.com/games/J/S/SLPS-03170.html)
 [![](https://psxdatacenter.com/images/thumbs/J/S/SLPM-86924/SLPM-86924-F-ALL.jpg)](https://psxdatacenter.com/games/J/S/SLPM-86924.html)
 [![](https://psxdatacenter.com/images/thumbs/J/S/SLPM-87154/SLPM-87154-F-ALL.jpg)](https://psxdatacenter.com/games/J/S/SLPM-87154.html)
+
+[![](https://psxdatacenter.com/images/thumbs/J/M/SLPS-00500/SLPS-00500-F-ALL.jpg)](https://psxdatacenter.com/games/J/M/SLPS-00500.html)
+[![](https://psxdatacenter.com/images/thumbs/J/P/SLPS-02100/SLPS-02100-F-ALL.jpg)](https://psxdatacenter.com/games/J/P/SLPS-02100.html)
+[![](https://psxdatacenter.com/images/thumbs/J/P/SLPS-02825/SLPS-02825-F-ALL.jpg)](https://psxdatacenter.com/games/J/P/SLPS-02825.html)
 
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
