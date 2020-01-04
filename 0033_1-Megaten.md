@@ -39,7 +39,9 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 
 [![](https://psxdatacenter.com/images/thumbs/J/M/SLPS-00500/SLPS-00500-F-ALL.jpg)](https://psxdatacenter.com/games/J/M/SLPS-00500.html)
 [![](https://psxdatacenter.com/images/thumbs/J/P/SLPS-02100/SLPS-02100-F-ALL.jpg)](https://psxdatacenter.com/games/J/P/SLPS-02100.html)
-[![](https://psxdatacenter.com/images/thumbs/J/P/SLPS-02825/SLPS-02825-F-ALL.jpg)](https://psxdatacenter.com/games/J/P/SLPS-02825.html)
+[![](https://psxdatacenter.com/images/thumbs/J/P/SLPS-02825/SLPS-02825-F-ALL.jpg)](https://psxdatacenter.com/games/J/P/SLPS-02825.html) | NTSC-U: 
+[![](https://psxdatacenter.com/images/thumbs/U/P/SLUS-00339/SLUS-00339-F-ALL.jpg)](https://psxdatacenter.com/games/U/P/SLUS-00339.html)
+[![](https://psxdatacenter.com/images/thumbs/U/P/SLUS-01158/SLUS-01158-F-ALL.jpg)](https://psxdatacenter.com/games/U/P/SLUS-01158.html)
 
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
