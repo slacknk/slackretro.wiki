@@ -23,7 +23,6 @@
 
 ## GamePad-logo
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-lutris.png)
-![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/applications-games.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/categories/48/applications-games.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/applications-games.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/game-pad.svg)
@@ -32,13 +31,13 @@
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/devices/input-gaming.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/zsnes.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
+![](https://github.com/erikdubois/Surfn/blob/master/surfn-icons/Surfn-Evopop/scalable/devices/input-gaming.svg)
 ![](https://github.com/linuxmint/mint-y-icons/blob/master/usr/share/icons/Mint-Y/devices/48/input-gaming.png)
 ![](https://github.com/tonylambiris/boston-icons/blob/master/48x48/apps/snes9x.svg)
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gba.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/categories/48/applications-games.png)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-gameboy.png)
-![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/gnome-games.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/DeSmuME.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/antimicro.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/fceux.svg)
@@ -47,9 +46,9 @@
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-x-gba-rom.svg)
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/antimicro.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
+![](https://github.com/erikdubois/Surfn/blob/master/surfn-icons/Surfn/scalable/devices/scalable/input-gaming.svg)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-snes.png)
-![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/visualboyadvance.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nestopia.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/preferences-desktop-gaming.svg)
@@ -58,7 +57,6 @@
 ![](https://github.com/snwh/faba-icon-theme/blob/master/Faba/48x48/mimetypes/application-vnd.nintendo.snes.rom.svg)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/devices/device-gamepad.png)
-![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mame.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/antimicro.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/fceux.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/lutris.svg)
@@ -67,11 +65,20 @@
 
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-ppsspp.png)
-![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mess.svg)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/zsnes.svg)
 ![](https://github.com/numixproject/numix-core/blob/master/icons/square/48/lutris.svg)
 ![](https://github.com/zayronxio/Zafiro-icons/blob/master/apps/scalable/zsnes.svg)
 ![](https://github.com/snwh/paper-icon-theme/blob/master/Paper/48x48/apps/mgba.png)
+
+
+## GameBoy-logo
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/visualboyadvance.svg)
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/applications-games.svg)
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/gnome-games.svg)
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mame.svg)
+![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mess.svg)
+
+![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/mgba.svg)
 
 ## Retro-label
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
