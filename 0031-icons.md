@@ -32,9 +32,9 @@
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/zsnes.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/preferences-desktop-gaming.svg)
 ![](https://github.com/erikdubois/Surfn/blob/master/surfn-icons/Surfn-Evopop/scalable/devices/input-gaming.svg)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gba.png)
 ![](https://github.com/linuxmint/mint-y-icons/blob/master/usr/share/icons/Mint-Y/devices/48/input-gaming.png)
 ![](https://github.com/tonylambiris/boston-icons/blob/master/48x48/apps/snes9x.svg)
-![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/apps/gba.png)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/categories/48/applications-games.png)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-gameboy.png)
@@ -47,6 +47,7 @@
 ![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/antimicro.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/fceux.svg)
 ![](https://github.com/erikdubois/Surfn/blob/master/surfn-icons/Surfn/scalable/devices/scalable/input-gaming.svg)
+![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/24x24%402x/apps/gba.png)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-snes.png)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/vbam.svg)
@@ -79,6 +80,9 @@
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mess.svg)
 
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/mgba.svg)
+![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/vbam.svg)
+
+![](https://github.com/Nitrux/nitrux-icon-theme/blob/master/Nitrux/apps/48/vbam.svg)
 
 ## Retro-label
 ![](https://github.com/snwh/moka-icon-theme/blob/master/Moka/48x48/categories/applications-games.png)
