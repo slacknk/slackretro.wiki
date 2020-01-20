@@ -79,6 +79,9 @@
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mame.svg)
 ![](https://github.com/keeferrourke/la-capitaine-icon-theme/blob/master/apps/scalable/mess.svg)
 
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/vbam.svg)
+![](https://github.com/onny/numix-icon-theme-bevel/blob/master/Numix-Bevel/48x48/apps/gba.svg)
+
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/mgba.svg)
 ![](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/Papirus/48x48/apps/vbam.svg)
 
