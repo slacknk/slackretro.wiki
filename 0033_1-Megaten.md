@@ -22,6 +22,7 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
 
 * Бестиарий: [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
 * Карты: [DDM: MT-1](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs) [GameFAQs]
+* Cheats: [Digital Devil Monogatari - Megami Tensei (J) [!]](https://gamehacking.org/game/29378)
 * Прохождение: Видео: 
   * [NES] [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PLdP6c6zU41TOBQ0iP0HEVIN1bMsLEu4kP) [raph]
   * [SNES] Kyuuyaku Megami Tensei: [DDM: MT-I](https://www.youtube.com/playlist?list=PL6BLLBh7--iYyPjS4gO99h8azlezuFJkN) + [MT-II](https://www.youtube.com/playlist?list=PL6BLLBh7--iY9r2XGLTwTtydfHBwq-AG5) [ramix]
