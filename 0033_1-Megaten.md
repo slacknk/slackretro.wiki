@@ -8,6 +8,7 @@
 
 ### Обзоры
 * [Хроника Megaten и SMT](http://squarefaction.ru/game/digital-devil-story-megami-tensei/articles/19442-megami-tensei-i-shin-megami-tensei-a-chto-eto-takoe) [Square Faction]
+* [Megami Tensei series](https://tcrf.net/Category:Megami_Tensei_series) [The Cutting Room Floor]
 
 ## Megami Tensei [DDM/Kyūyaku]
 NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei)
