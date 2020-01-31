@@ -21,7 +21,8 @@ SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tense
   * [NES] [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PLdP6c6zU41TOBQ0iP0HEVIN1bMsLEu4kP) [raph]
   * [SNES] Kyuuyaku Megami Tensei: [DDM: MT-I](https://www.youtube.com/playlist?list=PL6BLLBh7--iYyPjS4gO99h8azlezuFJkN) + [MT-II](https://www.youtube.com/playlist?list=PL6BLLBh7--iY9r2XGLTwTtydfHBwq-AG5) [ramix]
 
-[![](https://i.ytimg.com/vi/uSHMC41o-yY/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEuVQQ-rgT5_Njhh4wL4heTYBDIw)](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/playlists?disable_polymer=1) [![](https://i.ytimg.com/vi/ygJbEuymuOU/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDak5daXkNuwKbGKO1y5ASo-xoZbQ) ![](https://i.ytimg.com/vi/3d_KUEbN4DM/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdre-e38qzsigzz8TQIx6F6_hM0g)](https://www.youtube.com/user/ramix5782/playlists?disable_polymer=1)
+[![](https://i.ytimg.com/vi/uSHMC41o-yY/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEuVQQ-rgT5_Njhh4wL4heTYBDIw)](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/playlists?disable_polymer=1)
+[![](https://i.ytimg.com/vi/ygJbEuymuOU/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDak5daXkNuwKbGKO1y5ASo-xoZbQ) ![](https://i.ytimg.com/vi/3d_KUEbN4DM/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdre-e38qzsigzz8TQIx6F6_hM0g)](https://www.youtube.com/user/ramix5782/playlists?disable_polymer=1)
 
 ### Digital Devil Monogatari: Megami Tensei
 
