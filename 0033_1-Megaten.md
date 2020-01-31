@@ -9,30 +9,30 @@
 ### Обзоры
 * [Хроника Megaten и SMT](http://squarefaction.ru/game/digital-devil-story-megami-tensei/articles/19442-megami-tensei-i-shin-megami-tensei-a-chto-eto-takoe) [Square Faction]
 * [Megami Tensei series](https://tcrf.net/Category:Megami_Tensei_series) [The Cutting Room Floor]
+* [Руководства пользователя](http://www.megaten.ru/multimedia/scans/manuals.html) [Megaten.ru]
 
 ## Megami Tensei [DDM/Kyūyaku]
 NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei)
 [![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
 SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)](https://www.mobygames.com/game/kyyaku-megami-tensei-megami-tensei-i-ii)
 
-* [NES] Unofficial translation patch [J2E_ROMhacking.net]
-  * [Digital Devil Story: Megami Tensei](http://www.romhacking.net/translations/2287/) [EsperKnight, Stardust Crusaders, Tom]
-
-![](http://www.romhacking.net/translations/nes/images/2287titlescreen.png)
-![](http://www.romhacking.net/translations/nes/images/2287screenshot1.png)
-
-* Бестиарий: [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
-* Карты: [DDM: MT-1](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs) [GameFAQs]
-* Cheats: [Digital Devil Monogatari - Megami Tensei (J) [!]](https://gamehacking.org/game/29378)
-* Demon Fusion: [FAQ/Walkthrough](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs/67793?page=1#Demon%20Fusion) by LastBossKiller
 * Прохождение: Видео: 
   * [NES] [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PLdP6c6zU41TOBQ0iP0HEVIN1bMsLEu4kP) [raph]
   * [SNES] Kyuuyaku Megami Tensei: [DDM: MT-I](https://www.youtube.com/playlist?list=PL6BLLBh7--iYyPjS4gO99h8azlezuFJkN) + [MT-II](https://www.youtube.com/playlist?list=PL6BLLBh7--iY9r2XGLTwTtydfHBwq-AG5) [ramix]
 
-[![](https://i.ytimg.com/vi/uSHMC41o-yY/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEuVQQ-rgT5_Njhh4wL4heTYBDIw) ![](https://i.ytimg.com/vi/5U3lJSXUBAc/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDkUX7PW0zAhFlGSSiZ66vUYiw50w)](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/playlists?disable_polymer=1) - NES
+[![](https://i.ytimg.com/vi/uSHMC41o-yY/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEuVQQ-rgT5_Njhh4wL4heTYBDIw)](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/playlists?disable_polymer=1) [![](https://i.ytimg.com/vi/ygJbEuymuOU/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDak5daXkNuwKbGKO1y5ASo-xoZbQ) ![](https://i.ytimg.com/vi/3d_KUEbN4DM/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdre-e38qzsigzz8TQIx6F6_hM0g)](https://www.youtube.com/user/ramix5782/playlists?disable_polymer=1)
 
-[![](https://i.ytimg.com/vi/ygJbEuymuOU/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDak5daXkNuwKbGKO1y5ASo-xoZbQ) ![](https://i.ytimg.com/vi/3d_KUEbN4DM/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCdre-e38qzsigzz8TQIx6F6_hM0g)](https://www.youtube.com/user/ramix5782/playlists?disable_polymer=1) - SNES
+### Digital Devil Monogatari: Megami Tensei
 
+![](http://www.romhacking.net/translations/nes/images/2287titlescreen.png)
+![](http://www.romhacking.net/translations/nes/images/2287screenshot1.png)
+
+* [NES] Unofficial translation patch [J2E_ROMhacking.net]
+  * [Digital Devil Story: Megami Tensei](http://www.romhacking.net/translations/2287/) [EsperKnight, Stardust Crusaders, Tom]
+* Бестиарий: [Megami Tensei Demons](https://megamitensei.fandom.com/wiki/Category:Megami_Tensei_Demons) [Megami Tensei Wiki | Fandom]
+* Карты: [DDM: MT-1](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs) [GameFAQs]
+* Cheats: [Digital Devil Monogatari - Megami Tensei (J) [!]](https://gamehacking.org/game/29378)
+* Demon Fusion: [FAQ/Walkthrough](https://gamefaqs.gamespot.com/nes/578475-digital-devil-monogatari-megami-tensei/faqs/67793?page=1#Demon%20Fusion) by LastBossKiller
 
 ## Shin Megami Tensei [JAP] [PS1]
 
