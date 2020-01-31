@@ -36,6 +36,7 @@
 ![](https://github.com/linuxmint/mint-y-icons/blob/master/usr/share/icons/Mint-Y/devices/48/input-gaming.png)
 ![](https://github.com/tonylambiris/boston-icons/blob/master/48x48/apps/snes9x.svg)
 ![](https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza/blob/master/matefaenza/categories/48/applications-games.png)
+![](https://github.com/numixproject/numix-icon-theme-square/blob/master/Numix-Square/48/apps/sc-controller.svg)
 
 ![](https://gitlab.com/sixsixfive/Hedera-icons/raw/master/Hedera/32/applications/game-gameboy.png)
 ![](https://github.com/Nitrux/compass-icon-theme/blob/master/Compass/apps/48/DeSmuME.svg)
