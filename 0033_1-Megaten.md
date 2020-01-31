@@ -1,6 +1,7 @@
-# Shin![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Megami_Tensei_logo.png/250px-Megami_Tensei_logo.png)Megami Tensei
-* Digital Devil Story: Megami Tensei -> Kyūyaku Megami Tensei
-* Shin Megami Tensei 1, 2,  if -> Persona...
+# **真女神転生**![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Megami_Tensei_logo.png/250px-Megami_Tensei_logo.png)
+* Digital Devil Story: Megami Tensei [Kyūyaku Megami Tensei]
+  * Shin Megami Tensei 1, 2,  if
+    * Persona...
 
 ### Timeline
 [![](http://www.messofcords.com/wp-content/uploads/2016/08/ShinMegamiTenseiLogo.png)](https://www.reddit.com/r/Megaten/comments/4gmz0r/can_we_talk_about_raidou_kuzunoha_the_xl_also/)
