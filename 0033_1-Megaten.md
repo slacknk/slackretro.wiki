@@ -1,4 +1,4 @@
-# **真女神転生**![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Megami_Tensei_logo.png/250px-Megami_Tensei_logo.png)
+# **真•女神転生**![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Megami_Tensei_logo.png/250px-Megami_Tensei_logo.png)
 * Digital Devil Story: Megami Tensei [Kyūyaku Megami Tensei]
   * Shin Megami Tensei 1, 2,  if
     * Persona...
