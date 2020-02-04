@@ -13,13 +13,20 @@
 * [Руководства пользователя](http://www.megaten.ru/multimedia/scans/manuals.html) [Megaten.ru]
 
 ## Megami Tensei [DDM/Kyūyaku]
+* _Digital Devil Monogatari: Megami Tensei [NES]_
+* _Kyuuyaku Megami Tensei [SNES]_ (переиздание, сборник вкл.1 и 2 часть Megaten)
+
 NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei)
 [![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
 SNES: [![](https://www.mobygames.com/images/covers/s/269567-kyuyaku-megami-tensei-megami-tensei-i-ii-snes-front-cover.jpg)](https://www.mobygames.com/game/kyyaku-megami-tensei-megami-tensei-i-ii)
 
-* Прохождение: Видео: 
-  * [NES] [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PLdP6c6zU41TOBQ0iP0HEVIN1bMsLEu4kP) [raph]
-  * [SNES] Kyuuyaku Megami Tensei: [DDM: MT-I](https://www.youtube.com/playlist?list=PL6BLLBh7--iYyPjS4gO99h8azlezuFJkN) + [MT-II](https://www.youtube.com/playlist?list=PL6BLLBh7--iY9r2XGLTwTtydfHBwq-AG5) [ramix]
+Let's Play:
+  * [NES] [DDM: Megami Tensei](https://www.youtube.com/watch?v=DF3s0wK3Bss) [Ace Hunter PLAY]
+  * [NES] [DDM: Megami Tensei II_1](https://www.youtube.com/watch?v=YViaew_E4FI) + [II_2](https://www.youtube.com/watch?v=fsMWLXfRIig) [Ace Hunter PLAY]
+
+Видео: Прохождение:
+* [NES] [Digital Devil Monogatari: Megami Tensei](https://www.youtube.com/playlist?list=PLdP6c6zU41TOBQ0iP0HEVIN1bMsLEu4kP) [raph]
+* [SNES] Kyuuyaku Megami Tensei: [MT-I](https://www.youtube.com/playlist?list=PL6BLLBh7--iYyPjS4gO99h8azlezuFJkN) + [MT-II](https://www.youtube.com/playlist?list=PL6BLLBh7--iY9r2XGLTwTtydfHBwq-AG5) [ramix]
 
 [![](https://i.ytimg.com/vi/uSHMC41o-yY/hqdefault.jpg?sqp=-oaymwEjCPYBEIoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEuVQQ-rgT5_Njhh4wL4heTYBDIw)](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/playlists?disable_polymer=1)
 
