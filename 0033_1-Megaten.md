@@ -9,6 +9,7 @@
 
 ### Обзоры
 * [Хроника Megaten и SMT](http://squarefaction.ru/game/digital-devil-story-megami-tensei/articles/19442-megami-tensei-i-shin-megami-tensei-a-chto-eto-takoe) [Square Faction]
+* [Megami Tensei / Shin Megami Tensei](http://www.hardcoregaming101.net/megaten/megaten.htm) [Hardcore Gaming 101]
 * [Megami Tensei series](https://tcrf.net/Category:Megami_Tensei_series) [The Cutting Room Floor]
 * [Руководства пользователя](http://www.megaten.ru/multimedia/scans/manuals.html) [Megaten.ru]
 
