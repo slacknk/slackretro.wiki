@@ -12,6 +12,7 @@
 * [Megami Tensei / Shin Megami Tensei](http://www.hardcoregaming101.net/megaten/megaten.htm) [Hardcore Gaming 101]
 * [Megami Tensei series](https://tcrf.net/Category:Megami_Tensei_series) [The Cutting Room Floor]
 * [Руководства пользователя](http://www.megaten.ru/multimedia/scans/manuals.html) [Megaten.ru]
+* [The wiki about the MegaTen series](https://megamitensei.fandom.com/wiki/Megami_Tensei_Wiki), [Megami Tensei Wiki на русском языке](https://megamitensei.fandom.com/ru/wiki/Megami_Tensei_вики) [Fandom]
 
 ## Megami Tensei [DDM/Kyūyaku]
 * _Digital Devil Monogatari: Megami Tensei [NES]_
