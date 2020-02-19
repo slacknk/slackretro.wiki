@@ -1,4 +1,4 @@
-# **真•女神転生**![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Megami_Tensei_logo.png/250px-Megami_Tensei_logo.png)
+# **真•![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Megami_Tensei_logo.png/250px-Megami_Tensei_logo.png)•女神転生**
 * Digital Devil Story: Megami Tensei [Kyūyaku Megami Tensei]
   * Shin Megami Tensei 1, 2,  if
     * Persona...
@@ -12,11 +12,13 @@
 * [Megami Tensei / Shin Megami Tensei](http://www.hardcoregaming101.net/megaten/megaten.htm) [Hardcore Gaming 101]
 * [Megami Tensei series](https://tcrf.net/Category:Megami_Tensei_series) [The Cutting Room Floor]
 * [Руководства пользователя](http://www.megaten.ru/multimedia/scans/manuals.html) [Megaten.ru]
-* [The wiki about the MegaTen series](https://megamitensei.fandom.com/wiki/Megami_Tensei_Wiki), [Megami Tensei Wiki на русском языке](https://megamitensei.fandom.com/ru/wiki/Megami_Tensei_вики) [Fandom]
+* The wiki about the MegaTen series [Fandom]:
+  * [Megami Tensei Wiki](https://megamitensei.fandom.com/wiki/Megami_Tensei_Wiki) (English) - [Русский](https://megamitensei.fandom.com/ru/wiki/Megami_Tensei_вики)
 
 ## Megami Tensei [DDM/Kyūyaku]
-* _Digital Devil Monogatari: Megami Tensei [NES]_
-* _Kyuuyaku Megami Tensei [SNES]_ (переиздание, сборник вкл.1 и 2 часть Megaten)
+* 1987 _Digital Devil Monogatari: Megami Tensei [NES]_
+* 1990 _Digital Devil Monogatari: Megami Tensei II [NES]_
+* 1995 _Kyuuyaku Megami Tensei [SNES]_ (переиздание, сборник вкл.1 и 2 часть Megaten)
 
 NES: [![](https://www.mobygames.com/images/covers/s/256507-digital-devil-story-megami-tensei-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei)
 [![](https://www.mobygames.com/images/covers/s/45876-digital-devil-story-megami-tensei-ii-nes-front-cover.jpg)](https://www.mobygames.com/game/digital-devil-story-megami-tensei-ii)
