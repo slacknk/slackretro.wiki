@@ -15,4 +15,11 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/antimicro.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/applications-games.svg)
 
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/jstest-gtk.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/quake.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/ue4editor.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/amnesia-dark-decent.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/qtsixa.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/halflife-2.svg)
+
 `#RetroEmulation` `#RetroGaming` `#Tutorials`
