@@ -6,5 +6,7 @@
 * Linux (Proton): [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Blasphemous)
 
 ## Видео
-* [Blasphemous - Trailer](https://youtu.be/SplGBwCf8mc) / [Launch Trailer](https://youtu.be/r3K8wxe7c5M) [GOG.com]
-* [Blasphemous - Гроздья Гнева](https://www.youtube.com/watch?v=nKn5jOYTMyQ) [Zulin`s v-log]
+* Trailers: [Blasphemous - Trailer](https://youtu.be/SplGBwCf8mc) + [Launch Trailer](https://youtu.be/r3K8wxe7c5M) [GOG.com]
+* Обзор: [Blasphemous - Гроздья Гнева](https://www.youtube.com/watch?v=nKn5jOYTMyQ) [Zulin`s v-log]
+* Прохождение: [Прохождение Blasphemous](https://www.youtube.com/playlist?list=PLO-qCGNX8q6EZ5-HC43SAA1vOrK51eH6-) [
+HARDMODE]
