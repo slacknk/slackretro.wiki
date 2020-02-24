@@ -42,7 +42,8 @@
 ### Reviews. Games-native
 * 2014 Shovel Knight
 * 2015 Super Cyborg
+* 2015 [Jotun](2015_Jotun)
 * 2017 [Wonder Boy](2017_WB)
-* 2017 [Blasphemous](2019_Blasphemous)
+* 2019 [Blasphemous](2019_Blasphemous)
 
 |-----------------------------------------------|
