@@ -7,6 +7,9 @@
 [![](http://www.messofcords.com/wp-content/uploads/2016/08/ShinMegamiTenseiLogo.png)](https://www.reddit.com/r/Megaten/comments/4gmz0r/can_we_talk_about_raidou_kuzunoha_the_xl_also/)
 [![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9e64454c-2678-4d64-9817-b9d4547eb615/dc8vqfy-88603e6c-d87d-4b2b-b025-059eee1eaff0.jpg/v1/fill/w_318,h_250,q_70,strp/megami_tensei_timeline_1986_2018_by_marblegallery7_dc8vqfy-250t.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjI4NiIsInBhdGgiOiJcL2ZcLzllNjQ0NTRjLTI2NzgtNGQ2NC05ODE3LWI5ZDQ1NDdlYjYxNVwvZGM4dnFmeS04ODYwM2U2Yy1kODdkLTRiMmItYjAyNS0wNTllZWUxZWFmZjAuanBnIiwid2lkdGgiOiI8PTgwMDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.0p5s0EE1T80rTQwxQnDgQ5UzG8AhLNVGch0gDebDJOM)](https://www.deviantart.com/marblegallery7/art/Megami-Tensei-Timeline-1986-2018-740511646)
 
+[![](https://preview.redd.it/esww6m103b421.png?width=960&crop=smart&auto=webp&s=78fbdc59a52a48e1e07ad727b9b1c013b3adc129)](https://www.reddit.com/r/Megaten/comments/a68q1q/updated_megaten_multiversetimeline/)
+
+
 ### Обзоры
 * [Хроника Megaten и SMT](http://squarefaction.ru/game/digital-devil-story-megami-tensei/articles/19442-megami-tensei-i-shin-megami-tensei-a-chto-eto-takoe) [Square Faction]
 * [Megami Tensei / Shin Megami Tensei](http://www.hardcoregaming101.net/megaten/megaten.htm) [Hardcore Gaming 101]
