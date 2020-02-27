@@ -38,7 +38,7 @@
 * [Megaten](0033_1-Megaten)
 * [BoF](0033_2-Bof)
 ### Reviews. Retro
-* 1995 Tales of Phantasia
+* 1995 [ToP](1995_ToP)
 ### Reviews. Games-native
 * 2014 [Shovel Knight](2014_Shovel-Knight)
 * 2015 Super Cyborg
