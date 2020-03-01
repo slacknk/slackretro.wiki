@@ -22,5 +22,3 @@ RAM: 4 Гб | HDD: 8 Гб
 
 
 [![](https://thumbnails.pcgamingwiki.com/8/8c/Jotun_-_Keyboard.png/300px-Jotun_-_Keyboard.png) ![](https://thumbnails.pcgamingwiki.com/e/ec/Jotun_-_Controller.png/300px-Jotun_-_Controller.png)](https://www.pcgamingwiki.com/wiki/Jotun)
-
-[![](https://hb.imgix.net/dcd95a4f9ab593ee82342a7e02164a0dc012c60c.gif?auto=format&fm=mp4&s=005350f360c6420f4f033630c7832164)](https://www.humblebundle.com/store/jotun)
