@@ -1,4 +1,4 @@
-###### _**Slackware and RetroGaming**_
+_**Slackware and RetroGaming**_
 * Gamepad-tool:
   * [AntiMicro](0000-AntiMicro)
 * Front-end: EmulationStation
