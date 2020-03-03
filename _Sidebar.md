@@ -9,6 +9,7 @@ _**Slackware and RetroGaming**_
 ## 1. libRETRO
 * RetroArch
 * Input
+* [SNES Cores](0010_RetroArch-SNES-cores)
 
 ## 2. Emulators
 * Arcade: MAME
