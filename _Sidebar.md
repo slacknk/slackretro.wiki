@@ -37,8 +37,9 @@ _**Slackware and RetroGaming**_
 * [Folder-icons](0031_6-Folder-icons)
 ### [Links](0032-links)
 ### Game Franchises
-* [Megaten](0033_1-Megaten)
 * [BoF](0033_2-Bof)
+* [Megaten](0033_1-Megaten)
+* [Splatterhouse](0033_Splatterhouse)
 ### Reviews. Retro
 * 1995 [ToP](1995_ToP)
 ### Reviews. Games-native
