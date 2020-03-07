@@ -40,6 +40,7 @@ _**Slackware and RetroGaming**_
 * [BoF](0033_2-Bof)
 * [Megaten](0033_1-Megaten)
 * [Splatterhouse](0033_Splatterhouse)
+* [Suikoden](0033_Suikoden)
 ### Reviews. Retro
 * 1995 [ToP](1995_ToP)
 ### Reviews. Games-native
