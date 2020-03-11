@@ -13,3 +13,7 @@
 * [RetroAchievements в RetroArch](https://docs.libretro.com/guides/retroachievements/) и поддерживаемые консоли и эмуляторы для них
 * [RetroAchievements в RetroPie-RetroArch](https://github.com/RetroPie/RetroPie-Setup/wiki/RetroAchievements) +Supported Systems +RetroAchievements Messages
 * Видео: [How To Enable RetroAchievements In RetroPie](https://www.youtube.com/watch?v=xlGF92m3tes) (YouTube: ETA PRIME)
+
+### Доп.ссылки:
+* [Legacy Achievements](https://www.legacyachievements.com/)
+* [RetroAchievements guides wiki](https://github.com/RetroAchievements/guides/wiki)
