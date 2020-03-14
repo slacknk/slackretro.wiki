@@ -17,8 +17,9 @@
 * https://gamefaqs.gamespot.com/games/franchise/392-suikoden
 * http://alexandria.rpgclassics.com/alpha.php?letter=S&page=3
 
-## Suikoden
+## Suikoden [PS1]
 * Manuals: [PS1](http://suikoden.ru/s1/)
 * Прохождение: [Прохождение 100%](http://squarefaction.ru/game/suikoden/articles/10444-suikoden--prohozhdenie) [Artz]
 * Карты: [Suikoden Maps](https://vgmaps.com/Atlas/PSX/index.htm#Suikoden) [mechaskrom]
   * [Полная карта Торанского региона](http://suikoden.ru/s1/) [suikoden.ru]
+* Видео: Прохождение: [Suikoden](https://www.youtube.com/playlist?list=PL6BLLBh7--iZdz4LNvzX2I8dLtkLQAO3E) [ramix]
