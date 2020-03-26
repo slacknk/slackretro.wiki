@@ -18,7 +18,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * SNES: [Snes9x](0002-Snes9x)
 * SMD: [Kega-Fusion](0002-Kega-Fusion)
   * [Gens-GS](0002-Gens-GS)
-* GBA: mGBA
+* GBA: [mGBA](0002-mGBA)
   * vba-m
 * NES: puNES
   * Nestopia-UE
