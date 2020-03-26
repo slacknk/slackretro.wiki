@@ -5,7 +5,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * Multi-System, Mednafen
 * [RetroAchievements](0000-RetroAchievements)
 
-|-----------------------------------------------|
+|------------------------------------|
 ## 1. libRETRO
 * RetroArch
 * Input
