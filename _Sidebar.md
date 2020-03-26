@@ -13,7 +13,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 
 ## 2. Emulators
 * Arcade: MAME
-* DOS: ScummVM
+* DOS: [ScummVM](0002_ScummVM)
 * SNES: Snes9x
 * SMD: Kega-Fusion
   * Gens-GS
