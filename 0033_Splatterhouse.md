@@ -16,6 +16,5 @@
 * PCE: [Месяц Beat ’em up .Стрим 03 ,игра 05-07](https://www.youtube.com/watch?v=mJ36y4Ob6yU&list=PLdP6c6zU41TMC1p7mQfgm0pRU3ihd9TeQ&index=4&t=0s) [Стрим канал Raph3 .]
 
 ## Splatterhouse [PCE]
-### Hard mode
-* [Splatterhouse – Cheats](https://gamefaqs.gamespot.com/tg16/589119-splatterhouse/cheats)
+### Hard mode: [Splatterhouse – Cheats](https://gamefaqs.gamespot.com/tg16/589119-splatterhouse/cheats)
 > At the title screen, hold Select until "HARD" appears on the screen
