@@ -16,7 +16,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * Arcade: [MAME](0002_MAME)
 * DOS: [ScummVM](0002_ScummVM)
 * SNES: [Snes9x](0002-Snes9x)
-* SMD: Kega-Fusion
+* SMD: [Kega-Fusion](0002-Kega-Fusion)
   * Gens-GS
 * GBA: mGBA
   * vba-m
