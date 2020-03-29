@@ -23,9 +23,9 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * NES: [[puNES|0002_NES-puNES]]
   * [[Nestopia-UE|0002_NES-Nestopia-UE]]
   * [[FCEU-X|0002_NES-FCEUX]]
-* PS1: PCSX-R
-  * ePSXe-Lin
-  * ePSXe-Win
+* PS1: [[PCSX-R|0002_PS1-PCSXR]]
+  * [[ePSXe-Lin|0002_PS1-ePSXe-Lin]]
+  * [[ePSXe-Win|0002_PS1-ePSXe-Win]]
 
 ## 3. Other
 ###### Bonus-content
