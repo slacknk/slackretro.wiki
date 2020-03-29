@@ -1,14 +1,15 @@
 _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * Gamepad-tool:
   * [[AntiMicro|0000-AntiMicro]]
-* [[Multi-System & Front-end|0000_Multi-System]]
+* Multi-System:
+  * [[Front-end|0000_Multi-System]]
   * [[EmulationStation|0000_ES]]
   * [[Mednafen|0000_Mednafen]]
 * [RetroAchievements](0000-RetroAchievements)
 
 |-----------------------------------|
 ## 1. libRETRO
-* RetroArch
+* [[RetroArch|0100-RetroArch]]
 * Input
 * [SNES-Cores](0010_RetroArch-SNES-cores)
 
