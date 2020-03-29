@@ -20,7 +20,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
   * [Gens-GS](0002-Gens-GS)
 * GBA: [mGBA](0002-mGBA)
   * [VBA-M](0002-VBAM)
-* NES: puNES
+* NES: [[puNES|0002_NES-puNES]]
   * Nestopia-UE
   * FCEU-X
 * PS1: PCSX-R
