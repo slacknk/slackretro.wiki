@@ -23,3 +23,9 @@
 * Карты: [Suikoden Maps](https://vgmaps.com/Atlas/PSX/index.htm#Suikoden) [mechaskrom]
   * [Полная карта Торанского региона](http://suikoden.ru/s1/) [suikoden.ru]
 * Видео: Прохождение: [Suikoden](https://www.youtube.com/playlist?list=PL6BLLBh7--iZdz4LNvzX2I8dLtkLQAO3E) [ramix]
+
+## Suikoden II [PS1]
+* Карта: [Suikoden II Maps](https://vgmaps.com/Atlas/PSX/index.htm#SuikodenII)
+* Прохождение: [suikosource.com](http://www.suikosource.com/games/gs2/) | [suikoden.ru](http://suikoden.ru/s2/walkthrough/)
+  * Видео: [Suikoden II прохождение](https://www.youtube.com/playlist?list=PL5Cx7wNuGCKB9ZmSeTe8QpZ6Tn7uCFDWq) [
+Mantis FL]
