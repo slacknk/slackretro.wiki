@@ -47,8 +47,9 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 1995 [ToP](1995_ToP)
 ### Reviews. Games-native
 * 2014 [Shovel Knight](2014_Shovel-Knight)
-* 2015 Super Cyborg
 * 2015 [Jotun](2015_Jotun)
+* 2015 [[Broforce|2015_Broforce]]
+* 2016 [[Super Cyborg|2016_Super-Cyborg]]
 * 2017 [[Hollow Knight|2017_Hollow-Knight]]
 * 2017 [Wonder Boy](2017_WB)
 * 2019 [Blasphemous](2019_Blasphemous)
