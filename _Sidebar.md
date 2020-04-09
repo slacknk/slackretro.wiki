@@ -53,8 +53,10 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 2012 [[Hotline Miami|2012_Hotline-Miami]]
 * 2013 [[Fist Puncher|2013_Fist-Puncher]]
 * 2013 [[Volgarr|2013_Volgarr]]
+* 2014 [[TowerFall Ascension|2014_TowerFall]]
 * 2014 [Shovel Knight](2014_Shovel-Knight)
-* 2015 [Jotun](2015_Jotun)
+* 2015 [[Axiom Verge|2015_Axiom-Verge]]
+* 2015 [[Jotun|2015_Jotun]]
 * 2015 [[Broforce|2015_Broforce]]
 * 2016 [[Super Cyborg|2016_Super-Cyborg]]
 * 2017 [[Hollow Knight|2017_Hollow-Knight]]
