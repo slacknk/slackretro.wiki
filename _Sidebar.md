@@ -49,6 +49,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 
 ### Reviews. Games-native
 * 2010 [[Amnesia|2010_Amnesia]]
+* 2010 [[Shank|2010_Shank]]
 * 2013 [[Fist Puncher|2013_Fist-Puncher]]
 * 2013 [[Volgarr|2013_Volgarr]]
 * 2014 [Shovel Knight](2014_Shovel-Knight)
