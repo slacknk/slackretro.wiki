@@ -43,9 +43,14 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Megaten](0033_1-Megaten)
 * [Splatterhouse](0033_Splatterhouse)
 * [Suikoden](0033_Suikoden)
+
 ### Reviews. Retro
 * 1995 [ToP](1995_ToP)
+
 ### Reviews. Games-native
+* 2010 [[Amnesia|2010_Amnesia]]
+* 2013 [[Fist Puncher|2013_Fist-Puncher]]
+* 2013 [[Volgarr the Viking|2013_Volgarr]]
 * 2014 [Shovel Knight](2014_Shovel-Knight)
 * 2015 [Jotun](2015_Jotun)
 * 2015 [[Broforce|2015_Broforce]]
