@@ -5,6 +5,8 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
   * [[Front-end|0000_Multi-System]]
   * [[EmulationStation|0000_ES]]
   * [[Mednafen|0000_Mednafen]]
+* Engines:
+  * [[Solarus|0000-Solarus]]
 * [RetroAchievements](0000-RetroAchievements)
 
 |-----------------------------------|
