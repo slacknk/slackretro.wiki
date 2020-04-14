@@ -10,6 +10,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [RetroAchievements](0000-RetroAchievements)
 * [[./play.it|0000-dotslashplay.it]]
 * [[Loki|0000_Loki-Entertainment-Software]]
+* [[piu-piu-SH|0000_piu-piu-SH]]
 
 |-----------------------------------|
 ## 1. libRETRO
