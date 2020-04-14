@@ -9,6 +9,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
   * [[Solarus|0000-Solarus]]
 * [RetroAchievements](0000-RetroAchievements)
 * [[./play.it|0000-dotslashplay.it]]
+* [[Loki|0000_Loki-Entertainment-Software]]
 
 |-----------------------------------|
 ## 1. libRETRO
