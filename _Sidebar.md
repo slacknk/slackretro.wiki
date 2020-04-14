@@ -8,6 +8,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * Engines:
   * [[Solarus|0000-Solarus]]
 * [RetroAchievements](0000-RetroAchievements)
+* [[./play.it|0000-dotslashplay.it]]
 
 |-----------------------------------|
 ## 1. libRETRO
