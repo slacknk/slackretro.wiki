@@ -49,6 +49,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [BoF](0033_2-Bof)
 * [[Illusion, MM|0033_Illusion]]
 * [Megaten](0033_1-Megaten)
+* [[Shantae|0033_Shantae]]
 * [Splatterhouse](0033_Splatterhouse)
 * [Suikoden](0033_Suikoden)
 
