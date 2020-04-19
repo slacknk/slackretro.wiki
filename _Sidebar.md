@@ -71,7 +71,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 2017 [Wonder Boy](2017_WB)
 
 ### Reviews. Games-proton
-* 2017 [[Mummy Demastered|2017_Mummy-Demastered]]
+* 2017 [[Mummy Demast.|2017_Mummy-Demastered]]
 * 2019 [[Blasphemous|2019_Blasphemous]]
 
 
