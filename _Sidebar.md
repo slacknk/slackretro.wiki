@@ -47,8 +47,8 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 ### [Links](0032-links)
 ### Game Franchises
 * [BoF](0033_2-Bof)
-* [Megaten](0033_1-Megaten)
 * [[Illusion, MM|0033_Illusion]]
+* [Megaten](0033_1-Megaten)
 * [Splatterhouse](0033_Splatterhouse)
 * [Suikoden](0033_Suikoden)
 
