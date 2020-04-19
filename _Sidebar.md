@@ -69,6 +69,10 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 2016 [[Owlboy|2016_Owlboy]]
 * 2017 [[Hollow Knight|2017_Hollow-Knight]]
 * 2017 [Wonder Boy](2017_WB)
-* 2019 [Blasphemous](2019_Blasphemous)
+
+### Reviews. Games-proton
+* 2017 [[Mummy Demastered, The|2017_Mummy-Demastered]]
+* 2019 [[Blasphemous|2019_Blasphemous]]
+
 
 |-----------------------------------------------|
