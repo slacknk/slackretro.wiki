@@ -55,6 +55,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Suikoden](0033_Suikoden)
 
 ### Reviews. Retro
+* 1993 [[Final Fight CD|1993_FFight-CD]]
 * 1994 [[Road Rash 3DO|1994_RR3DO]]
 * 1995 [[ToP|1995_ToP]]
 * 1997 [[Wild Arms|1997_WArms]]
