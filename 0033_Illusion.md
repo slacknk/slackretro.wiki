@@ -1,4 +1,18 @@
-# Castle of Illusion (2013)
+# ILLUSION
+* Franchise - Mickey Mouse: Illusion - Series
+
+![](http://www.mobygames.com/images/covers/s/276265-castle-of-illusion-starring-mickey-mouse-xbox-360-front-cover.jpg)
+![](http://www.mobygames.com/images/covers/s/276265-castle-of-illusion-starring-mickey-mouse-xbox-360-front-cover.jpg)
+
+
+* 1990 SMD + SMS + GG Castle of Illusion starring Mickey Mouse
+* 1992 SMD World of Illusion Starring Mickey Mouse and Donald Duck
+* 1992 SMS + GG Land of Illusion starring Mickey Mouse
+* 1995 SMS + GG Legend of Illusion starring Mickey Mouse
+* 2013 Castle of Illusion Starring Mickey Mouse [Android, iOS, WinPhone, PS3, Xbox360, Mac, Win]
+
+
+## Castle of Illusion (2013)
 * starring Mickey Mouse: [Humble](https://www.humblebundle.com/store/castle-of-illusion) | [Steam](http://store.steampowered.com/app/227600/Castle_of_Illusion/)
 * Also on: [Android, iOS, WinPhone, PS3, Xbox360, Mac, Win](https://gamefaqs.gamespot.com/ps3/710884-disney-castle-of-illusion-starring-mickey-mouse)
 
