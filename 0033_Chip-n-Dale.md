@@ -54,8 +54,7 @@
 [![](http://i016.radikal.ru/1508/af/74c6f10641b9t.jpg)](https://www.emu-land.net/forum/index.php/topic,72855.msg1154513.html#msg1154513)
 * https://www.emu-land.net/forum/index.php?topic=72855.0
 * https://4pda.ru/forum/index.php?showtopic=682763
-
-Видео: Прохождение: [Chip & Dale Remastered (PC)](https://www.youtube.com/watch?v=yyITxUttvnI) [Chernokryl]
+* Видео: Прохождение: [Chip & Dale Remastered (PC)](https://www.youtube.com/watch?v=yyITxUttvnI) [Chernokryl]
 
 **FanArt** от художника OwlBoy:
 > Here it is: How I would do a sequel to the Rescue Rangers NES games
