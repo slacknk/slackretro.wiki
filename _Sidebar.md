@@ -56,7 +56,8 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 
 ### Reviews. Retro
 * 1994 [[Road Rash 3DO|1994_RR3DO]]
-* 1995 [ToP](1995_ToP)
+* 1995 [[ToP|1995_ToP]]
+* 1997 [[Wild Arms|1997_WArms]]
 
 ### Reviews. Games-native
 * 2010 [[Amnesia|2010_Amnesia]]
