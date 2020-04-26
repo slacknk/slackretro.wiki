@@ -1,6 +1,8 @@
 # Wild Arms
 [![](https://gamefaqs1.cbsistatic.com/box/8/9/7/8897_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/8/9/4/8894_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/5/4/0/33540.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/5/9/2/599592.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/5/0/4/606504.jpg)](https://gamefaqs.gamespot.com/ps/199299-wild-arms)
 
+[![](https://psxdatacenter.com/images/covers/U/W/SCUS-94608.jpg) ![](https://psxdatacenter.com/images/screens/P/W/SCES-01174/ss19.jpg)](https://psxdatacenter.com/games/U/W/SCUS-94608.html)
+
 Карты:
 * [Malduke](https://vgmaps.com/Atlas/PSX/index.htm#W) [Tropicon]
 * [World Map](http://shrines.rpgclassics.com/psx/wa/map.shtml) [shrines.rpgclassics.com]
