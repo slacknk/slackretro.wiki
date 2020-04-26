@@ -1,0 +1,12 @@
+# [Sega-CD] Final Fight CD (JP) (1993)
+[![](http://www.mobygames.com/images/shots/s/49544-final-fight-sega-cd-screenshot-title-screen.jpg) ![](http://www.mobygames.com/images/shots/s/49555-final-fight-sega-cd-screenshot-haggar-mad.jpg) ![](http://www.mobygames.com/images/shots/s/49548-final-fight-sega-cd-screenshot-two-on-two.jpg) ![](http://www.mobygames.com/images/shots/s/49553-final-fight-sega-cd-screenshot-hard-head.jpg)](http://www.mobygames.com/game/sega-cd/final-fight)
+
+Один из известных 2D Beat-'Em-Up'ов на SNES, в то время как на SMD/Genesis ответом Final Fight был Streets of Rage (Bare Knuckle), это же уникальная версия и единственная часть игры вышедшая на платформе SEGA. В итоге мы имеем Final Fight на железе от Sega, еще примечательно тем что это одна из таких игр для Sega-CD ради которых стоит остановить свое внимание на данной платформе. Рекомендую играть в японскую версия Final Fight CD, она так сказать первоначальная тем что не подверглась цензуре (язык так или иначе англ. в ней).
+
+* [Final Fight CD for Sega CD](https://gamefaqs.gamespot.com/segacd/587948-final-fight-cd) - GameFAQs
+* Видео: Обзор: [RC: Final Fight CD (Sega Mega CD)](https://www.youtube.com/watch?v=OVerSvaCJLg) [brysew]
+
+
+[![](https://cloud.githubusercontent.com/assets/10035308/12214194/e316cbd2-b647-11e5-87a0-fd8f03b75edd.png)](https://github.com/retropie/retropie-setup/wiki/Sega-CD)
+
+Еще среди подобного, я бы отметил такие игры как Earthworm Jim - Special Edition (1995), Mickey Mania (1994), Sonic CD (1993), Amazing Spider-Man vs. The Kingpin, The (1993) за более полные версии, звук, анимированные вставки и финал того что разработчики хотели бы реализовать на SMD.
