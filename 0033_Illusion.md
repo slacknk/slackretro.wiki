@@ -1,9 +1,7 @@
 # ILLUSION
 * Franchise - Mickey Mouse: Illusion - Series
 
-![](http://www.mobygames.com/images/covers/s/276265-castle-of-illusion-starring-mickey-mouse-xbox-360-front-cover.jpg)
-![](http://www.mobygames.com/images/covers/s/276265-castle-of-illusion-starring-mickey-mouse-xbox-360-front-cover.jpg)
-
+[![](http://www.mobygames.com/images/covers/s/276265-castle-of-illusion-starring-mickey-mouse-xbox-360-front-cover.jpg) ![](http://www.mobygames.com/images/covers/s/58853-castle-of-illusion-starring-mickey-mouse-genesis-front-cover.jpg) ![](http://www.mobygames.com/images/covers/s/79089-castle-of-illusion-starring-mickey-mouse-game-gear-front-cover.jpg) ![](http://www.mobygames.com/images/covers/s/137145-castle-of-illusion-starring-mickey-mouse-sega-master-system-front-cover.jpg)](http://www.mobygames.com/game-group/mickey-mouse-illusion-series/offset,0/so,1a/)
 
 * 1990 SMD + SMS + GG Castle of Illusion starring Mickey Mouse
 * 1992 SMD World of Illusion Starring Mickey Mouse and Donald Duck
@@ -11,6 +9,15 @@
 * 1995 SMS + GG Legend of Illusion starring Mickey Mouse
 * 2013 Castle of Illusion Starring Mickey Mouse [Android, iOS, WinPhone, PS3, Xbox360, Mac, Win]
 
+[![](https://gamefaqs1.cbsistatic.com/box/5/3/8/48538_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/1/7/1/47171_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/4/7/3/21473_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/3/4/7/50347_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/5/8/8/306588_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/5/3/4/48534_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/5/2/6/43526_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/5/2/3/48523_thumb.jpg)](https://gamefaqs.gamespot.com/games/franchise/4572-mickey-mouse-illusion)
+
+**Видео**: Обзор: [Игровой Чуланчик #35 — Серия Illusion](https://www.youtube.com/watch?v=h_zUBOmLOEU&index=36&list=PL1E9238963D85FF62)
+* Прохождение:
+  * 90 SMS Castle: [Castle of Illusion Starring Mickey Mouse .Sega Master System.Прохождение](https://www.youtube.com/watch?v=HrjTtROXiJo) [Стрим канал Raph3]
+  * 90 SMD Castle: [Castle of Illusion Starring Mickey Mouse .Sega Mega Drive.Прохождение](https://www.youtube.com/watch?v=NgYKmQK-jAo) [Стрим канал Raph3]
+  * 92 SMD World - 2 Players: [СтароНовогодний кооп](https://www.youtube.com/watch?v=cts3HELpU08) [Gadget Xt]
+  * 92 SMS Land: [Land of Illusion](https://www.youtube.com/watch?v=yfhG9pZxTCE) [Lomax Games]
+  * 95 SMS Legend: [Galynin - Legend of Illusion starring Mickey Mouse (SMS)](https://www.youtube.com/watch?v=gr1DRRp1H2M) [Посиделки у дядюшки Крока]
 
 ## Castle of Illusion (2013)
 * starring Mickey Mouse: [Humble](https://www.humblebundle.com/store/castle-of-illusion) | [Steam](http://store.steampowered.com/app/227600/Castle_of_Illusion/)
@@ -31,17 +38,3 @@
 
 [![](http://www.mobygames.com/images/covers/s/24070-castle-of-illusion-starring-mickey-mouse-sega-master-system-front-cover.jpg) ![](http://www.mobygames.com/images/covers/s/37328-castle-of-illusion-starring-mickey-mouse-genesis-front-cover.jpg)](http://www.mobygames.com/game-group/mickey-mouse-illusion-series/offset,0/so,1a/)
 [![](https://gamefaqs1.cbsistatic.com/box/5/3/4/48534_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/1/7/1/47171_thumb.jpg)](https://gamefaqs.gamespot.com/games/franchise/4572-mickey-mouse-illusion)
-
-[![](https://gamefaqs1.cbsistatic.com/box/4/7/3/21473_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/3/4/7/50347_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/5/8/8/306588_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/5/2/6/43526_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/5/2/3/48523_thumb.jpg)](https://gamefaqs.gamespot.com/games/franchise/4572-mickey-mouse-illusion)
-
-
-
-
-
-
-
-
-
-
-
-
