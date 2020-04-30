@@ -49,6 +49,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Aero the Acro-Bat|0033_Aero-Acro-Bat]]
 * [[BoF|0033_2-Bof]]
 * [[Chip 'n Dale|0033_Chip-n-Dale]]
+* [[Dino Crisis|0033_Dino-Crisis]]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Illusion, MM|0033_Illusion]]
 * [Megaten](0033_1-Megaten)
