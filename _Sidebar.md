@@ -57,6 +57,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Suikoden](0033_Suikoden)
 
 ### Reviews. Retro
+* 1989 [[Cadash|1989_Cadash]]
 * 1993 [[Final Fight CD|1993_FFight-CD]]
 * 1994 [[Road Rash 3DO|1994_RR3DO]]
 * 1994 [[Mr. Nutz|1994_Mr-Nutz]]
