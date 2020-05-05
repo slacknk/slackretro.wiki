@@ -57,6 +57,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Shantae|0033_Shantae]]
 * [Splatterhouse](0033_Splatterhouse)
 * [Suikoden](0033_Suikoden)
+* [[Wonder Boy|0033_WB-MW]]
 
 ### Reviews. Retro
 * 1989 [[Cadash|1989_Cadash]]
