@@ -21,6 +21,9 @@ RetroArch is a frontend for emulators, game engines and media players.
 
 
 ## Настройка
+[![](https://www.libretro.com/wp-content/uploads/2020/01/RA1-100.jpg)](https://www.libretro.com/index.php/retroarch-1-8-6-released/)
+
+
 Если у вас 2 монитора + видеокарта intel и при полном экране или переносе окна на 2 монитор - RetroArch (1.7.0) выдает темный экран или фризится:
 * [RetroArch freezes on startup](https://forums.libretro.com/t/retroarch-freezes-on-startup-resolved/14349). В `20-intel.conf` или `/etc/X11/xorg.conf` - `Section "Device"` пропишите: `Option "DRI" "3"`
 ```
