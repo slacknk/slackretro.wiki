@@ -50,6 +50,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[BoF|0033_2-Bof]]
 * [[Castlevania|0033_Castlevania]]
 * [[Chip 'n Dale|0033_Chip-n-Dale]]
+* [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Illusion, MM|0033_Illusion]]
