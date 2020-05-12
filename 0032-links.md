@@ -2,6 +2,8 @@
 Ссылки на прохождения, сейвы, карты, читы, настройки, описания &etc.
 
 * Карты уровней: [VGMaps.com](https://vgmaps.com/) (The Video Game Atlas)
+* Обзоры от [Hardcore Gamer](https://hardcoregamer.com/2012/06/12/graveyard-the-adventure-of-little-ralph/7713/)
+* Обзоры от [HG101](http://www.hardcoregaming101.net/harmful-park/)
 
 ## Databases
 * [PlayStation DataCenter](https://psxdatacenter.com/) (Пример: [SMT-2 [SLPM-86924]](https://psxdatacenter.com/games/J/S/SLPM-86924.html))
