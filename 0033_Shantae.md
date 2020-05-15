@@ -23,8 +23,7 @@
 Хотелось бы отметить в 3 ссылке выше (Shantae and the Pirate's Curse - packattack04082) там человек на Wii U проходит данное, увидев данное можно прям сразу разработчикам плюс поставить, то что практически всю обстановку перенесли на PC (разницу только в шрифтах в магазине заметил на Sold Out).
 
 ## Shantae (2002)
-* [Карты, сердца, светлячки и т.д.](https://shantae.fandom.com/wiki/Shantae_(game))
-* Видео: Прохождение:
+* [Карты, сердца, светлячки и т.д.](https://shantae.fandom.com/wiki/Shantae_(game)) | Видео: Прохождение:
   * [Shante [GBC] (Part 1)](https://www.youtube.com/watch?v=WppnaHCIDx8) - [(Part 2)](https://www.youtube.com/watch?v=T6q2do0IEHQ) - Live-stream by Grisha92 (Dendy Forever)
   * [Shantae (GBC) Стрим](https://www.youtube.com/playlist?list=PLdP6c6zU41TP7xtz4Srdz_Hu6QvaG4bFm) [
 Стрим канал Raph3 .]
