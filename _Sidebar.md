@@ -55,6 +55,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Illusion, MM|0033_Illusion]]
 * [Megaten](0033_1-Megaten)
+* [[Ninja Gaiden|0033_NRyuukenden]]
 * [[Shantae|0033_Shantae]]
 * [Splatterhouse](0033_Splatterhouse)
 * [Suikoden](0033_Suikoden)
