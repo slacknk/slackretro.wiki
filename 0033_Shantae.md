@@ -16,9 +16,15 @@
 * 2016 [WIN] Half-Genie Hero
 
 Видео: прохождение:
-* [Shante [GBC] (Part 1)](https://www.youtube.com/watch?v=WppnaHCIDx8) - [(Part 2)](https://www.youtube.com/watch?v=T6q2do0IEHQ) - Live-stream by Grisha92 (Dendy Forever)
 * [Shantae: Risky's Revenge - Director's Cut [PC Game] (100%) playthrough](https://www.youtube.com/watch?v=gF03iyy9hkU&index=1&list=PLrFvFXYOzv7o3CQS-VP-KytZ3wn_i1XNF) - bossedit8
 * [Shantae and the Pirate's Curse (Wii U) 100% Walkthrough](https://www.youtube.com/watch?v=EBdZ0omCRNI&list=PLYpDU5ElRBfmqJ4eHZT5hLaU0JMnMhpIi) - packattack04082
 * [Shantae: Half-Genie Hero playthrough [PC Game] 100%](https://www.youtube.com/watch?v=gF03iyy9hkU) - bossedit8
 
 Хотелось бы отметить в 3 ссылке выше (Shantae and the Pirate's Curse - packattack04082) там человек на Wii U проходит данное, увидев данное можно прям сразу разработчикам плюс поставить, то что практически всю обстановку перенесли на PC (разницу только в шрифтах в магазине заметил на Sold Out).
+
+## Shantae (2002)
+* [Карты, сердца, светлячки и т.д.](https://shantae.fandom.com/wiki/Shantae_(game))
+* Видео: Прохождение:
+  * [Shante [GBC] (Part 1)](https://www.youtube.com/watch?v=WppnaHCIDx8) - [(Part 2)](https://www.youtube.com/watch?v=T6q2do0IEHQ) - Live-stream by Grisha92 (Dendy Forever)
+  * [Shantae (GBC) Стрим](https://www.youtube.com/playlist?list=PLdP6c6zU41TP7xtz4Srdz_Hu6QvaG4bFm) [
+Стрим канал Raph3 .]
