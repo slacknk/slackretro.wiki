@@ -10,3 +10,8 @@
 [![](https://cloud.githubusercontent.com/assets/10035308/12214194/e316cbd2-b647-11e5-87a0-fd8f03b75edd.png)](https://github.com/retropie/retropie-setup/wiki/Sega-CD)
 
 Еще среди подобного, я бы отметил такие игры как Earthworm Jim - Special Edition (1995), Mickey Mania (1994), Sonic CD (1993), Amazing Spider-Man vs. The Kingpin, The (1993) за более полные версии, звук, анимированные вставки и финал того что разработчики хотели бы реализовать на SMD.
+
+***
+
+Еще Final Fight: Видео: Прохождение:
+* [Final Fight [SNES]](https://www.youtube.com/watch?v=aLPpRJGQNZg&list=PLdP6c6zU41TMC1p7mQfgm0pRU3ihd9TeQ&index=4) (Месяц Beat ’em up .Стрим 04 ,игра 08.) [Стрим канал Raph3 .]
