@@ -10,6 +10,7 @@
 
 Еще среди подобного, я бы отметил такие игры как Earthworm Jim - Special Edition (1995), Mickey Mania (1994), Sonic CD (1993), Amazing Spider-Man vs. The Kingpin, The (1993) за более полные версии, звук, анимированные вставки и финал того что разработчики хотели бы реализовать на SMD.
 
+[![](https://cloud.githubusercontent.com/assets/10035308/12213994/0dcd4e9c-b642-11e5-945d-24bf706cd642.png)](https://github.com/RetroPie/RetroPie-Setup/wiki/Super-Nintendo-Entertainment-System)
 [![](https://cloud.githubusercontent.com/assets/10035308/12213821/0acf7328-b63d-11e5-8127-48c8c5d31fe3.png)](https://github.com/RetroPie/RetroPie-Setup/wiki/MAME)
 
 Еще **Final Fight**: Видео: Прохождение:
