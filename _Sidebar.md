@@ -63,6 +63,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Zelda|0033_Zelda]]
 
 ### Reviews. Retro
+* 1988 [[Ys|1988_Ys]]
 * 1989 [[Cadash|1989_Cadash]]
 * 1992 [[Mitsume ga Tooru|1992_Mitsumega]]
 * 1993 [[Final Fight CD|1993_FFight-CD]]
