@@ -13,3 +13,14 @@
 * 1996 X-Men vs. Street Fighter
 * 1997 Marvel Super Heroes vs. Street Fighter
 * 1998 Marvel vs. Capcom: Clash of Super Heroes
+
+Выделяю именно эти игры, конечно выходили еще и другие с данными персонажами, но здесь именно Capcom, та компания, которая подарила миру Street Fighter II и тот драйв именно, который был там и даже больше здесь передается в этих играх, особенно по спецэффектам, при всевозможных комбах и спецприемах.
+
+[![](http://www.mobygames.com/images/shots/s/197491-x-men-children-of-the-atom-playstation-screenshot-there-s.jpg)](http://www.mobygames.com/game/playstation/x-men-children-of-the-atom)
+[![](http://www.mobygames.com/images/shots/s/627720-marvel-super-heroes-playstation-screenshot-captain-america.jpg)](http://www.mobygames.com/game/playstation/marvel-super-heroes)
+[![](http://www.mobygames.com/images/shots/s/220349-x-men-vs-street-fighter-playstation-screenshot-cyclops-executes.jpg)](http://www.mobygames.com/game/playstation/x-men-vs-street-fighter)
+
+[![](http://www.mobygames.com/images/shots/s/262292-marvel-super-heroes-vs-street-fighter-playstation-screenshot.jpg)](http://www.mobygames.com/game/playstation/marvel-super-heroes-vs-street-fighter)
+[![](http://www.mobygames.com/images/shots/s/169310-marvel-vs-capcom-clash-of-super-heroes-playstation-screenshot.jpg)](http://www.mobygames.com/game/playstation/marvel-vs-capcom-clash-of-super-heroes)
+
+Если из представленного не знаете в какую лучше поиграть, могу от себя лично посоветовать: Marvel Super Heroes (1995) и Marvel vs Capcom (1998).
