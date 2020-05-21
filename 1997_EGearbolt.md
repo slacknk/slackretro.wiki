@@ -14,3 +14,5 @@ Action - Shooter с возможностью игры со световым пи
 * Видео кейс комплекта: [Elemental Gearbolt Assassin's Case (Super Rare)](https://www.youtube.com/watch?v=3i5FexB2-x0)
 
 ![](http://4.bp.blogspot.com/-MxZYx57ooYU/T4S4cmrfyAI/AAAAAAAADJk/DJHK7FouJyk/s200/elemental-gearbold-assassin-case.JPG)
+![](http://www.mobygames.com/images/shots/s/284899-elemental-gearbolt-playstation-screenshot-opening-act.jpg)
+![](http://www.mobygames.com/images/shots/s/284894-elemental-gearbolt-playstation-screenshot-holding-an-amulet.jpg)
