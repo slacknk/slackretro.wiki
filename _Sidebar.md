@@ -73,6 +73,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 1995 [[Rayman|1995_Rayman]]
 * 1995 [[ToP|1995_ToP]]
 * 1997 [[Wild Arms|1997_WArms]]
+* 1997 [[Elemental Gearbolt|1997_EGearbolt]]
 
 ### Reviews. Games-native
 * 2010 [[Amnesia|2010_Amnesia]]
