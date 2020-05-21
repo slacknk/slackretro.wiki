@@ -14,5 +14,5 @@
 [![](https://cloud.githubusercontent.com/assets/10035308/12213821/0acf7328-b63d-11e5-8127-48c8c5d31fe3.png)](https://github.com/RetroPie/RetroPie-Setup/wiki/MAME)
 
 Еще **Final Fight**: Видео: Прохождение:
-* [Final Fight [Arcade/Win]](https://www.youtube.com/watch?v=eA5YD-laGyE&list=PLdP6c6zU41TMC1p7mQfgm0pRU3ihd9TeQ&index=14) (Месяц Beat ’em up .Стрим 01 ,игра 01-03) [Стрим канал Raph3 .]
-* [Final Fight [SNES]](https://www.youtube.com/watch?v=aLPpRJGQNZg&list=PLdP6c6zU41TMC1p7mQfgm0pRU3ihd9TeQ&index=4) (Месяц Beat ’em up .Стрим 04 ,игра 08.) [Стрим канал Raph3 .]
+* [[Arcade] Final Fight (Win: Capcom Beat 'Em Up Bundle)](https://www.youtube.com/watch?v=eA5YD-laGyE&list=PLdP6c6zU41TMC1p7mQfgm0pRU3ihd9TeQ&index=14) (Месяц Beat ’em up .Стрим 01 ,игра 01-03) [Raph]
+* [[SNES] Final Fight](https://www.youtube.com/watch?v=aLPpRJGQNZg&list=PLdP6c6zU41TMC1p7mQfgm0pRU3ihd9TeQ&index=4) (Месяц Beat ’em up .Стрим 04 ,игра 08.) [Raph]
