@@ -49,6 +49,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Aero the Acro-Bat|0033_Aero-Acro-Bat]]
 * [[BoF|0033_2-Bof]]
 * [[Castlevania|0033_Castlevania]]
+* [[Capcom Fighting|0033_Capcom-Fighting]]
 * [[Chip 'n Dale|0033_Chip-n-Dale]]
 * [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
