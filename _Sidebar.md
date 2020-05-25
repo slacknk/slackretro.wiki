@@ -60,6 +60,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Shantae|0033_Shantae]]
 * [Splatterhouse](0033_Splatterhouse)
 * [Suikoden](0033_Suikoden)
+* [[TMNT|0033_TMNT]]
 * [[Wonder Boy|0033_WB-MW]]
 * [[Zelda|0033_Zelda]]
 
