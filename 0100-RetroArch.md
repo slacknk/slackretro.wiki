@@ -18,6 +18,7 @@ RetroArch is a frontend for emulators, game engines and media players.
 * [Libretro API / RetroArch](http://zenway.ru/page/retroarch) (Zen Way)
 * [RetroArch - Мультиплатформенный эмулятор](https://4pda.ru/forum/index.php?showtopic=423822) (4PDA)
 * [Retroarch - это интерфейс для эмуляторов, основанный на API libretro](http://www.emu-land.net/forum/index.php?topic=60676.0) (Emu-Land.net)
+* [RetroArch is not affiliated with Arch Linux](https://wiki.archlinux.org/index.php/RetroArch) (ArchWiki)
 * [Boxart and Thumbnails](https://docs.libretro.com/guides/roms-playlists-thumbnails/#thumbnails) (docs.libretro.com)
 
 ## Настройка
