@@ -1,7 +1,10 @@
 # Castlevania
 
+**Видео**: Прохождение:
 ## [NES] Castlevania
 * [Akumajō Dracula .Castlevania.(NES)Прохождение, стрим.](https://www.youtube.com/watch?v=7xnos63_-gE&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=4&t=0s) [Стрим канал Raph3 .]
+* [На кухне: Castlevania](https://www.youtube.com/watch?v=XQToWoqnMuI) [Kinamania]
+* [На кухне: Castlevania II](https://www.youtube.com/watch?v=fN1vBEniKqk) [Kinamania]
 
 ## [SNES] Super Castlevania IV
 * [Super Castlevania IV (SNES) Стрим .Прохождение.](https://www.youtube.com/watch?v=SmvUwR1Xm4g&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=2&t=0s) [Стрим канал Raph3 .]
