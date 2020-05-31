@@ -1,24 +1,24 @@
-# Castlevania
+# Castlevania / Akumajou Dracula
 
 **Видео**: Прохождение: [Castlevania](https://www.youtube.com/channel/UC9kuP-CZbP3zWkg8rxwefDg/playlists?view=50&sort=dd&shelf_id=22) [HARDMODE]
 
-## [NES] Castlevania
+## NES
 * [Akumajō Dracula .Castlevania.(NES)Прохождение, стрим.](https://www.youtube.com/watch?v=7xnos63_-gE&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=4&t=0s) [Стрим канал Raph3 .]
 * [На кухне: Castlevania](https://www.youtube.com/watch?v=XQToWoqnMuI) [Kinamania]
 * [На кухне: Castlevania II](https://www.youtube.com/watch?v=fN1vBEniKqk) [Kinamania]
 * Castlevania III - Dracula's Curse: [Kinamania Live! #16](https://www.youtube.com/watch?v=kduYsNEAJTo) [Kinamania]
 
-## [GB] Castlevania
+## GB
 * [Castlevania Adventure (GB) - livestream by Chernokryl](https://www.youtube.com/watch?v=N3IgH75glr4) [TheChernokryl]
 
-## [SNES] Castlevania
+## SNES
 * [На кухне: Super Castlevania IV](https://www.youtube.com/watch?v=L-diLxp1Vwo) [Kinamania]
 * [Super Castlevania IV (SNES) Стрим .Прохождение.](https://www.youtube.com/watch?v=SmvUwR1Xm4g&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=2&t=0s) [Стрим канал Raph3 .]
 * [Castlevania - Dracula XX( SNES) Стрим 01.](https://www.youtube.com/watch?v=Q-g2nXRjNwQ&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=9&t=0s) [Стрим канал Raph3 .]
 
-## [PCE-CD] Akumajou Dracula X - Chi no Rondo - Rondo of Blood
+## PCE-CD
 * [Castlevania: Rondo of Blood ( PC Engine/TurboGrafx-16) Пройдено на 100%.](https://www.youtube.com/watch?v=6-doccU6y64&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=2) [Стрим канал Raph3 .]
 * [На кухне - LIVE! Castlevania: Rondo of Blood](https://www.youtube.com/watch?v=U523rtOAaw8) [Kinamania]
 
-## [PS1] Castlevania Chronicles
+## PS1
 * [Castlevania Chronicles (ps1- Sharp X68000) Стрим](https://www.youtube.com/watch?v=y-SjAPpQf70&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=6&t=0s) [Стрим канал Raph3 .]
