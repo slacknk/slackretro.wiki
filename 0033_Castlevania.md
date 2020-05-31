@@ -8,7 +8,8 @@
 * [На кухне: Castlevania II](https://www.youtube.com/watch?v=fN1vBEniKqk) [Kinamania]
 * Castlevania III - Dracula's Curse: [Kinamania Live! #16](https://www.youtube.com/watch?v=kduYsNEAJTo) [Kinamania]
 
-## [SNES] Super Castlevania IV
+## [SNES] Castlevania
+* [На кухне: Super Castlevania IV](https://www.youtube.com/watch?v=L-diLxp1Vwo) [Kinamania]
 * [Super Castlevania IV (SNES) Стрим .Прохождение.](https://www.youtube.com/watch?v=SmvUwR1Xm4g&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=2&t=0s) [Стрим канал Raph3 .]
 * [Castlevania - Dracula XX( SNES) Стрим 01.](https://www.youtube.com/watch?v=Q-g2nXRjNwQ&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=9&t=0s) [Стрим канал Raph3 .]
 
