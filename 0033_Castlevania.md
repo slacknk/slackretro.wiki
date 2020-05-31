@@ -21,4 +21,4 @@
 * [На кухне - LIVE! Castlevania: Rondo of Blood](https://www.youtube.com/watch?v=U523rtOAaw8) [Kinamania]
 
 ## [PS1] Castlevania Chronicles
-* [Castlevania Chronicles (ps1- Sharp X68000) Стрим](https://www.youtube.com/watch?v=y-SjAPpQf70&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=6&t=0s)
+* [Castlevania Chronicles (ps1- Sharp X68000) Стрим](https://www.youtube.com/watch?v=y-SjAPpQf70&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=6&t=0s) [Стрим канал Raph3 .]
