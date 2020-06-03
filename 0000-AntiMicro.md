@@ -113,6 +113,7 @@ libRETRO -> Getting Started with RetroArch -> [Navigating the GUI](https://www.l
 
 Должно получиться как-то так, если касаться xbox360-gamepad:
 * Retropad_360pad: [![](https://www.team-mediaportal.com/wiki/download/attachments/10454963/Retropad_360pad.png?version=1&modificationDate=1457747436000&api=v2)](https://docs.libretro.com/specs/retropad/)
+  * [Input settings - Mapping](http://www.lakka.tv/doc/Input-settings/) [lakka.tv]
 
 * Отметить хотелось, что это личное предпочтение такое проделывать для RetroArch: Клавиатура + AntiMicro + Геймпад. В самом же в RA все нормально подхватывается: [Настройка emulationstation для windows](https://youtu.be/BuKe7bUm8q8?t=234)
 
