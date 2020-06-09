@@ -53,6 +53,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Chip 'n Dale|0033_Chip-n-Dale]]
 * [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
+* [[Final Fantasy|0033_FF]]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Illusion, MM|0033_Illusion]]
 * [Megaten](0033_1-Megaten)
