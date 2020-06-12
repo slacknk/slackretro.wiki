@@ -54,6 +54,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
 * [[Dizzy|0033_Dizzy]]
+* [[Donald Duck SMS|0033_DD-SMS]]
 * [[Final Fantasy|0033_FF]]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Illusion, MM|0033_Illusion]]
