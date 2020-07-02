@@ -73,6 +73,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 1989 [[Cadash|1989_Cadash]]
 * 1992 [[Mitsume ga Tooru|1992_Mitsumega]]
 * 1992 [[Twinkle Tale|1992_Twinkle-Tale]]
+* 1992 [[Chakan|1992_Chakan]]
 * 1993 [[Final Fight CD|1993_FFight-CD]]
 * 1994 [[Road Rash 3DO|1994_RR3DO]]
 * 1994 [[Mr. Nutz|1994_Mr-Nutz]]
