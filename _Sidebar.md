@@ -46,6 +46,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 
 ### [Links](0032-links)
 ### Game Franchises
+* [[Addams Family, The|0033_Addams-Family]]
 * [[Aero the Acro-Bat|0033_Aero-Acro-Bat]]
 * [[BoF|0033_2-Bof]]
 * [[Castlevania|0033_Castlevania]]
