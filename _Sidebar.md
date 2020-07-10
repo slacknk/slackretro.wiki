@@ -45,6 +45,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Folder-icons](0031_6-Folder-icons)
 
 ### [Links](0032-links)
+
 ### Game Franchises
 * [[Addams Family, The|0033_Addams-Family]]
 * [[Aero the Acro-Bat|0033_Aero-Acro-Bat]]
@@ -77,6 +78,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 1993 [[Final Fight CD|1993_FFight-CD]]
 * 1994 [[Road Rash 3DO|1994_RR3DO]]
 * 1994 [[Mr. Nutz|1994_Mr-Nutz]]
+* 1994 [[Melfand Stories|1994_Melfand-Stories]]
 * 1995 [[Rayman|1995_Rayman]]
 * 1995 [[ToP|1995_ToP]]
 * 1997 [[Wild Arms|1997_WArms]]
