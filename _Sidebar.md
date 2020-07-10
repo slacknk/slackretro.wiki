@@ -76,6 +76,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 1992 [[Twinkle Tale|1992_Twinkle-Tale]]
 * 1992 [[Chakan|1992_Chakan]]
 * 1993 [[Final Fight CD|1993_FFight-CD]]
+* 1993 [[Ninja Baseball Bat Man|1993_nbbatman]]
 * 1994 [[Road Rash 3DO|1994_RR3DO]]
 * 1994 [[Mr. Nutz|1994_Mr-Nutz]]
 * 1994 [[Melfand Stories|1994_Melfand-Stories]]
