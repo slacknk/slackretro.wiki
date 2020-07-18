@@ -1,9 +1,19 @@
 # Metroid
 
-# Metroid [NES]
+## Metroid [NES]
 **Карты**:
 * https://gamefaqs.gamespot.com/nes/519689-metroid/faqs
 * https://vgmaps.com/Atlas/NES/index.htm#Metroid
 
 **Видео**: Прохождение:
 * [Metroid (NES ) Стрим.](https://www.youtube.com/playlist?list=PLdP6c6zU41TN4r7CNQOOqaS7pbvWO5XuD) [Стрим канал Raph3 .] - прохождение хака первого Metroid, в котором есть карта, continues и еще замечено что оружие зигзагом стреляющее сохраняет апгрейд от предыдущего оружие как заморозка.
+
+
+## Metroid [GBA]
+
+### 2004 Metroid: Zero Mission
+* https://gamefaqs.gamespot.com/gba/914982-metroid-zero-mission/faqs
+* https://vgmaps.com/Atlas/GBA/index.htm#MetroidZeroMission
+
+**Видео**: Прохождение:
+* [Metroid - Zero Mission (GBA) Стрим .](https://www.youtube.com/playlist?list=PLdP6c6zU41TN3A3ytS7LapYgY4OPFriBs)
