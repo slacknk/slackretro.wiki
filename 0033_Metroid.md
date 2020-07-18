@@ -22,4 +22,4 @@
 
 ## (Hack) Metroid: Rogue Dawn [NES]
 * [Metroid - Rogue Dawn - Metroid Construction](https://metroidconstruction.com/hack.php?id=441)
-* [a full 100% collection map](https://i.imgur.com/Hi3yysn.png) [reddit](https://www.reddit.com/r/Metroid/comments/60ctu4/metroid_rogue_dawn_v120_huge_update_is_out_give/)
+* [a full 100% collection map](https://i.imgur.com/Hi3yysn.png) [[reddit](https://www.reddit.com/r/Metroid/comments/60ctu4/metroid_rogue_dawn_v120_huge_update_is_out_give/)]
