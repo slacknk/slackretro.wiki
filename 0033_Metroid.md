@@ -20,5 +20,5 @@
 * [Metroid - Zero Mission (GBA) Стрим .](https://www.youtube.com/playlist?list=PLdP6c6zU41TN3A3ytS7LapYgY4OPFriBs) [Raph]
 
 
-## ~Hack~ Metroid: Rogue Dawn (NES)
+## (Hack) Metroid: Rogue Dawn [NES]
 * [Metroid - Rogue Dawn - Metroid Construction](https://metroidconstruction.com/hack.php?id=441)
