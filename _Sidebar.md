@@ -63,6 +63,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Megaten](0033_1-Megaten)
 * [[Metroid|0033_Metroid]]
 * [[Ninja Gaiden|0033_NRyuukenden]]
+* [[Sailor Moon|0033_Sailor-Moon]]
 * [[Shantae|0033_Shantae]]
 * [Splatterhouse](0033_Splatterhouse)
 * [Suikoden](0033_Suikoden)
