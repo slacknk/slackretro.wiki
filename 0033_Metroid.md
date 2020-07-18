@@ -17,4 +17,4 @@
 * https://vgmaps.com/Atlas/GBA/index.htm#MetroidZeroMission
 
 **Видео**: Прохождение:
-* [Metroid - Zero Mission (GBA) Стрим .](https://www.youtube.com/playlist?list=PLdP6c6zU41TN3A3ytS7LapYgY4OPFriBs)
+* [Metroid - Zero Mission (GBA) Стрим .](https://www.youtube.com/playlist?list=PLdP6c6zU41TN3A3ytS7LapYgY4OPFriBs) [Raph]
