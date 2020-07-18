@@ -12,6 +12,7 @@
 ## Metroid [GBA]
 
 ### 2004 Metroid: Zero Mission
+**Карты**:
 * https://gamefaqs.gamespot.com/gba/914982-metroid-zero-mission/faqs
 * https://vgmaps.com/Atlas/GBA/index.htm#MetroidZeroMission
 
