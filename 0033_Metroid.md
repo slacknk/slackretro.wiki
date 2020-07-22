@@ -24,3 +24,4 @@
 * [Metroid - Rogue Dawn - Metroid Construction](https://metroidconstruction.com/hack.php?id=441)
 * [a full 100% collection map](https://i.imgur.com/Hi3yysn.png) [[reddit](https://www.reddit.com/r/Metroid/comments/60ctu4/metroid_rogue_dawn_v120_huge_update_is_out_give/)]
 * [Metroid - Rogue Dawn Map](https://www.deviantart.com/wilhitewarrior/art/Metroid-Rogue-Dawn-Map-761869151) [WilHiteWarrior]
+* Видео: Прохождение: [Metriod - Rogue Dawn (NES) Стрим .](https://www.youtube.com/playlist?list=PLdP6c6zU41TOUNWUdMkkg7tvmN3eV2QNA) [raph]
