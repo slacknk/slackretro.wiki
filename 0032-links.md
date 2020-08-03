@@ -1,3 +1,12 @@
+![https://sourceforge.net/p/pcsx-df/code/HEAD/tree/](https://sourceforge.net/p/pcsx-df/code/HEAD/tree/trunk/pixmaps/pcsx-icon.png?format=raw)
+![https://github.com/AntiMicro/antimicro](https://raw.githubusercontent.com/AntiMicro/antimicro/master/src/images/antimicro.png)
+![https://github.com/hrydgard/ppsspp/](https://raw.githubusercontent.com/hrydgard/ppsspp/master/icons/hicolor/48x48/apps/ppsspp.png)
+![https://github.com/visualboyadvance-m/visualboyadvance-m](https://raw.githubusercontent.com/visualboyadvance-m/visualboyadvance-m/master/src/wx/icons/sizes/48x48/apps/visualboyadvance-m.png)
+![https://github.com/mgba-emu/mgba](https://raw.githubusercontent.com/mgba-emu/mgba/master/res/mgba-48.png)
+![https://github.com/snes9xgit/snes9x](https://raw.githubusercontent.com/snes9xgit/snes9x/master/gtk/data/snes9x_32x32.png)
+
+![http://fantasyanime.com/emuhelp/index](http://fantasyanime.com/images/slide-home5.jpg)
+
 # Ссылки
 Ссылки на прохождения, сейвы, карты, читы, настройки, описания &etc.
 
@@ -14,6 +23,16 @@
 * [PlayStation DataCenter](https://psxdatacenter.com/) (Пример: [SMT-2 [SLPM-86924]](https://psxdatacenter.com/games/J/S/SLPM-86924.html))
 * [GOG Database](https://www.gogdb.org/) (Пример: [Blasphemous](https://www.gogdb.org/product/2068474256))
 * [Libretro Database](https://db.libretro.com/) (Пример: Franchise - [Persona](https://db.libretro.com/franchise/Persona.html))
+
+[
+![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/apps/retroarch.png)
+![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/devices/drive-optical.png)
+![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/apps/gba.png)
+![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/devices/input-mouse.png)
+![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/apps/ds-emulator.png)
+![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/apps/zsnes.png)
+![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/categories/applications-games.png)
+](https://github.com/snwh/moka-icon-theme)
 
 ## YouTube
 ##### YouTube-Walkthrough-100%
@@ -43,4 +62,19 @@
 * [Genesis/SMD](https://www.gamefaqs.com/genesis/916377-genesis/faqs) - Game Genie Codes (GamesFAQs)
 
 # Special Links
+[
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/mame2000.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/81.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/dosbox.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/fceumm.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/nestopia.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/snes9x2002.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/snes9x2005.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/pcsx_rearmed.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/mgba.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/4do.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/genesis_plus_gx.png)
+![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/default.png)
+](https://github.com/libretro/RetroArch)
+
 * Настройка цветов на NES: [Обзор AV Famicom с установленным RGB Mod](https://www.youtube.com/watch?v=cXfyGRYB7J4) - YouTube: Oleg Kerman
