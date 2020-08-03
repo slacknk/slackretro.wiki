@@ -4,6 +4,9 @@
 * [GameFAQs](https://www.gamefaqs.com/) - Video Game Cheats, Reviews, FAQs, Message Boards, and More
 * [MobyGames](http://www.mobygames.com/) - Video Games Database. Credits, Trivia, Reviews, Box Covers, Screenshots
 * Карты уровней: [VGMaps.com](https://vgmaps.com/) (The Video Game Atlas)
+* [RPGClassics](http://www.rpgclassics.com/)
+* [FantasyAnime](http://fantasyanime.com/index) - RPG Video Games, Anime, and more
+* [Final Fantasy Forever](http://ffforever.info/) - Всё о серии Final Fantasy и других ролевых играх Square Enix
 * Обзоры от [Hardcore Gamer](https://hardcoregamer.com/2012/06/12/graveyard-the-adventure-of-little-ralph/7713/)
 * Обзоры от [HG101](http://www.hardcoregaming101.net/harmful-park/)
 
@@ -31,6 +34,13 @@
 * [EmuGamer](https://www.youtube.com/playlist?list=PLhVxFtzB4pA8-wQrS5KV7dH7lLkpYA_1i) - Ранние игры Sony PlayStation 
 ##### YouTube-Настройка и обзор retro-стаффа
 * [ETA PRIME](https://www.youtube.com/user/Mretaprime/) - Tutorials, Retro Emulation and Gameplay
+
+## Читы / Cheats / Cheat Zone (Cheater!)
+* [GameHacking.org](https://gamehacking.org/)
+* [BSFree](http://bsfree.shadowflareindustries.com/) - Codes without the Bull...
+* [CheatZILLA](http://www.cheatzilla.com/): Video game cheats, codes, and hints
+* [GameGenie.com](http://gamegenie.com/) - Offers Game Game Cheats for every system including
+* [Genesis/SMD](https://www.gamefaqs.com/genesis/916377-genesis/faqs) - Game Genie Codes (GamesFAQs)
 
 # Special Links
 * Настройка цветов на NES: [Обзор AV Famicom с установленным RGB Mod](https://www.youtube.com/watch?v=cXfyGRYB7J4) - YouTube: Oleg Kerman
