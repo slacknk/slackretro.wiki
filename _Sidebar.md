@@ -97,6 +97,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 2013 [[Electronic SJoy|2013_Electronic-Super-Joy]]
 * 2013 [[Fist Puncher|2013_Fist-Puncher]]
 * 2013 [[Volgarr|2013_Volgarr]]
+* 2013 [[Guacamelee|2013_Volgarr]]
 * 2014 [[TowerFall|2014_TowerFall]]
 * 2014 [[Shovel Knight|2014_Shovel-Knight]]
 * 2015 [[Axiom Verge|2015_Axiom-Verge]]
