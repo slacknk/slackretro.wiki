@@ -1,0 +1,3 @@
+# Guacamelee! Gold Edition (2013)
+Карты:
+* [Treasure location guide](https://steamcommunity.com/sharedfiles/filedetails/?id=214940561)
