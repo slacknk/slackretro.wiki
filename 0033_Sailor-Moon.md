@@ -23,3 +23,16 @@
 
 Как видно по скриншотам игры представляют собой некий [Streets of Rage](https://www.gamefaqs.com/games/franchise/548-streets-of-rage), но только с girls, отрицать не буду что до Bare Knuckle далеко, но жанр с "иди-и-бей" засчитан. Так же в играх есть различные концовки, в том числе в самой первой: Bishoujo Senshi Sailor Moon, здесь на Genesis надо проходить ее в сложном режиме, тогда в конце будет доступен [после главного босса - дополнительный](https://www.gamefaqs.com/genesis/575755-bishoujo-senshi-sailor-moon/cheats), на SNES от уровня сложности зависит финальная заставка и [если играть на легком](https://www.gamefaqs.com/snes/564188-bishoujo-senshi-sailor-moon/faqs/43132), то сможете пройти всего два уровня. По скорости, картинке и количеству экшена, в порядке _убывания_, лично от меня:
 * Pretty Soldier Sailor Moon [Arcade] > Sailor Moon [Genesis] > Sailor Moon R [SNES] > Sailor Moon [SNES]
+
+**Видео**: [Sailor Moon Games [ProJared - RUS RVV]](https://www.youtube.com/watch?v=TjrPoLGjFeU)
+* [Bishoujo Senshi Sailor Moon [SMD] - Live-stream by Raph](https://www.youtube.com/watch?v=nF7_6Tz4sf4) (Dendy Forever Live)
+* [Bishoujo Senshi Sailor Moon R [SNES] - Live-stream by Raph](https://www.youtube.com/watch?v=niMfHZOYiBQ) (Dendy Forever Live)
+* [Bishoujo Senshi Sailormoon ◆ co-op Прохождение ◆ [Stream Edition]](https://www.youtube.com/watch?v=jCL6THhKjvg) [SNES]
+* [I Play In Game: Sailor Moon\Я Играю В Игру: Сейлор Мун](https://gaming.youtube.com/watch?v=2akUuAN5h4k) [Arcade]
+
+Ссылки на **GameGenie** для тех кому тяжело проходить:
+* [Sega Genesis >> Game Genie >> Sailor Moon](http://bsfree.shadowflareindustries.com/index.php?s=3&d=2&g=2130)
+* [Super Nintendo >> Pro Action Replay >> Sailor Moon](http://bsfree.shadowflareindustries.com/index.php?s=4&d=5&g=4981)
+* [Super Nintendo - Bishoujo Senshi Sailor Moon R - Pro Action Replay Codes](https://www.gamefaqs.com/snes/564189-bishoujo-senshi-sailor-moon-r/faqs/16348)
+
+![](https://s20.postimg.cc/xip4ysat5/screen-170612-060154.png)
