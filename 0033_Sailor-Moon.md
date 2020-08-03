@@ -21,3 +21,5 @@
 ![](https://s20.postimg.cc/gzwss7xyx/screen-170611-084714.png)
 ![](https://s20.postimg.cc/9rl62xl89/screen-170611-074326.png) <- Pretty Soldier SM [Arcade]
 
+Как видно по скриншотам игры представляют собой некий [Streets of Rage](https://www.gamefaqs.com/games/franchise/548-streets-of-rage), но только с girls, отрицать не буду что до Bare Knuckle далеко, но жанр с "иди-и-бей" засчитан. Так же в играх есть различные концовки, в том числе в самой первой: Bishoujo Senshi Sailor Moon, здесь на Genesis надо проходить ее в сложном режиме, тогда в конце будет доступен [после главного босса - дополнительный](https://www.gamefaqs.com/genesis/575755-bishoujo-senshi-sailor-moon/cheats), на SNES от уровня сложности зависит финальная заставка и [если играть на легком](https://www.gamefaqs.com/snes/564188-bishoujo-senshi-sailor-moon/faqs/43132), то сможете пройти всего два уровня. По скорости, картинке и количеству экшена, в порядке _убывания_, лично от меня:
+* Pretty Soldier Sailor Moon [Arcade] > Sailor Moon [Genesis] > Sailor Moon R [SNES] > Sailor Moon [SNES]
