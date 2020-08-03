@@ -11,13 +11,13 @@
 * 1993 - [Bishoujo Senshi Sailor Moon R [SNES]](https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%B8%D0%B3%D1%80_%D0%BF%D0%BE_%D0%BC%D0%BE%D1%82%D0%B8%D0%B2%D0%B0%D0%BC_%C2%AB%D0%A1%D0%B5%D0%B9%D0%BB%D0%BE%D1%80_%D0%9C%D1%83%D0%BD%C2%BB#Sailor_Moon_R_.28Bandai.29_1993)
 
 ![](https://s20.postimg.cc/r168fa0ft/screen-170612-073449.png)
-![](https://s20.postimg.cc/wrwet08ft/screen-170610-073954.png) <- Sailor Moon - Genesis и SNES
+![](https://s20.postimg.cc/wrwet08ft/screen-170610-073954.png) <- SM [SMD/SNES]
 
 ![](https://s20.postimg.cc/x3dv5rovt/screen-170612-044820.png)
 ![](https://s20.postimg.cc/dqmyzhz95/screen-170612-053216.png)
-![](https://s20.postimg.cc/k3249c2bd/screen-170612-054538.png) <- Sailor Moon R - SNES
+![](https://s20.postimg.cc/k3249c2bd/screen-170612-054538.png) <- SM-R [SNES]
 
 ![](https://s20.postimg.cc/qe2qc0e61/screen-170611-071303.png)
 ![](https://s20.postimg.cc/gzwss7xyx/screen-170611-084714.png)
-![](https://s20.postimg.cc/9rl62xl89/screen-170611-074326.png) <- Pretty Soldier Sailor Moon - Arcade
+![](https://s20.postimg.cc/9rl62xl89/screen-170611-074326.png) <- Pretty Soldier SM [Arcade]
 
