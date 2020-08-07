@@ -1,1 +1,4 @@
 # Dust: An Elysian Tail
+* [Hidden Cove Walkthrough](https://moshimushi.net/2017/03/31/dust-an-elysian-tail-hidden-cove-walkthrough/)
+* [Steam-Guide](https://steamcommunity.com/app/236090/guides/)
+* [Locations (Dust)](https://elysiantail.fandom.com/wiki/Category:Locations_(Dust))
