@@ -69,6 +69,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Shantae|0033_Shantae]]
 * [[Silent Hill|0033_Silent-Hill]]
 * [Splatterhouse](0033_Splatterhouse)
+* [[Streets of Rage|0033_SoR]]
 * [Suikoden](0033_Suikoden)
 * [[Taz-Mania|0033_Taz-Mania]]
 * [[TMNT|0033_TMNT]]
