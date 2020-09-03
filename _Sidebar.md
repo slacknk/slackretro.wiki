@@ -65,6 +65,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Megaten](0033_1-Megaten)
 * [[Metroid|0033_Metroid]]
 * [[Ninja Gaiden|0033_NRyuukenden]]
+* [[Resident Evil|0033_RE]]
 * [[Sailor Moon|0033_Sailor-Moon]]
 * [[Shantae|0033_Shantae]]
 * [[Silent Hill|0033_Silent-Hill]]
