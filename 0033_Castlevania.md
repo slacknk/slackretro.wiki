@@ -1,6 +1,6 @@
 # Castlevania / Akumajou Dracula
-**Сайт**, посвященный серии игр Castlevania: [Сайт полностью посвящен Castlevania, Vampire Hunter D](http://www.castleofdracula.com.ru/index.htm)
-**Видео**: Прохождение: [Castlevania](https://www.youtube.com/channel/UC9kuP-CZbP3zWkg8rxwefDg/playlists?view=50&sort=dd&shelf_id=22) [HARDMODE]
+* **Сайт** [полностью посвященый Castlevania, Vampire Hunter D](http://www.castleofdracula.com.ru/index.htm)
+* **Видео**: Прохождение: [Castlevania](https://www.youtube.com/channel/UC9kuP-CZbP3zWkg8rxwefDg/playlists?view=50&sort=dd&shelf_id=22) [HARDMODE]
 
 ## NES
 * [Akumajō Dracula .Castlevania.(NES)Прохождение, стрим.](https://www.youtube.com/watch?v=7xnos63_-gE&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=4&t=0s) [Стрим канал Raph3 .]
