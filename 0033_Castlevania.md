@@ -22,3 +22,4 @@
 
 ## PS1
 * [Castlevania Chronicles (ps1- Sharp X68000) Стрим](https://www.youtube.com/watch?v=y-SjAPpQf70&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=6&t=0s) [Стрим канал Raph3 .]
+* [Castlevania: Symphony of the Night (PS1) Стрим .](https://www.youtube.com/playlist?list=PLdP6c6zU41TPhUN5JqLIkEa5jXyqlJBfa) [Стрим канал Raph3 .] 
