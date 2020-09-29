@@ -16,6 +16,9 @@
 * [Super Castlevania IV (SNES) Стрим .Прохождение.](https://www.youtube.com/watch?v=SmvUwR1Xm4g&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=2&t=0s) [Стрим канал Raph3 .]
 * [Castlevania - Dracula XX( SNES) Стрим 01.](https://www.youtube.com/watch?v=Q-g2nXRjNwQ&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=9&t=0s) [Стрим канал Raph3 .]
 
+## SMD
+* [Castlevania: Bloodlines](https://youtu.be/jX_6WGIIHDI?list=PLSdGc7J72Mjdj_wBJoOqL3kNMc7CVTU38&t=3186) [Pixel_Devil Cтримы - На минималках]
+
 ## PCE-CD
 * [Castlevania: Rondo of Blood ( PC Engine/TurboGrafx-16) Пройдено на 100%.](https://www.youtube.com/watch?v=6-doccU6y64&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=2) [Стрим канал Raph3 .]
 * [На кухне - LIVE! Castlevania: Rondo of Blood](https://www.youtube.com/watch?v=U523rtOAaw8) [Kinamania]
