@@ -50,6 +50,7 @@
 * [Pixel_Devil / Russian Geek](https://www.youtube.com/user/PxlDevil)
 * [Kinamania](https://www.youtube.com/user/Kinaman88)
 * [Retro Vision](https://www.youtube.com/playlist?list=PLNlA4NLsjeKFTQfux768U5fT-ceTWAAu5) - All PlayStation One Games 
+* [Top 200 Japan-only PS1 games](https://www.youtube.com/watch?v=YSlGv9aFk4o) [Redd Arremer]
 * [EmuGamer](https://www.youtube.com/playlist?list=PLhVxFtzB4pA8-wQrS5KV7dH7lLkpYA_1i) - Ранние игры Sony PlayStation 
 ##### YouTube-Настройка и обзор retro-стаффа
 * [ETA PRIME](https://www.youtube.com/user/Mretaprime/) - Tutorials, Retro Emulation and Gameplay
