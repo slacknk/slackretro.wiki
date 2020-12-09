@@ -18,6 +18,7 @@
 
 ## SMD
 * [Castlevania: Bloodlines](https://youtu.be/jX_6WGIIHDI?list=PLSdGc7J72Mjdj_wBJoOqL3kNMc7CVTU38&t=3186) [Pixel_Devil Cтримы - На минималках]
+* [На кухне: Castlevania - Bloodlines](https://www.youtube.com/watch?v=5Gh351IECNU) [Kinamania]
 
 ## PCE-CD
 * [Castlevania: Rondo of Blood ( PC Engine/TurboGrafx-16) Пройдено на 100%.](https://www.youtube.com/watch?v=6-doccU6y64&list=PLdP6c6zU41TMrqeKAOn97CsC5h64u1YP2&index=2) [Стрим канал Raph3 .]
