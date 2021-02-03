@@ -74,6 +74,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Suikoden](0033_Suikoden)
 * [[Taz-Mania|0033_Taz-Mania]]
 * [[TMNT|0033_TMNT]]
+* [[Wild ARMs|0033_WARMs]]
 * [[Wonder Boy|0033_WB-MW]]
 * [[Zelda|0033_Zelda]]
 
@@ -90,7 +91,6 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 1994 [[Melfand Stories|1994_Melfand-Stories]]
 * 1995 [[Rayman|1995_Rayman]]
 * 1995 [[ToP|1995_ToP]]
-* 1997 [[Wild Arms|1997_WArms]]
 * 1997 [[Elemental Gearbolt|1997_EGearbolt]]
 * 2002 [[C-12|2002_C-12]]
 
