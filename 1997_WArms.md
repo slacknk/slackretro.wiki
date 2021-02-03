@@ -14,5 +14,7 @@
 [![](https://i.ytimg.com/vi/NKUF8d558yE/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLB5SShbXIEGW2xLNM9KVfFzuGmf-g) ![](https://i.ytimg.com/vi/84xo6ONpbwE/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLB29ceIeA9EkeM4AvnwIreKc9MHEg) ![](https://i.ytimg.com/vi/8oewfHsiR0M/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAeoBPFyub3Gbk3CYdmCmVkBSGEiw)](https://www.youtube.com/playlist?list=PL6BLLBh7--ia7KQk6PVCIGfP1ummxy9qO)
 
 
-### Wild Arms II
+### Wild Arms II (2000)
+[![](https://gamefaqs1.cbsistatic.com/box/4/5/8/9458_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/4/6/1/9461_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/0/1/6/219016.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/0/2/1/219021.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/0/3/7/219037.jpg)](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2)
+
 * Прохождение: [Wild ARMs 2 – Guide and Walkthrough](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs/30485) (by Syonyx) [GameFAQs]
