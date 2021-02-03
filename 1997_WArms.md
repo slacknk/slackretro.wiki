@@ -13,4 +13,6 @@
 ## Wild Arms II (2000)
 [![](https://gamefaqs1.cbsistatic.com/box/4/5/8/9458_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/box/4/6/1/9461_thumb.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/0/1/6/219016.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/0/2/1/219021.jpg) ![](https://gamefaqs1.cbsistatic.com/screen/thumb/0/3/7/219037.jpg)](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2)
 
+[![](https://psxdatacenter.com/images/covers/U/W/SCUS-94484.jpg) ![](https://psxdatacenter.com/images/screens/U/W/SCUS-94484/ss4.jpg)](https://psxdatacenter.com/games/U/W/SCUS-94484.html)
+
 * Прохождение: [Wild ARMs 2 – Guide and Walkthrough](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs/30485) (by Syonyx) [GameFAQs]
