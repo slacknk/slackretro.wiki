@@ -15,4 +15,4 @@
 
 [![](https://psxdatacenter.com/images/covers/U/W/SCUS-94484.jpg) ![](https://psxdatacenter.com/images/screens/U/W/SCUS-94484/ss4.jpg)](https://psxdatacenter.com/games/U/W/SCUS-94484.html)
 
-* Прохождение: [Wild ARMs 2 – Guide and Walkthrough](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs/30485) (by Syonyx) [GameFAQs]
+* Прохождение: Wild ARMs 2 – Guide and Walkthrough [Syonyx](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs/30485) / [Tricky](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs/46980) [GameFAQs]
