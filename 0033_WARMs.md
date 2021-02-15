@@ -16,7 +16,7 @@
 [![](https://psxdatacenter.com/images/covers/U/W/SCUS-94484.jpg) ![](https://psxdatacenter.com/images/screens/U/W/SCUS-94484/ss4.jpg)](https://psxdatacenter.com/games/U/W/SCUS-94484.html)
 
 * Прохождение: Wild ARMs 2 – Guide and Walkthrough [Syonyx](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs/30485) / [Tricky](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs/46980) [GameFAQs]
-* Карты, заклинания и прочее: [Wild Arms 2 Shrine](http://shrines.rpgclassics.com/psx/wa2/), [GameFAQs](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs), 
+* Карты, заклинания и прочее: [Wild Arms 2 Shrine](http://shrines.rpgclassics.com/psx/wa2/), [GameFAQs](https://gamefaqs.gamespot.com/ps/913703-wild-arms-2/faqs)
 * Видео: [Wild Arms 2 (PS1)](https://www.youtube.com/playlist?list=PL6BLLBh7--iZmHrMYMo55IwdUUJ3dvc1d) [ramix] - пройденно по сюжету
 
 [![](https://i.ytimg.com/vi/iyCERnjVNus/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAL5Z0pDoXGESDW2suuhVcUyrFueg) ![](https://i.ytimg.com/vi/DVKV8ZeU1YY/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAMb9zhwXC-LyipG3rQHBTMHjCSmg) ![](https://i.ytimg.com/vi/VpmdV6zROME/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLA0S1QaBTrfTYrHtMjB9qxv5jyJrg)](https://www.youtube.com/playlist?list=PL6BLLBh7--iZmHrMYMo55IwdUUJ3dvc1d)
