@@ -62,6 +62,7 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/rtcw.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/solarus.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/stardew-valley.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/runescape.svg)
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/tomb-raider.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/trine.svg)
