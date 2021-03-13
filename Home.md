@@ -1,6 +1,15 @@
 #### Welcome to the ` slackretro.wiki ` !
 ![RetroPie](https://github.com/RetroPie/EmulationStation/blob/master/resources/cartridge.svg) ![nestopia](https://github.com/0ldsk00l/nestopia/blob/master/icons/128/nestopia.png)
 
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/guacamelee.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/guacamelee-gold-edition.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/pace.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/quake4.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/quake-armagon.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/quake-dissolution.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/rise-of-the-tomb-raider.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/shadow-of-the-tomb-raider.svg)
+
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/jstest-gtk.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/ue4editor.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/warmux.svg)
