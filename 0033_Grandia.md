@@ -16,5 +16,4 @@
 * [Grandia by Edward_Tohr](https://lparchive.org/Grandia/) [Let's Play]
 * [The PlayStation Grandia Walkthrough](https://cyberian.tripod.com/Grandia/ghframe.htm)
 * [PlayStation - Grandia - The Spriters Resource](https://www.spriters-resource.com/playstation/grandia/)
-* [Grandia cloth world map](https://twitter.com/SaturnMemories/status/661174367913508865) + [cloth map](https://randomisedgaming.tumblr.com/post/157526508957)
-  * [UK Official Sega Saturn magazine](https://twitter.com/RetroGameGeeks/status/909053143182450689)
+* [Grandia cloth world map](https://twitter.com/SaturnMemories/status/661174367913508865) + [cloth map](https://randomisedgaming.tumblr.com/post/157526508957) + [UK Official Sega Saturn magazine](https://twitter.com/RetroGameGeeks/status/909053143182450689)
