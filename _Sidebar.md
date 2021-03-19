@@ -54,6 +54,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Castlevania|0033_Castlevania]]
 * [[Capcom Fighting|0033_Capcom-Fighting]]
 * [[Chip 'n Dale|0033_Chip-n-Dale]]
+* [[Clock Tower|0033_ClockTower]]
 * [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
 * [[Dizzy|0033_Dizzy]]
