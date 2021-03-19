@@ -60,6 +60,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Donald Duck SMS|0033_DD-SMS]]
 * [[Final Fantasy|0033_FF]]
 * [[Golden Axe|0033_Golden-Axe]]
+* [[Grandia|0033_Grandia]]
 * [[Illusion, MM|0033_Illusion]]
 * [[Magical Quest, MM|0033_MQ-MM]]
 * [Megaten](0033_1-Megaten)
