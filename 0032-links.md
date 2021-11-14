@@ -18,6 +18,7 @@
 * [Final Fantasy Forever](http://ffforever.info/) - Всё о серии Final Fantasy и других ролевых играх Square Enix
 * Обзоры от [Hardcore Gamer](https://hardcoregamer.com/2012/06/12/graveyard-the-adventure-of-little-ralph/7713/)
 * Обзоры от [HG101](http://www.hardcoregaming101.net/harmful-park/)
+* [The Let's Play Archive](https://lparchive.org)
 
 ## Databases
 * [PlayStation DataCenter](https://psxdatacenter.com/) (Пример: [SMT-2 [SLPM-86924]](https://psxdatacenter.com/games/J/S/SLPM-86924.html))
