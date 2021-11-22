@@ -50,6 +50,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 ### Game Franchises
 * [[Addams Family, The|0033_Addams-Family]]
 * [[Aero the Acro-Bat|0033_Aero-Acro-Bat]]
+* [[Alone in the Dark|0033_AitD]]
 * [[BoF|0033_2-Bof]]
 * [[Castlevania|0033_Castlevania]]
 * [[Capcom Fighting|0033_Capcom-Fighting]]
