@@ -33,11 +33,9 @@
 
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nwn.svg)
-
-
-
-
-
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/trine.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/braid.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/broken-sword.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/citra.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/epsxe.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/ppsspp.svg)
@@ -49,23 +47,15 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/distributor-logo-windows.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/discord.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/livestreamer-twitch-gui.svg)
-
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/trine.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/braid.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/broken-sword.svg)
-
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/kodi.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/opensonic.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/solarus.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/stardew-valley.svg)
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/0ad.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/angry-birds.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/crusader-kings.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/fgmk.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/kodi.svg)
-
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/opensonic.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/solarus.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/stardew-valley.svg)
-
-
 
 
 `#RetroEmulation` `#RetroGaming` `#Tutorials`
