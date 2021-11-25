@@ -60,6 +60,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Dino Crisis|0033_Dino-Crisis]]
 * [[Dizzy|0033_Dizzy]]
 * [[Donald Duck SMS|0033_DD-SMS]]
+* [[Doom|0033_Doom]]
 * [[Final Fantasy|0033_FF]]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Grandia|0033_Grandia]]
