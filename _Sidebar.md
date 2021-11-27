@@ -58,6 +58,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Clock Tower|0033_ClockTower]]
 * [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
+* [[Discworld|0033_Discworld]]
 * [[Dizzy|0033_Dizzy]]
 * [[Donald Duck SMS|0033_DD-SMS]]
 * [[Doom|0033_Doom]]
