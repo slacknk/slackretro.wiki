@@ -79,4 +79,6 @@
 ![](https://raw.githubusercontent.com/libretro/RetroArch/master/pkg/ctr/assets/default.png)
 ](https://github.com/libretro/RetroArch)
 
-* Настройка цветов на NES: [Обзор AV Famicom с установленным RGB Mod](https://www.youtube.com/watch?v=cXfyGRYB7J4) - YouTube: Oleg Kerman
+* Настройка цветов на NES: [Обзор AV Famicom с установленным RGB Mod](https://www.youtube.com/watch?v=cXfyGRYB7J4) [Oleg Kerman]
+* [Хорошая картинка на современных тв ДЕШЕВО! / Обзор RetroScaler2X для ретро консолей](https://www.youtube.com/watch?v=1LoiCvIt1sM) [Pixel_Devil Live]
+
