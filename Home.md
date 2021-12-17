@@ -11,6 +11,8 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/mame.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/distributor-logo-zenwalk.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/itch.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/opensonic.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/sid-meiers-civilization-beyond-earth.svg)
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/quake.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/quake2.svg)
@@ -22,17 +24,21 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/penumbra-requiem.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/amnesia-dark-decent.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/halflife-2.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/solarus.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/amd.svg)
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/pace.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/chocolate-doom.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/doom3.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/rtcw.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/wolfenstein.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/duke-nukem-3d-megaton-edition.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/0ad.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/trine.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/braid.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/broken-sword.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/crusader-kings.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nwn.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/livestreamer-twitch-gui.svg)
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/tomb-raider.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/rise-of-the-tomb-raider.svg)
@@ -44,16 +50,8 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/world-of-tanks.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/war-thunder.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/stardew-valley.svg)
-
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nwn.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/discord.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/livestreamer-twitch-gui.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/kodi.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/opensonic.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/solarus.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/angry-birds.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/crusader-kings.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/amd.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/sid-meiers-civilization-beyond-earth.svg)
+![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/discord.svg)
+
 
 `#RetroEmulation` `#RetroGaming` `#Tutorials`
