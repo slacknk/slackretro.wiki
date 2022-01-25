@@ -18,6 +18,7 @@
 * [Input: xpad – add support for SteelSeries Stratus Duo](https://www.fclose.com/linux-kernels/tag/steelseries-com/)
   * [Win] [Stratus Duo 4 Light Blinking](https://www.reddit.com/r/steelseries/comments/b66ock/stratus_duo_4_light_blinking/) + [Stratus XL](https://www.reddit.com/r/steelseries/comments/4giebi/steel_series_stratus_xl_all_4_led_lights_blinking/)
   * [Fix for Windows 10 connectivity problem](https://www.amazon.com/SteelSeries-Stratus-Wireless-Gaming-Controller/dp/B07N3C4RLM)
+  * Stratus duo Bluetooth: guide button it [opens chrome](https://www.reddit.com/r/steelseries/comments/c4jbt9/stratus_duo_bluetooth/) + [pulling up internet explorer](https://www.reddit.com/r/steelseries/comments/no3klh/stratus_duo_windows_10_hotkeys/)
 
 ## Установка
 
