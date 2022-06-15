@@ -81,4 +81,4 @@
 
 * Настройка цветов на NES: [Обзор AV Famicom с установленным RGB Mod](https://www.youtube.com/watch?v=cXfyGRYB7J4) [Oleg Kerman]
 * [Хорошая картинка на современных тв ДЕШЕВО! / Обзор RetroScaler2X для ретро консолей](https://www.youtube.com/watch?v=1LoiCvIt1sM) [Pixel_Devil Live]
-
+* [Всё о геймпадах](http://zamhomegamepad.blogspot.com/) ([Xbox One геймпад в реалиях ПК](https://overclockers.ru/blog/ZAMHome/show/20657/xbox_one_gejmpad_v_realijah_pk))
