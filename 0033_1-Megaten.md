@@ -66,6 +66,7 @@ Jeepy_GCTH]
 [![](https://psxdatacenter.com/images/thumbs/U/P/SLUS-01158/SLUS-01158-F-ALL.jpg)](https://psxdatacenter.com/games/U/P/SLUS-01158.html)
 
 ## Persona / Revelations: Persona
+* [FAQs and FAQ-Like Information](http://alexandria.rpgclassics.com/game.php?game=702)
 * [Game Shark Codes](http://gomorning.com/velvetroom/game/game.html)
 * Видео: Прохождение:
   * PS1: [PlayStation (NTSC-J) - Revelations: Persona (USA)](https://www.youtube.com/playlist?list=PLFrTKrKrwY-HPnM_gKdxaCIZ5g9TZR9tJ) [Freez_Izzy]
