@@ -65,6 +65,12 @@ Jeepy_GCTH]
 [![](https://psxdatacenter.com/images/thumbs/U/P/SLUS-00339/SLUS-00339-F-ALL.jpg)](https://psxdatacenter.com/games/U/P/SLUS-00339.html)
 [![](https://psxdatacenter.com/images/thumbs/U/P/SLUS-01158/SLUS-01158-F-ALL.jpg)](https://psxdatacenter.com/games/U/P/SLUS-01158.html)
 
+## Persona / Revelations: Persona
+* [Game Shark Codes](http://gomorning.com/velvetroom/game/game.html)
+* Видео: Прохождение:
+  * PS1: [PlayStation (NTSC-J) - Revelations: Persona (USA)](https://www.youtube.com/playlist?list=PLFrTKrKrwY-HPnM_gKdxaCIZ5g9TZR9tJ) [Freez_Izzy]
+  * PSP: [RPGMania №23. Shin Megami Tensei: Persona (PSP)](https://www.youtube.com/playlist?list=PL6BLLBh7--iazKZGg7XPaO3eZZ9kjaIgl) [ramix57]
+
 ## Видео
 * [Что такое Persona и Megami Tensei? | FAQ по серии](https://www.youtube.com/watch?v=EL4_6frK6oM) [Seraph]
 * [История серии Persona. MegaTen -> SMT -> SMT: If...](https://www.youtube.com/watch?v=vzkL4nQU8bk) [JasonTheBlend]
