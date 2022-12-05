@@ -7,6 +7,8 @@
 ](https://gamefaqs.gamespot.com/genesis/563316-chakan/images)
 
 * Обзор - [Game Range#4: Chakan The Forever Man (Чакан Вечный человек)](https://www.youtube.com/watch?v=mfrmRFjBfyU) by GameButler
-* Прохождение - [Video Walkthrough - Chakan: The Forever Man](https://www.youtube.com/watch?v=wDH4kxVHZXg) by SaikyoMog
+* Прохождение:
+  * [Video Walkthrough - Chakan: The Forever Man](https://www.youtube.com/watch?v=wDH4kxVHZXg) [SaikyoMog]
+  * [Chakan: The Forever Man Прохождение (Sega Rus)](https://www.youtube.com/watch?v=J_9gEHqLKYI) [Ретро Канал CHIPaev'a]
 * Читы: GameHacking.org - [Chakan - The Forever Man (USA, Europe)](http://gamehacking.org/game/14887)
   * рабочий RAW для Infinite Health: `FFC0D0:0012`
