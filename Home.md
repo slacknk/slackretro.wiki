@@ -6,7 +6,6 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/fuse-emulator.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/epsxe.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/ppsspp.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/mame.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/distributor-logo-zenwalk.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/itch.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/sid-meiers-civilization-beyond-earth.svg)
