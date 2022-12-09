@@ -24,7 +24,6 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/amnesia-dark-decent.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/halflife-2.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/solarus.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/amd.svg)
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/pace.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/chocolate-doom.svg)
@@ -37,7 +36,6 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/broken-sword.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nwn.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/livestreamer-twitch-gui.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/discord.svg)
 
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/ue4editor.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/warmux.svg)
