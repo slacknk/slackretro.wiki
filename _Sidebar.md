@@ -86,16 +86,22 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 ### Reviews. Retro
 * 1988 [[Ys|1988_Ys]]
 * 1989 [[Cadash|1989_Cadash]]
+
 * 1992 [[Mitsume ga Tooru|1992_Mitsumega]]
 * 1992 [[Twinkle Tale|1992_Twinkle-Tale]]
 * 1992 [[Chakan|1992_Chakan]]
+
 * 1993 [[Final Fight CD|1993_FFight-CD]]
 * 1993 [[Ninja Baseball Bat Man|1993_nbbatman]]
+
 * 1994 [[Road Rash 3DO|1994_RR3DO]]
 * 1994 [[Mr. Nutz|1994_Mr-Nutz]]
 * 1994 [[Melfand Stories|1994_Melfand-Stories]]
+* 1994 [[Tick, The|1994_The-Tick]]
+
 * 1995 [[Rayman|1995_Rayman]]
 * 1995 [[ToP|1995_ToP]]
+
 * 1997 [[Elemental Gearbolt|1997_EGearbolt]]
 * 2002 [[C-12|2002_C-12]]
 
