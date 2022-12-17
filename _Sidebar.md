@@ -51,6 +51,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Addams Family, The|0033_Addams-Family]]
 * [[Aero the Acro-Bat|0033_Aero-Acro-Bat]]
 * [[Alone in the Dark|0033_AitD]]
+* [[Batman|0033_Batman]]
 * [[BoF|0033_2-Bof]]
 * [[Castlevania|0033_Castlevania]]
 * [[Capcom Fighting|0033_Capcom-Fighting]]
