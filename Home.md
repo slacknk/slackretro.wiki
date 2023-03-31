@@ -32,7 +32,6 @@
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/0ad.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/trine.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/braid.svg)
-![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/broken-sword.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/nwn.svg)
 ![Numix Project](https://github.com/numixproject/numix-core/blob/master/icons/square/48/livestreamer-twitch-gui.svg)
 
