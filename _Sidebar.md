@@ -11,6 +11,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[./play.it|0000-dotslashplay.it]]
 * [[Loki|0000_Loki-Entertainment-Software]]
 * [[piu-piu-SH|0000_piu-piu-SH]]
+* [[Gamepads|0000_gamepads]] - F710
 
 |-----------------------------------|
 ## 1. libRETRO
