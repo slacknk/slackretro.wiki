@@ -68,6 +68,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Grandia|0033_Grandia]]
 * [[Illusion, MM|0033_Illusion]]
+* [[Kunio-kun|0033_Kunio-kun]]
 * [[Magical Quest, MM|0033_MQ-MM]]
 * [Megaten](0033_1-Megaten)
 * [[Metroid|0033_Metroid]]
