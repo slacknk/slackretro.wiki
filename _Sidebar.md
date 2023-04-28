@@ -108,6 +108,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 2010 [[Amnesia|2010_Amnesia]]
 * 2010 [[Shank|2010_Shank]]
 * 2012 [[Hotline Miami|2012_Hotline-Miami]]
+* 2013 [[The Dark Mod|2013_TDM]]
 * 2013 [[Electronic SJoy|2013_Electronic-Super-Joy]]
 * 2013 [[Fist Puncher|2013_Fist-Puncher]]
 * 2013 [[Volgarr|2013_Volgarr]]
