@@ -64,6 +64,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Discworld|0033_Discworld]]
 * [[Dizzy|0033_Dizzy]]
 * [[Donald Duck SMS|0033_DD-SMS]]
+* [[Donkey Kong Country|0033_DKC]]
 * [[Doom|0033_Doom]]
 * [[Final Fantasy|0033_FF]]
 * [[Golden Axe|0033_Golden-Axe]]
