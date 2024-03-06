@@ -126,6 +126,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 2017 [Wonder Boy](2017_WB)
 
 ### Reviews. Games-proton
+* 2008 [[Bully: Scholarship Edition|2008_Bully]]
 * 2017 [[Mummy Dem.|2017_Mummy-Demastered]]
 * 2019 [[Blasphemous|2019_Blasphemous]]
 
