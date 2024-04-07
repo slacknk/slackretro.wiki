@@ -1,5 +1,6 @@
 # Bully: Scholarship Edition (2008)
 * [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Bully:_Scholarship_Edition)
+* [История компании Rockstar. Часть 8: Midnight Club 3 & 4, Bully, The Warriors...](https://www.youtube.com/watch?v=OZGfhoxjvJw) [[StopGame](https://stopgame.ru/show/94620/istoriya_kompanii_rockstar_chast_8_midnight_club_3_4_bully_the_warriors?compilation=56)]
 * Прохождение: 
   * [«Лучшие компьютерные игры» №12 (85) декабрь 2008](http://www.lki.ru/text.php?id=4738)
   * [Прохождение уроков](https://libertycity.ru/articles/bully-articles/)
