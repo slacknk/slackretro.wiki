@@ -73,6 +73,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Kunio-kun|0033_Kunio-kun]]
 * [[Magical Quest, MM|0033_MQ-MM]]
 * [Megaten](0033_1-Megaten)
+* [[Mario|0033_Mario]]
 * [[Metroid|0033_Metroid]]
 * [[Ninja Gaiden|0033_NRyuukenden]]
 * [[Resident Evil|0033_RE]]
