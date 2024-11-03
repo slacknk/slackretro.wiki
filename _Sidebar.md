@@ -126,6 +126,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * 2016 [[Owlboy|2016_Owlboy]]
 * 2017 [[Hollow Knight|2017_Hollow-Knight]]
 * 2017 [Wonder Boy](2017_WB)
+* 2018 [DUSK](2018_DUSK)
 
 ### Reviews. Games-proton
 * 2008 [[Bully: Scholarship Edition|2008_Bully]]
