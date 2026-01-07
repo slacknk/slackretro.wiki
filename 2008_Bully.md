@@ -5,8 +5,8 @@
 * [История компании Rockstar. Часть 8: Midnight Club 3 & 4, Bully, The Warriors...](https://www.youtube.com/watch?v=OZGfhoxjvJw) [[StopGame](https://stopgame.ru/show/94620/istoriya_kompanii_rockstar_chast_8_midnight_club_3_4_bully_the_warriors?compilation=56)]
 
 ### 100% Completion
-[Прохождение игры на 100%](https://steamcommunity.com/sharedfiles/filedetails/?id=549724652) (by D.River)
-[Achieving 100% Completion](https://bully.fandom.com/wiki/100%25_Completion#Achieving_100%_Completion)
+* [Прохождение игры на 100%](https://steamcommunity.com/sharedfiles/filedetails/?id=549724652) (by D.River)
+* [Achieving 100% Completion](https://bully.fandom.com/wiki/100%25_Completion#Achieving_100%_Completion)
 * Collectibles:
   * [𝐁𝐔𝐋𝐋𝐘 | Location of All Collectibles](https://steamcommunity.com/sharedfiles/filedetails/?id=2856168484) (by eltorga)
   * [Bully - Tombstone Locations (After Halloween!)](https://www.youtube.com/watch?v=YHBxod45q2w) (by [JWW](https://www.youtube.com/@JWWYOUTUBE))
