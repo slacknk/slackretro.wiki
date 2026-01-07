@@ -1,17 +1,21 @@
 # Bully: Scholarship Edition (2008)
 * [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Bully:_Scholarship_Edition)
-* [История компании Rockstar. Часть 8: Midnight Club 3 & 4, Bully, The Warriors...](https://www.youtube.com/watch?v=OZGfhoxjvJw) [[StopGame](https://stopgame.ru/show/94620/istoriya_kompanii_rockstar_chast_8_midnight_club_3_4_bully_the_warriors?compilation=56)]
+* [StrategyWiki](https://strategywiki.org/wiki/Bully)
 * [«Лучшие компьютерные игры» №12 (85) декабрь 2008](http://www.lki.ru/text.php?id=4738)
+* [История компании Rockstar. Часть 8: Midnight Club 3 & 4, Bully, The Warriors...](https://www.youtube.com/watch?v=OZGfhoxjvJw) [[StopGame](https://stopgame.ru/show/94620/istoriya_kompanii_rockstar_chast_8_midnight_club_3_4_bully_the_warriors?compilation=56)]
 
 ### 100% Completion
+[Прохождение игры на 100%](https://steamcommunity.com/sharedfiles/filedetails/?id=549724652) (by D.River)
+[Achieving 100% Completion](https://bully.fandom.com/wiki/100%25_Completion#Achieving_100%_Completion)
 * Collectibles:
   * [𝐁𝐔𝐋𝐋𝐘 | Location of All Collectibles](https://steamcommunity.com/sharedfiles/filedetails/?id=2856168484) (by eltorga)
+  * [Bully - Tombstone Locations (After Halloween!)](https://www.youtube.com/watch?v=YHBxod45q2w) (by [JWW](https://www.youtube.com/@JWWYOUTUBE))
 * Lessons:
   * [Прохождение уроков](https://libertycity.ru/articles/bully-articles/) (libertycity.ru)
   * [ВСЕ ОТВЕТЫ К УРОКАМ "ГРАММАТИКА, МАТЕМАТИКА,ГЕОГРАФИЯ"](https://steamcommunity.com/sharedfiles/filedetails/?id=2482268932) (by zebeg33)
   * [Ответы на "Грамматика на русском"](https://steamcommunity.com/sharedfiles/filedetails/?id=1967219762) (by szavalnyuk)
 * Yearbook:
-  * [Bully | All Yearbook Picture Locations](https://www.youtube.com/watch?v=73uagYjkHxI) [[XGamerGX](https://www.youtube.com/@XGamerGX)]
+  * [Bully | All Yearbook Picture Locations](https://www.youtube.com/watch?v=73uagYjkHxI) (by [XGamerGX](https://www.youtube.com/@XGamerGX)])
   * [Все ученики для Выпускного альбома](https://steamcommunity.com/sharedfiles/filedetails/?id=2788724607) (by #hedon1smCEO)
 
 ## Updated Classic: Bully Scholarship Edition
