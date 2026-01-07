@@ -1,14 +1,18 @@
 # Bully: Scholarship Edition (2008)
 * [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Bully:_Scholarship_Edition)
 * [История компании Rockstar. Часть 8: Midnight Club 3 & 4, Bully, The Warriors...](https://www.youtube.com/watch?v=OZGfhoxjvJw) [[StopGame](https://stopgame.ru/show/94620/istoriya_kompanii_rockstar_chast_8_midnight_club_3_4_bully_the_warriors?compilation=56)]
-* Прохождение: 
-  * [«Лучшие компьютерные игры» №12 (85) декабрь 2008](http://www.lki.ru/text.php?id=4738)
-  * [Прохождение уроков](https://libertycity.ru/articles/bully-articles/)
+* [«Лучшие компьютерные игры» №12 (85) декабрь 2008](http://www.lki.ru/text.php?id=4738)
 
 ### 100% Completion
+* Collectibles:
+  * [𝐁𝐔𝐋𝐋𝐘 | Location of All Collectibles](https://steamcommunity.com/sharedfiles/filedetails/?id=2856168484) (by eltorga)
+* Lessons:
+  * [Прохождение уроков](https://libertycity.ru/articles/bully-articles/) (libertycity.ru)
+  * [ВСЕ ОТВЕТЫ К УРОКАМ "ГРАММАТИКА, МАТЕМАТИКА,ГЕОГРАФИЯ"](https://steamcommunity.com/sharedfiles/filedetails/?id=2482268932) (by zebeg33)
+  * [Ответы на "Грамматика на русском"](https://steamcommunity.com/sharedfiles/filedetails/?id=1967219762) (by szavalnyuk)
 * Yearbook:
   * [Bully | All Yearbook Picture Locations](https://www.youtube.com/watch?v=73uagYjkHxI) [[XGamerGX](https://www.youtube.com/@XGamerGX)]
-  * [Все ученики для Выпускного альбома](https://steamcommunity.com/sharedfiles/filedetails/?id=2788724607) [От #hedon1smCEO]
+  * [Все ученики для Выпускного альбома](https://steamcommunity.com/sharedfiles/filedetails/?id=2788724607) (by #hedon1smCEO)
 
 ## Updated Classic: Bully Scholarship Edition
 * [Updated Classic: Bully Scholarship Edition [RUS]](https://steamcommunity.com/sharedfiles/filedetails/?id=2599018045)
