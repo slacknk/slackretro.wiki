@@ -4,7 +4,11 @@
 ```
 [2006] Bully, known as Canis Canem Edit (Latin for "Dog Eat Dog"),- PlayStation 2
 [2008] Bully: Scholarship Edition,- Wii, Xbox 360, Windows
+[2016] Bully,- PlayStation Store PS4
 [2016] Bully: Anniversary Edition,- iOS, Android, Fire OS
+[2016] (US) Bully: Scholarship Edition,- Xbox 360
+[2017] (EU) Bully: Scholarship Edition,- Xbox 360xOne
+[2018] (US) Bully: Scholarship Edition,- Xbox 360xOne
 ```
 
 * [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Bully:_Scholarship_Edition)
