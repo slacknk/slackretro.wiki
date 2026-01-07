@@ -1,4 +1,9 @@
 # Bully: Scholarship Edition (2008)
+```
+[2006] Bully, known as Canis Canem Edit (Latin for "Dog Eat Dog"),- PlayStation 2
+[2008] Bully: Scholarship Edition,- Wii, Xbox 360, Windows
+[2016] Bully: Anniversary Edition,- iOS, Android, Fire OS
+```
 * [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Bully:_Scholarship_Edition)
 * [StrategyWiki](https://strategywiki.org/wiki/Bully)
 * [«Лучшие компьютерные игры» №12 (85) декабрь 2008](http://www.lki.ru/text.php?id=4738)
