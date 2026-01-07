@@ -8,6 +8,7 @@
 * [Прохождение игры на 100%](https://steamcommunity.com/sharedfiles/filedetails/?id=549724652) (by D.River)
 * [Achieving 100% Completion](https://bully.fandom.com/wiki/100%25_Completion#Achieving_100%_Completion)
 * Collectibles:
+  * [Как заполнить комнату Джимми трофеями](https://steamcommunity.com/sharedfiles/filedetails/?id=2742171240) (by #hedon1smCEO)
   * [𝐁𝐔𝐋𝐋𝐘 | Location of All Collectibles](https://steamcommunity.com/sharedfiles/filedetails/?id=2856168484) (by eltorga)
   * [Bully - Tombstone Locations (After Halloween!)](https://www.youtube.com/watch?v=YHBxod45q2w) (by [JWW](https://www.youtube.com/@JWWYOUTUBE))
 * Lessons:
