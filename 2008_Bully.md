@@ -5,6 +5,11 @@
   * [«Лучшие компьютерные игры» №12 (85) декабрь 2008](http://www.lki.ru/text.php?id=4738)
   * [Прохождение уроков](https://libertycity.ru/articles/bully-articles/)
 
+### 100% Completion
+* Yearbook:
+  * [Bully | All Yearbook Picture Locations](https://www.youtube.com/watch?v=73uagYjkHxI) [[XGamerGX](https://www.youtube.com/@XGamerGX)]
+  * [Все ученики для Выпускного альбома](https://steamcommunity.com/sharedfiles/filedetails/?id=2788724607) [От #hedon1smCEO]
+
 ## Updated Classic: Bully Scholarship Edition
 * [Updated Classic: Bully Scholarship Edition [RUS]](https://steamcommunity.com/sharedfiles/filedetails/?id=2599018045)
 * [Updated Classic: Bully Scholarship Edition [ENG]](https://steamcommunity.com/sharedfiles/filedetails/?id=2604363229)
