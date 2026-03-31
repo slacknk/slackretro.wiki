@@ -36,12 +36,16 @@
 ](https://github.com/snwh/moka-icon-theme)
 
 ## YouTube
+##### YouTube-Walkthrough
+* [::Outcast Games::](https://www.youtube.com/@OutcastGames/playlists) - попадаются редкие игры на PC и PS1
+
 ##### YouTube-Walkthrough-100%
 * [Kain](https://www.youtube.com/user/Kain999999/about)
 * [Virtuozila Game World](https://www.youtube.com/channel/UCbQM_PPbVELNLt-5ZAnS-Vw/about)
 * [Константин Якушев](https://www.youtube.com/channel/UCMbWCRvtws-hdMULjgsbFXQ/about)
 ##### YouTube-Стримы
 * [ramix57](https://www.youtube.com/user/ramix5782/about) - частенько проходит редкие jRPG
+* [-DeFenDeR-TV-](https://www.youtube.com/@DeFenDeRTV/playlists) - встречаются прохождения jRPG
 * [Raph](https://www.youtube.com/channel/UCAS35DU-XJ26w_wBlzo-wAw/about) - прохождение игр по написанному сценарию [+local](https://www.youtube.com/user/3Raph33?disable_polymer=) [+old](https://www.youtube.com/user/Raph32100)
 * [grisha92 (streams only)](https://www.youtube.com/channel/UCvS__camh-bzNYN3vPtpbng/videos?view=0&sort=dd&shelf_id=0) - попадаются прохождения на 100%, а так же на канале замечено прохождение SMT: Persona 3 [PS2]
 * [Dendy Forever Live: Kyeima](https://www.youtube.com/user/Kyeima/videos) +Рубрика: [ГОСТоди, за что? и SMS игры](https://www.youtube.com/playlist?list=PLAsXB7-ji6wUz6heV5QgocshiLuBhCHkS)
