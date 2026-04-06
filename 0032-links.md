@@ -69,13 +69,13 @@
 * 4PDA: [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050) | [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
 
 * YouTube: [Retro Game Corps](https://www.youtube.com/@RetroGameCorps/videos)
-  * [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
   * [RetroGG](https://www.youtube.com/@retrogmng/videos)
   * [March Play](https://www.youtube.com/@MarchPlay/videos)
   * [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
   * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
+  * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
+  * [Rocknix installation guide Anbernic RG40XXH V RG35XXH I H700 Handhelds in 2025](https://www.youtube.com/watch?v=XsfKafmGic8) at [Retro Jacek](https://www.youtube.com/@RetroJacek)
   * [GammaOS Next on Anbernic RG406V: Installation Guide [OUTDATED]](https://www.youtube.com/watch?v=t1NIcY_LKMg) at [RetroDroid Gaming](https://www.youtube.com/@retrodroidgaming)
-  * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG)
 
 
 ## Читы / Cheats / Cheat Zone (Cheater!)
