@@ -74,6 +74,7 @@
   * [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
   * [RetroGG](https://www.youtube.com/@retrogmng/videos)
   * [March Play](https://www.youtube.com/@MarchPlay/videos)
+  * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
   * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
   * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
 
