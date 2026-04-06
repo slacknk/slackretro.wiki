@@ -63,12 +63,14 @@
 
 ## Portable-consoles
 Портативки на Android и Linux-arm/aarch64 с эмуляторно cоcтавляющей
-
 * Grip&Play: [Гайд по Anbernic на Unisoc T820: RG476H, RG556, RG Cube, RG Slide, RG406H и RG406V](https://gripplay.ru/guides/gajd-anbernic-t820-2025-rg556-cube-slide-406h-406v/)
-
 * 4PDA: [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050) | [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
+* Retro Game Corps: [Site](https://retrogamecorps.com/) + [YouTube](https://www.youtube.com/@RetroGameCorps/videos)
+  * [Anbernic RG35XX Family Starter Guide](https://retrogamecorps.com/2024/06/07/anbernic-rg35xx-family-starter-guide/)
+  * [PortMaster Starter Guide](https://retrogamecorps.com/2024/07/12/portmaster-starter-guide/)
+  * [Ranking the Anbernic RG*XX Budget Handhelds](https://www.youtube.com/watch?v=4_zMdyCjKu4)
 
-* YouTube: [Retro Game Corps](https://www.youtube.com/@RetroGameCorps/videos)
+* YouTube:
   * [RetroGG](https://www.youtube.com/@retrogmng/videos)
   * [March Play](https://www.youtube.com/@MarchPlay/videos)
   * [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
