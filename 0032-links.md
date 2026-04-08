@@ -76,6 +76,7 @@
   * [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
   * [RetroGG](https://www.youtube.com/@retrogmng/videos)
   * [March Play](https://www.youtube.com/@MarchPlay/videos)
+  * [BattleXP G350 - установка ArkOS и Portmaster.](https://www.youtube.com/watch?v=sXhpt0W3Q1Q) at [Lamer PRO](https://www.youtube.com/@LamerPRO_YouTube)
   * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
   * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
   * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
@@ -84,7 +85,6 @@
   * [The BEST Horizontal Handhelds of 2024](https://www.youtube.com/watch?v=wf_lKPKg3DM) at [VladNerd](https://www.youtube.com/@VladNerd)
   * [Rocknix installation guide Anbernic RG40XXH V RG35XXH I H700 Handhelds in 2025](https://www.youtube.com/watch?v=XsfKafmGic8) at [Retro Jacek](https://www.youtube.com/@RetroJacek)
   * [GammaOS Next on Anbernic RG406V: Installation Guide [OUTDATED]](https://www.youtube.com/watch?v=t1NIcY_LKMg) at [RetroDroid Gaming](https://www.youtube.com/@retrodroidgaming)
-
 
 ## Читы / Cheats / Cheat Zone (Cheater!)
 * [GameHacking.org](https://gamehacking.org/)
