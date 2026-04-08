@@ -43,6 +43,7 @@
 * [Kain](https://www.youtube.com/user/Kain999999/about)
 * [Virtuozila Game World](https://www.youtube.com/channel/UCbQM_PPbVELNLt-5ZAnS-Vw/about)
 * [Константин Якушев](https://www.youtube.com/channel/UCMbWCRvtws-hdMULjgsbFXQ/about)
+
 ##### YouTube-Стримы
 * [ramix57](https://www.youtube.com/user/ramix5782/about) - частенько проходит редкие jRPG
 * [-DeFenDeR-TV-](https://www.youtube.com/@DeFenDeRTV/playlists) - встречаются прохождения jRPG
@@ -68,6 +69,7 @@
 * Retro Game Corps: [Site](https://retrogamecorps.com/) + [YouTube](https://www.youtube.com/@RetroGameCorps/videos)
   * [Anbernic RG35XX Family Starter Guide](https://retrogamecorps.com/2024/06/07/anbernic-rg35xx-family-starter-guide/)
   * [PortMaster Starter Guide](https://retrogamecorps.com/2024/07/12/portmaster-starter-guide/)
+  * [Pico-8 on Retro Handheld Devices](https://retrogamecorps.com/2020/11/12/guide-pico-8-on-retro-handhelds/)
   * [Ranking the Anbernic RG*XX Budget Handhelds](https://www.youtube.com/watch?v=4_zMdyCjKu4)
 
 * YouTube-RU:
