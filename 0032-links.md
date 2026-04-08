@@ -62,7 +62,7 @@
 * [ETA PRIME](https://www.youtube.com/user/Mretaprime/) - Tutorials, Retro Emulation and Gameplay
 
 
-## Portable-consoles
+## Handhelds - Portable-consoles
 Портативки на Android и Linux-arm/aarch64 с эмуляторно cоcтавляющей
 * Grip&Play: [Гайд по Anbernic на Unisoc T820: RG476H, RG556, RG Cube, RG Slide, RG406H и RG406V](https://gripplay.ru/guides/gajd-anbernic-t820-2025-rg556-cube-slide-406h-406v/)
 * 4PDA: [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050) | [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
@@ -81,6 +81,7 @@
   * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
 
 * YouTube-EN:
+  * [The BEST Horizontal Handhelds of 2024](https://www.youtube.com/watch?v=wf_lKPKg3DM) at [VladNerd](https://www.youtube.com/@VladNerd)
   * [Rocknix installation guide Anbernic RG40XXH V RG35XXH I H700 Handhelds in 2025](https://www.youtube.com/watch?v=XsfKafmGic8) at [Retro Jacek](https://www.youtube.com/@RetroJacek)
   * [GammaOS Next on Anbernic RG406V: Installation Guide [OUTDATED]](https://www.youtube.com/watch?v=t1NIcY_LKMg) at [RetroDroid Gaming](https://www.youtube.com/@retrodroidgaming)
 
