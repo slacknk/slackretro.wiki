@@ -1,4 +1,4 @@
-## Handhelds - Portable-consoles
+# Handhelds - Portable-consoles
 Портативки на Android и Linux-arm/aarch64 с эмуляторно cоcтавляющей
 * Grip&Play: [Гайд по Anbernic на Unisoc T820: RG476H, RG556, RG Cube, RG Slide, RG406H и RG406V](https://gripplay.ru/guides/gajd-anbernic-t820-2025-rg556-cube-slide-406h-406v/)
 * 4PDA: [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050) | [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
@@ -9,23 +9,21 @@
   * [Pico-8 on Retro Handheld Devices](https://retrogamecorps.com/2020/11/12/guide-pico-8-on-retro-handhelds/)
   * [Ranking the Anbernic RG*XX Budget Handhelds](https://www.youtube.com/watch?v=4_zMdyCjKu4)
 
-* YouTube-RU:
-  * [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
-  * [RetroGG](https://www.youtube.com/@retrogmng/videos)
-  * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
-  * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
-  * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
+## YouTube-RU
+* [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
+* [RetroGG](https://www.youtube.com/@retrogmng/videos)
+* [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
+* [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
+* [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
+* [Lamer PRO](https://www.youtube.com/@LamerPRO_YouTube)
+  * [BattleXP G350 - установка ArkOS и Portmaster.](https://www.youtube.com/watch?v=sXhpt0W3Q1Q)
+  * [R36s как дела с PSP? (тестирование в играх)](https://www.youtube.com/watch?v=dl8-3GCzW7c)
+* [March Play](https://www.youtube.com/@MarchPlay/videos)
+  * [Anbernic RG35XX H - Обзор muOS 11 Beans - Минимализм, скорость и Portmaster](https://www.youtube.com/watch?v=2f-93cUbydI)
+  * [Anbernic RG35XX H - Тест игр с Portmaster на muOS 11 Beans](https://www.youtube.com/watch?v=2f-93cUbydI)
+  * [Anbernic RG35XX H - Обзор обновления стоковой прошивки. Теперь с Portmaster и 64bit](https://www.youtube.com/watch?v=_aJlddK6D1Q)
 
-  * [Lamer PRO](https://www.youtube.com/@LamerPRO_YouTube)
-    * [BattleXP G350 - установка ArkOS и Portmaster.](https://www.youtube.com/watch?v=sXhpt0W3Q1Q)
-    * [R36s как дела с PSP? (тестирование в играх)](https://www.youtube.com/watch?v=dl8-3GCzW7c)
-
-  * [March Play](https://www.youtube.com/@MarchPlay/videos)
-    * [Anbernic RG35XX H - Обзор muOS 11 Beans - Минимализм, скорость и Portmaster](https://www.youtube.com/watch?v=2f-93cUbydI)
-    * [Anbernic RG35XX H - Тест игр с Portmaster на muOS 11 Beans](https://www.youtube.com/watch?v=2f-93cUbydI)
-    * [Anbernic RG35XX H - Обзор обновления стоковой прошивки. Теперь с Portmaster и 64bit](https://www.youtube.com/watch?v=_aJlddK6D1Q)
-
-* YouTube-EN:
+## YouTube-EN
   * [The BEST Horizontal Handhelds of 2024](https://www.youtube.com/watch?v=wf_lKPKg3DM) + [2025](https://www.youtube.com/watch?v=AQorbQ46cQU) at [VladNerd](https://www.youtube.com/@VladNerd)
   * [Portmaser is an amazing tool](https://www.youtube.com/watch?v=eGLF5XKwkw4) at [Zealous Chuck](https://www.youtube.com/@ZealousChuck)
   * [ROCKNIX PortMaster ARM RK3588 Half-Life and Lugaru](https://www.youtube.com/watch?v=UCpTJqWotWg) at [LivingLinux](https://www.youtube.com/@LivingLinux)
