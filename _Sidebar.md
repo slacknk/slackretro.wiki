@@ -48,7 +48,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [Folder-icons](0031_6-Folder-icons)
 
 ### [Links](0032-links)
-### [Handhelds](0032-handhelds)
+* [Handhelds](0032-handhelds)
 
 ### Game Franchises
 * [[Addams Family, The|0033_Addams-Family]]
