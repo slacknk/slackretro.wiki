@@ -5,7 +5,8 @@
 * 4PDA: 
   * [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050)
   * [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
-* Retro Game Corps: [Anbernic RG35XX Family Starter Guide](https://retrogamecorps.com/2024/06/07/anbernic-rg35xx-family-starter-guide/)
+* Retro Game Corps: 
+  * [Anbernic RG35XX Family Starter Guide](https://retrogamecorps.com/2024/06/07/anbernic-rg35xx-family-starter-guide/)
   * [PortMaster Starter Guide](https://retrogamecorps.com/2024/07/12/portmaster-starter-guide/)
   * [Pico-8 on Retro Handheld Devices](https://retrogamecorps.com/2020/11/12/guide-pico-8-on-retro-handhelds/)
 
