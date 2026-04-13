@@ -1,0 +1,33 @@
+## Handhelds - Portable-consoles
+Портативки на Android и Linux-arm/aarch64 с эмуляторно cоcтавляющей
+* Grip&Play: [Гайд по Anbernic на Unisoc T820: RG476H, RG556, RG Cube, RG Slide, RG406H и RG406V](https://gripplay.ru/guides/gajd-anbernic-t820-2025-rg556-cube-slide-406h-406v/)
+* 4PDA: [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050) | [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
+* GBAtemp: [Anbernic RG40XX H GBAtemp review](https://gbatemp.net/review/anbernic-rg40xx-h.2527/)
+* Retro Game Corps: [Site](https://retrogamecorps.com/) + [YouTube](https://www.youtube.com/@RetroGameCorps/videos)
+  * [Anbernic RG35XX Family Starter Guide](https://retrogamecorps.com/2024/06/07/anbernic-rg35xx-family-starter-guide/)
+  * [PortMaster Starter Guide](https://retrogamecorps.com/2024/07/12/portmaster-starter-guide/)
+  * [Pico-8 on Retro Handheld Devices](https://retrogamecorps.com/2020/11/12/guide-pico-8-on-retro-handhelds/)
+  * [Ranking the Anbernic RG*XX Budget Handhelds](https://www.youtube.com/watch?v=4_zMdyCjKu4)
+
+* YouTube-RU:
+  * [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
+  * [RetroGG](https://www.youtube.com/@retrogmng/videos)
+  * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
+  * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
+  * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
+
+  * [Lamer PRO](https://www.youtube.com/@LamerPRO_YouTube)
+    * [BattleXP G350 - установка ArkOS и Portmaster.](https://www.youtube.com/watch?v=sXhpt0W3Q1Q)
+    * [R36s как дела с PSP? (тестирование в играх)](https://www.youtube.com/watch?v=dl8-3GCzW7c)
+
+  * [March Play](https://www.youtube.com/@MarchPlay/videos)
+    * [Anbernic RG35XX H - Обзор muOS 11 Beans - Минимализм, скорость и Portmaster](https://www.youtube.com/watch?v=2f-93cUbydI)
+    * [Anbernic RG35XX H - Тест игр с Portmaster на muOS 11 Beans](https://www.youtube.com/watch?v=2f-93cUbydI)
+    * [Anbernic RG35XX H - Обзор обновления стоковой прошивки. Теперь с Portmaster и 64bit](https://www.youtube.com/watch?v=_aJlddK6D1Q)
+
+* YouTube-EN:
+  * [The BEST Horizontal Handhelds of 2024](https://www.youtube.com/watch?v=wf_lKPKg3DM) + [2025](https://www.youtube.com/watch?v=AQorbQ46cQU) at [VladNerd](https://www.youtube.com/@VladNerd)
+  * [Portmaser is an amazing tool](https://www.youtube.com/watch?v=eGLF5XKwkw4) at [Zealous Chuck](https://www.youtube.com/@ZealousChuck)
+  * [ROCKNIX PortMaster ARM RK3588 Half-Life and Lugaru](https://www.youtube.com/watch?v=UCpTJqWotWg) at [LivingLinux](https://www.youtube.com/@LivingLinux)
+  * [Rocknix installation guide Anbernic RG40XXH V RG35XXH I H700 Handhelds in 2025](https://www.youtube.com/watch?v=XsfKafmGic8) at [Retro Jacek](https://www.youtube.com/@RetroJacek)
+  * [GammaOS Next on Anbernic RG406V: Installation Guide [OUTDATED]](https://www.youtube.com/watch?v=t1NIcY_LKMg) at [RetroDroid Gaming](https://www.youtube.com/@retrodroidgaming)
