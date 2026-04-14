@@ -19,6 +19,13 @@
 * [Lamer PRO](https://www.youtube.com/@LamerPRO_YouTube)
   * [BattleXP G350 - установка ArkOS и Portmaster.](https://www.youtube.com/watch?v=sXhpt0W3Q1Q)
   * [R36s как дела с PSP? (тестирование в играх)](https://www.youtube.com/watch?v=dl8-3GCzW7c)
+  * Anbernic-RG40XX-H:
+    * [Anbernic rg40xxH - большой обзор](https://www.youtube.com/watch?v=Zd_3xH_Tjvg)
+    * [Anbernic RG40xxH - тестируем Half Life / Serious Sam / Doom 3](https://www.youtube.com/watch?v=lwTC1ZTqKcA)
+  * Anbernic-RG35XX-H:
+    * [Anbernic RG35xx H / популярная горизонталка](https://www.youtube.com/watch?v=pxFuq1KHdH4)
+    * [Anbernic rg35xxH - тестируем Half Life / Doom 3 / Quake](https://www.youtube.com/watch?v=_PN6g5VMk6I)
+    * [Anbernic rg35xxH - функция Moonlight](https://www.youtube.com/watch?v=bDwewrvrUy4)
 * [March Play](https://www.youtube.com/@MarchPlay/videos)
   * [Anbernic RG35XX H - Обзор muOS 11 Beans - Минимализм, скорость и Portmaster](https://www.youtube.com/watch?v=2f-93cUbydI)
   * [Anbernic RG35XX H - Тест игр с Portmaster на muOS 11 Beans](https://www.youtube.com/watch?v=2f-93cUbydI)
