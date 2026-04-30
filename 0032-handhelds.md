@@ -11,6 +11,11 @@
   * [PortMaster Starter Guide](https://retrogamecorps.com/2024/07/12/portmaster-starter-guide/)
   * [Shovel Knight: Treasure Trove on Retro Handheld Devices](https://retrogamecorps.com/2021/05/09/shovel-knight-treasure-trove-on-retro-handheld-devices/)
 
+## MuOS-notes
+* [“Modern” and “Retro” control schemes not working in Ports](https://community.muos.dev/t/modern-and-retro-control-schemes-not-working-in-ports/1393)
+* [Portmaster: Comes pre-installed on muOS](https://community.muos.dev/t/muos-quick-start-guide/479)
+* [Difference between using Swapfile or ZRAM](https://community.muos.dev/t/difference-between-using-swapfile-or-zram/315)
+
 ## YouTube-RU
 * [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
 * [RetroGG](https://www.youtube.com/@retrogmng/videos)
