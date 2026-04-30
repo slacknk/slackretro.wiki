@@ -10,14 +10,21 @@
   * [Pico-8 on Retro Handheld Devices](https://retrogamecorps.com/2020/11/12/guide-pico-8-on-retro-handhelds/)
   * [PortMaster Starter Guide](https://retrogamecorps.com/2024/07/12/portmaster-starter-guide/)
   * [Shovel Knight: Treasure Trove on Retro Handheld Devices](https://retrogamecorps.com/2021/05/09/shovel-knight-treasure-trove-on-retro-handheld-devices/)
+* [Stock OS Mod] [Deixe seu Anbernic MUITO melhor com Stock OS Mod (Toda a linha RG XX)](https://www.youtube.com/watch?v=aNcUcr-b_Kw) at [Que Fita É Essa?](https://www.youtube.com/@quefitaeessa)
+
+## ROCKNIX-notes
+* [devices](https://rocknix.org/devices/anbernic/rg40xx-h/) | [distribution](https://github.com/ROCKNIX/distribution/releases) | [distribution-nightly](https://github.com/ROCKNIX/distribution-nightly/releases)
+* [H700 LPDDR3 build](https://github.com/loki666/ROCKNIX/releases) by loki666/ROCKNIX
+
 
 ## MuOS-notes
-* [“Modern” and “Retro” control schemes not working in Ports](https://community.muos.dev/t/modern-and-retro-control-schemes-not-working-in-ports/1393)
-* [Portmaster: Comes pre-installed on muOS](https://community.muos.dev/t/muos-quick-start-guide/479)
-* [Difference between using Swapfile or ZRAM](https://community.muos.dev/t/difference-between-using-swapfile-or-zram/315)
+* MustardOS (muOS): [Releases](https://muos.dev/release) | [PortMaster](https://muos.dev/installation/portmaster)
 * GitHub:
   * MustardOS/internal: [folder.json](https://github.com/MustardOS/internal/blob/main/share/info/name/folder.json)
   * MustardOS/extra: [global.ini](https://github.com/MustardOS/extra/tree/main/system/base)
+* [“Modern” and “Retro” control schemes not working in Ports](https://community.muos.dev/t/modern-and-retro-control-schemes-not-working-in-ports/1393)
+* [Portmaster: Comes pre-installed on muOS](https://community.muos.dev/t/muos-quick-start-guide/479)
+* [Difference between using Swapfile or ZRAM](https://community.muos.dev/t/difference-between-using-swapfile-or-zram/315)
 
 
 ## YouTube-RU
