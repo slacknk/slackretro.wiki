@@ -15,6 +15,10 @@
 * [“Modern” and “Retro” control schemes not working in Ports](https://community.muos.dev/t/modern-and-retro-control-schemes-not-working-in-ports/1393)
 * [Portmaster: Comes pre-installed on muOS](https://community.muos.dev/t/muos-quick-start-guide/479)
 * [Difference between using Swapfile or ZRAM](https://community.muos.dev/t/difference-between-using-swapfile-or-zram/315)
+* GitHub:
+  * MustardOS/internal: [folder.json](https://github.com/MustardOS/internal/blob/main/share/info/name/folder.json)
+  * MustardOS/extra: [global.ini](https://github.com/MustardOS/extra/tree/main/system/base)
+
 
 ## YouTube-RU
 * [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
