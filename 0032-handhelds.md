@@ -10,7 +10,13 @@
   * [Pico-8 on Retro Handheld Devices](https://retrogamecorps.com/2020/11/12/guide-pico-8-on-retro-handhelds/)
   * [PortMaster Starter Guide](https://retrogamecorps.com/2024/07/12/portmaster-starter-guide/)
   * [Shovel Knight: Treasure Trove on Retro Handheld Devices](https://retrogamecorps.com/2021/05/09/shovel-knight-treasure-trove-on-retro-handheld-devices/)
-* [Stock OS Mod] [Deixe seu Anbernic MUITO melhor com Stock OS Mod (Toda a linha RG XX)](https://www.youtube.com/watch?v=aNcUcr-b_Kw) at [Que Fita É Essa?](https://www.youtube.com/@quefitaeessa)
+
+
+## Anbernic H700 StockOS 64-bit MOD
+* [Anbernic H700 Stock OS Modification](https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification) by cbepx-me
+* [PortMaster for Anbernic H700 StockOS MOD](https://github.com/kai4man/PortMaster-for-StockOS-MOD) by kai4man
+* [Deixe seu Anbernic MUITO melhor com Stock OS Mod (Toda a linha RG XX)](https://www.youtube.com/watch?v=aNcUcr-b_Kw) at [Que Fita É Essa?](https://www.youtube.com/@quefitaeessa)
+
 
 ## ROCKNIX-notes
 * [devices](https://rocknix.org/devices/anbernic/rg40xx-h/) | [distribution](https://github.com/ROCKNIX/distribution/releases) | [distribution-nightly](https://github.com/ROCKNIX/distribution-nightly/releases)
@@ -33,6 +39,12 @@
 * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
 * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
 * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
+
+* [lifeofmisha](https://www.youtube.com/@lifeofmisha_yt)
+  * [Trimui Brick: (почти) монолитный кирпичик! Подробный обзор](https://www.youtube.com/watch?v=WAcZWFk0r4g)
+  * [Trimui Smart Pro: моя последняя китайская портативка? Подробный обзор](https://www.youtube.com/watch?v=jh3dhxhcl3U)
+  * [Trimui Smart Pro S: крутейший апдейт! Подробный обзор](https://www.youtube.com/watch?v=X7uFC8vwKkI)
+
 * [Lamer PRO](https://www.youtube.com/@LamerPRO_YouTube)
   * [BattleXP G350 - установка ArkOS и Portmaster.](https://www.youtube.com/watch?v=sXhpt0W3Q1Q)
   * [R36s как дела с PSP? (тестирование в играх)](https://www.youtube.com/watch?v=dl8-3GCzW7c)
@@ -43,6 +55,7 @@
     * [Anbernic RG35xx H / популярная горизонталка](https://www.youtube.com/watch?v=pxFuq1KHdH4)
     * [Anbernic rg35xxH - тестируем Half Life / Doom 3 / Quake](https://www.youtube.com/watch?v=_PN6g5VMk6I)
     * [Anbernic rg35xxH - функция Moonlight](https://www.youtube.com/watch?v=bDwewrvrUy4)
+
 * [March Play](https://www.youtube.com/@MarchPlay/videos)
   * [Anbernic RG35XX H - Обзор muOS 11 Beans - Минимализм, скорость и Portmaster](https://www.youtube.com/watch?v=2f-93cUbydI)
   * [Anbernic RG35XX H - Тест игр с Portmaster на muOS 11 Beans](https://www.youtube.com/watch?v=2f-93cUbydI)
