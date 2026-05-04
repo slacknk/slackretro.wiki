@@ -1,10 +1,13 @@
 # Handhelds - Portable-consoles
 Портативки на Android и Linux-arm/aarch64 с эмуляторно cоcтавляющей
-* Grip&Play: [Гайд по Anbernic на Unisoc T820: RG476H, RG556, RG Cube, RG Slide, RG406H и RG406V](https://gripplay.ru/guides/gajd-anbernic-t820-2025-rg556-cube-slide-406h-406v/)
 * GBAtemp: [Anbernic RG40XX H GBAtemp review](https://gbatemp.net/review/anbernic-rg40xx-h.2527/)
 * 4PDA: 
-  * [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050)
-  * [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
+  * [TG5040] [TrimUI Smart Pro](https://4pda.to/forum/index.php?showtopic=1080050)
+  * [TG5050] [TrimUI Smart Pro S](https://4pda.to/forum/index.php?showtopic=1116247)
+  * [H700] [Anbernic RG 28xx/34xx/35xx Plus/40xx/CubeXX](https://4pda.to/forum/index.php?showtopic=1079913)
+* Grip&Play: 
+  * [Гайд по Anbernic на Unisoc T820: RG476H, RG556, RG Cube, RG Slide, RG406H и RG406V](https://gripplay.ru/guides/gajd-anbernic-t820-2025-rg556-cube-slide-406h-406v/)
+  * [Trimui Smart Pro: полный гайд по настройке](https://gripplay.ru/guides/trimui-smart-pro-guide-ultimate/)
 * Retro Game Corps: 
   * [Anbernic RG35XX Family Starter Guide](https://retrogamecorps.com/2024/06/07/anbernic-rg35xx-family-starter-guide/)
   * [Pico-8 on Retro Handheld Devices](https://retrogamecorps.com/2020/11/12/guide-pico-8-on-retro-handhelds/)
