@@ -43,7 +43,6 @@
 * [RetroGG](https://www.youtube.com/@retrogmng/videos)
 * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
 * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
-* [Trimui Brick NextUI Setup Guide with Paks Dreamcast,N64,NDS,PSP My Ultimate Build](https://www.youtube.com/watch?v=TDPLhUKIgZE) at [Beyond the Emulator](https://www.youtube.com/@beyondtheemulator)
 * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
 * [lifeofmisha](https://www.youtube.com/@lifeofmisha_yt)
   * [Trimui Brick: (почти) монолитный кирпичик! Подробный обзор](https://www.youtube.com/watch?v=WAcZWFk0r4g)
@@ -70,4 +69,5 @@
 * [Portmaser is an amazing tool](https://www.youtube.com/watch?v=eGLF5XKwkw4) at [Zealous Chuck](https://www.youtube.com/@ZealousChuck)
 * [ROCKNIX PortMaster ARM RK3588 Half-Life and Lugaru](https://www.youtube.com/watch?v=UCpTJqWotWg) at [LivingLinux](https://www.youtube.com/@LivingLinux)
 * [Rocknix installation guide Anbernic RG40XXH V RG35XXH I H700 Handhelds in 2025](https://www.youtube.com/watch?v=XsfKafmGic8) at [Retro Jacek](https://www.youtube.com/@RetroJacek)
+* [Trimui Brick NextUI Setup Guide with Paks Dreamcast,N64,NDS,PSP My Ultimate Build](https://www.youtube.com/watch?v=TDPLhUKIgZE) at [Beyond the Emulator](https://www.youtube.com/@beyondtheemulator)
 * [GammaOS Next on Anbernic RG406V: Installation Guide [OUTDATED]](https://www.youtube.com/watch?v=t1NIcY_LKMg) at [RetroDroid Gaming](https://www.youtube.com/@retrodroidgaming)
