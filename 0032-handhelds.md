@@ -43,6 +43,7 @@
 * [RetroGG](https://www.youtube.com/@retrogmng/videos)
 * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
 * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
+* [Trimui Brick NextUI Setup Guide with Paks Dreamcast,N64,NDS,PSP My Ultimate Build](https://www.youtube.com/watch?v=TDPLhUKIgZE) at [Beyond the Emulator](https://www.youtube.com/@beyondtheemulator)
 * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
 * [lifeofmisha](https://www.youtube.com/@lifeofmisha_yt)
   * [Trimui Brick: (почти) монолитный кирпичик! Подробный обзор](https://www.youtube.com/watch?v=WAcZWFk0r4g)
