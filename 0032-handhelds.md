@@ -17,6 +17,11 @@
 ## PortMaster
 * [Ports Collection for Onion](https://github.com/OnionUI/Ports-Collection)
 
+
+## Handhelds/Trimui-notes
+[ZramSwap doesn't activate: zram kernel module missing on Knulli TrimUI Brick (a133 build)](https://github.com/knulli-cfw/distribution/issues/410)
+> The TrimUI BSP kernel doesn't have zramswap enabled. If you can convince TrimUI to release their kernel sources, this could be fixed, but otherwise it's unfixable.
+
 ## Anbernic H700 StockOS 64-bit MOD
 * [Anbernic H700 Stock OS Modification](https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification) by cbepx-me
 * [PortMaster for Anbernic H700 StockOS MOD](https://github.com/kai4man/PortMaster-for-StockOS-MOD) by kai4man
