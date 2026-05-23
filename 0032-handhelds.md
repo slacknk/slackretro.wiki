@@ -32,6 +32,9 @@
 * [devices](https://rocknix.org/devices/anbernic/rg40xx-h/) | [distribution](https://github.com/ROCKNIX/distribution/releases) | [distribution-nightly](https://github.com/ROCKNIX/distribution-nightly/releases)
 * [H700 LPDDR3 build](https://github.com/loki666/ROCKNIX/releases) by loki666/ROCKNIX
 
+## KNULLI-notes
+* [Wiki](https://knulli.org/) | [distribution](https://github.com/knulli-cfw/distribution/releases) | [knulli-linux](https://github.com/knulli-cfw/knulli-linux)
+* [How to Set Up a Swap File on KNULLI Firmware (Anbernic RG28xx / RG35xx Plus | H | 2024 | SP)](https://whirlchain.com/installing-a-swap-file-swap-on-knulli-firmware-for-anbernic-rg28xx-rg35xx-plus-h-2024-sp/)
 
 ## MuOS-notes
 * MustardOS (muOS): [Releases](https://muos.dev/release) | [PortMaster](https://muos.dev/installation/portmaster)
