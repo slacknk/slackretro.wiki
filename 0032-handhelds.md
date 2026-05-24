@@ -19,8 +19,13 @@
 
 
 ## Handhelds/Trimui-notes
-[ZramSwap doesn't activate: zram kernel module missing on Knulli TrimUI Brick (a133 build)](https://github.com/knulli-cfw/distribution/issues/410)
-> The TrimUI BSP kernel doesn't have zramswap enabled. If you can convince TrimUI to release their kernel sources, this could be fixed, but otherwise it's unfixable.
+Knulli TrimUI Brick - [ZramSwap doesn't activate: zram kernel module missing on Knulli TrimUI Brick (a133 build)](https://github.com/knulli-cfw/distribution/issues/410)
+> * The TrimUI BSP kernel doesn't have zramswap enabled. If you can convince TrimUI to release their kernel sources, this could be fixed, but otherwise it's unfixable.
+
+PortsMaster - [add a warning for trimui based OSes](https://github.com/PortsMaster/PortMaster-GUI/commit/0dcac7a85f5771ae057d5bca36257b2d6561d559)
+> * Check if running on an unsupported firmware (e.g. TrimUI OS)."
+> * This firmware is not supported by PortMaster and many ports will not work correctly.
+> * a supported firmware such as *muOS* or *KNULLI*
 
 ## Anbernic H700 StockOS 64-bit MOD
 * [Anbernic H700 Stock OS Modification](https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification) by cbepx-me
