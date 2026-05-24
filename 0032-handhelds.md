@@ -16,6 +16,7 @@
 * microSD:
   * [Руководство по классам скорости для карт памяти SD и microSD](https://www.kingston.com/ru/blog/personal-storage/memory-card-speed-classes)
   * [Классы скорости карт памяти — как разобраться и что брать](https://club.dns-shop.ru/blog/t-127-kartyi-pamyati/59683-klassyi-skorosti-kart-pamyati-kak-razobratsya-i-chto-brat/)
+  * [Как определить поддельную Micro SD карту?](https://www.tp-link.com/kz/support/faq/2592/)
   * [Samsung Pro Plus VS Pro Ultimate – The Results SHOCKED Me! 😱🔥](https://www.youtube.com/watch?v=a_EH0SMUmsQ) at [STH - Ready For Tech](https://www.youtube.com/@STHReadyForTech)
 
 ## PortMaster
