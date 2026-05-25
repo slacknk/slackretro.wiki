@@ -24,6 +24,9 @@
 
 
 ## Handhelds/Trimui-notes
+[SoR Remake on the TSP?](https://www.reddit.com/r/trimui/comments/1lrtdcs/sor_remake_on_the_tsp/)
+> * SoRR is NOT compatible with Trimui Devices
+
 Knulli TrimUI Brick - [ZramSwap doesn't activate: zram kernel module missing on Knulli TrimUI Brick (a133 build)](https://github.com/knulli-cfw/distribution/issues/410)
 > * The TrimUI BSP kernel doesn't have zramswap enabled. If you can convince TrimUI to release their kernel sources, this could be fixed, but otherwise it's unfixable.
 
