@@ -92,3 +92,5 @@ PortsMaster - [add a warning for trimui based OSes](https://github.com/PortsMast
 * [Rocknix installation guide Anbernic RG40XXH V RG35XXH I H700 Handhelds in 2025](https://www.youtube.com/watch?v=XsfKafmGic8) at [Retro Jacek](https://www.youtube.com/@RetroJacek)
 * [Trimui Brick NextUI Setup Guide with Paks Dreamcast,N64,NDS,PSP My Ultimate Build](https://www.youtube.com/watch?v=TDPLhUKIgZE) at [Beyond the Emulator](https://www.youtube.com/@beyondtheemulator)
 * [GammaOS Next on Anbernic RG406V: Installation Guide [OUTDATED]](https://www.youtube.com/watch?v=t1NIcY_LKMg) at [RetroDroid Gaming](https://www.youtube.com/@retrodroidgaming)
+* Android:
+  * [Mangmi Air X vs AYANEO Pocket Air Mini ❗️ WHICH $100 HANDHELD SHOULD YOU BUY?](https://www.youtube.com/watch?v=U9u9hiFRCZY) at [Alex Blogoodf](https://www.youtube.com/@Blogoodf)
