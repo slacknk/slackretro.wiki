@@ -24,6 +24,10 @@
 
 
 ## Handhelds/Trimui-notes
+
+[Portmaster on Crossmix](https://github.com/cizia64/CrossMix-OS/wiki/PortMaster#portmaster-on-crossmix-user-guide)
+> * Ports running on 32bit that are incompatible are automatically filtered out.
+
 [SoR Remake on the TSP?](https://www.reddit.com/r/trimui/comments/1lrtdcs/sor_remake_on_the_tsp/)
 > * SoRR is NOT compatible with Trimui Devices
 
