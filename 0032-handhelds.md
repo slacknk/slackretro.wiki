@@ -25,6 +25,9 @@
 
 ## Handhelds/Trimui-notes
 
+Knulli TrimUI Brick - [ZramSwap doesn't activate: zram kernel module missing on Knulli TrimUI Brick (a133 build)](https://github.com/knulli-cfw/distribution/issues/410)
+> * The TrimUI BSP kernel doesn't have zramswap enabled. If you can convince TrimUI to release their kernel sources, this could be fixed, but otherwise it's unfixable.
+
 [Portmaster on Crossmix](https://github.com/cizia64/CrossMix-OS/wiki/PortMaster#portmaster-on-crossmix-user-guide)
 > * Ports running on 32bit that are incompatible are automatically filtered out.
 
@@ -32,17 +35,8 @@
 > * SoRR is NOT compatible with Trimui Devices
 
 [no trim ui warning for dead cells](https://github.com/PortsMaster/PortMaster-New/commit/4fa87bda990e3f512805f1b990ffc93bd048dadc)
-```
-# Block unsupported operating systems
-if [ -f "/etc/trimui_device.txt" ]; then
-    pm_message "This Operating System is not supported by PortMaster.  Please install either Knulli or muOS.  Thank You."
-    sleep 15
-    exit 1
-fi
-```
-
-Knulli TrimUI Brick - [ZramSwap doesn't activate: zram kernel module missing on Knulli TrimUI Brick (a133 build)](https://github.com/knulli-cfw/distribution/issues/410)
-> * The TrimUI BSP kernel doesn't have zramswap enabled. If you can convince TrimUI to release their kernel sources, this could be fixed, but otherwise it's unfixable.
+> * `# Block unsupported operating systems`
+> * `This Operating System is not supported by PortMaster.  Please install either Knulli or muOS.`
 
 PortsMaster - [add a warning for trimui based OSes](https://github.com/PortsMaster/PortMaster-GUI/commit/0dcac7a85f5771ae057d5bca36257b2d6561d559)
 > * Check if running on an unsupported firmware (e.g. TrimUI OS)."
