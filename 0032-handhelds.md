@@ -66,6 +66,7 @@ PortsMaster - [add a warning for trimui based OSes](https://github.com/PortsMast
 * [Portmaster: Comes pre-installed on muOS](https://community.muos.dev/t/muos-quick-start-guide/479)
 * [Difference between using Swapfile or ZRAM](https://community.muos.dev/t/difference-between-using-swapfile-or-zram/315)
 * [Why didn’t my game save?](https://community.muos.dev/t/why-didnt-my-game-save/343)
+  * [Having an issueRetroArch Keeps Resetting To Default Settings When Device Is Powered Off](https://community.muos.dev/t/retroarch-keeps-resetting-to-default-settings-when-device-is-powered-off/797/1)
 
 ## YouTube-RU
 * [GAMING CLUB](https://www.youtube.com/@gamefunclub/videos) | [GAMING CLUB LIVE](https://www.youtube.com/@gamefunclublife/playlists)
