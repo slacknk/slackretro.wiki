@@ -34,6 +34,9 @@ Knulli TrimUI Brick - [ZramSwap doesn't activate: zram kernel module missing on 
 [SoR Remake on the TSP?](https://www.reddit.com/r/trimui/comments/1lrtdcs/sor_remake_on_the_tsp/)
 > * SoRR is NOT compatible with Trimui Devices
 
+[32bit support for Portmaster?](https://www.reddit.com/r/trimui/comments/1h7jn6f/will_crossmix_os_ever_get_32bit_support_for/)
+> * aarch32 GPU driver blobs have not been released by AllWinner for the A133
+
 [no trim ui warning for dead cells](https://github.com/PortsMaster/PortMaster-New/commit/4fa87bda990e3f512805f1b990ffc93bd048dadc)
 > * `# Block unsupported operating systems`
 > * `This Operating System is not supported by PortMaster.  Please install either Knulli or muOS.`
