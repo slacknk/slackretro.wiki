@@ -41,10 +41,21 @@ Knulli TrimUI Brick - [ZramSwap doesn't activate: zram kernel module missing on 
 > * `# Block unsupported operating systems`
 > * `This Operating System is not supported by PortMaster.  Please install either Knulli or muOS.`
 
-PortsMaster - [add a warning for trimui based OSes](https://github.com/PortsMaster/PortMaster-GUI/commit/0dcac7a85f5771ae057d5bca36257b2d6561d559)
+
+## PortMaster
+
+[add a warning for trimui based OSes](https://github.com/PortsMaster/PortMaster-GUI/commit/0dcac7a85f5771ae057d5bca36257b2d6561d559)
 > * Check if running on an unsupported firmware (e.g. TrimUI OS)."
 > * This firmware is not supported by PortMaster and many ports will not work correctly.
 > * a supported firmware such as *muOS* or *KNULLI*
+
+[Streets of Rage Remake on the RG40XXV?](https://www.reddit.com/r/SBCGaming/comments/1ffv8t6/streets_of_rage_remake_on_the_rg40xxv/)
+> * Knulli doesn’t have as good of Portmaster compatibility as muOS
+
+
+## Anbernic H700 StockOS 64-bit 
+* [Linux firmware](https://win.anbernic.com/download/434.html)
+* [Anbernic system update links](https://anbernic.com/pages/ambernic-system-update-links-for-various-models)
 
 ## Anbernic H700 StockOS 64-bit MOD
 * [Anbernic H700 Stock OS Modification](https://github.com/cbepx-me/Anbernic-H700-RG-xx-StockOS-Modification) by cbepx-me
