@@ -21,9 +21,10 @@
 * [The Let's Play Archive](https://lparchive.org)
 
 ## Databases
-* [PlayStation DataCenter](https://psxdatacenter.com/) (Пример: [SMT-2 [SLPM-86924]](https://psxdatacenter.com/games/J/S/SLPM-86924.html))
 * [GOG Database](https://www.gogdb.org/) (Пример: [Blasphemous](https://www.gogdb.org/product/2068474256))
+* [SteamDB](https://steamdb.info) (Пример: [Franchises » Shovel Knight](https://steamdb.info/franchise/Shovel+Knight/))
 * [Libretro Database](https://db.libretro.com/) (Пример: Franchise - [Persona](https://db.libretro.com/franchise/Persona.html))
+* [PlayStation DataCenter](https://psxdatacenter.com/) (Пример: [SMT-2 [SLPM-86924]](https://psxdatacenter.com/games/J/S/SLPM-86924.html))
 
 [
 ![](https://raw.githubusercontent.com/snwh/moka-icon-theme/master/Moka/48x48/apps/retroarch.png)
