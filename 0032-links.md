@@ -41,12 +41,11 @@
 * [::Outcast Games::](https://www.youtube.com/@OutcastGames/playlists) - попадаются редкие игры на PC и PS1
 * [HARDMODE](https://www.youtube.com/@hardmode/playlists) - записи прохождений игр
 
-
-
 ##### YouTube-Walkthrough-100%
 * [Kain](https://www.youtube.com/user/Kain999999/about)
 * [Virtuozila Game World](https://www.youtube.com/channel/UCbQM_PPbVELNLt-5ZAnS-Vw/about)
 * [Константин Якушев](https://www.youtube.com/channel/UCMbWCRvtws-hdMULjgsbFXQ/about)
+* [X - Phantom](https://www.youtube.com/@AlexPhantomX5) + [Список затащенных игр](http://x-phantom.ru/spisok_igr.php) - список мог устареть и лучше смотреть на канале
 
 ##### YouTube-Стримы
 * [ramix57](https://www.youtube.com/user/ramix5782/about) - частенько проходит редкие jRPG и переводит с английского текста
