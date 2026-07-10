@@ -63,6 +63,8 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
 * [[Discworld|0033_Discworld]]
+* [[Disney's Illusion|0033_Illusion]]
+* [[Disney's MQ-MA|0033_MQ-MM]]
 * [[Dizzy|0033_Dizzy]]
 * [[Donald Duck SMS|0033_DD-SMS]]
 * [[Donkey Kong Country|0033_DKC]]
@@ -70,9 +72,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Final Fantasy|0033_FF]]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Grandia|0033_Grandia]]
-* [[Illusion, MM|0033_Illusion]]
 * [[Kunio-kun|0033_Kunio-kun]]
-* [[Magical Quest, MM|0033_MQ-MM]]
 * [Megaten](0033_1-Megaten)
 * [[Mario|0033_Mario]]
 * [[Metroid|0033_Metroid]]
