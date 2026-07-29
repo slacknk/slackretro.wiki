@@ -63,6 +63,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Contra|0033_Contra]]
 * [[Dino Crisis|0033_Dino-Crisis]]
 * [[Discworld|0033_Discworld]]
+* [[Disney|0033_Disney]]
 * [[Disney's Illusion|0033_Illusion]]
 * [[Disney's MQ-MA|0033_MQ-MM]]
 * [[Dizzy|0033_Dizzy]]
