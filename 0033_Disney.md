@@ -11,7 +11,7 @@
 * [Darkwing Duck - Turbografx 16 [AVGN 135 - RUS RVV]](https://www.youtube.com/watch?v=G9IZNB3TRpU) < at [RVV AVGN](https://www.youtube.com/@RVVAVGN) >
 * [Darkwing Duck (TurboGrafx-16) - Прохождение (Normal) (Firstrun)](https://www.youtube.com/watch?v=URZk1qcD-Ag) < at [Paradox](https://www.youtube.com/@Paradoxlivechannel) >
 * [Darkwing Duck (PC Engine) All Bosses (No Damage)](https://www.youtube.com/watch?v=kxkeGwZbHSA) < at [Shadowserg](https://www.youtube.com/@Shadowserg) >
-* [Darkwing Duck [When There's Trouble You Call DW!]](https://www.twitch.tv/videos/2460915691)
+* [Darkwing Duck [When There's Trouble You Call DW!]](https://www.twitch.tv/videos/2460915691) < at [RandyTylerr](https://www.twitch.tv/randytylerr) >
 
 extra life and continue: [When There's Trouble You Call DW!](https://retroachievements.org/achievement/147572)
 > Collect every possible extra life and continue on the game on Normal difficulty
