@@ -8,8 +8,9 @@
 ![alt](https://s3.retroachievements.org/game/screenshots/503/50391758/bf7783c38465533ef35667b1999baa2b4b7e3a3f/bf7783c38465533ef35667b1999baa2b4b7e3a3f.png)
 
 Видео:
-* [Darkwing Duck (TurboGrafx-16) - Прохождение (Normal) (Firstrun)](https://www.youtube.com/watch?v=URZk1qcD-Ag) < by [Paradox](https://www.youtube.com/@Paradoxlivechannel) >
-* [Darkwing Duck (PC Engine) All Bosses (No Damage)](https://www.youtube.com/watch?v=kxkeGwZbHSA) < by [Shadowserg](https://www.youtube.com/@Shadowserg) >
+* [Darkwing Duck - Turbografx 16 [AVGN 135 - RUS RVV]](https://www.youtube.com/watch?v=G9IZNB3TRpU) < at [RVV AVGN](https://www.youtube.com/@RVVAVGN) >
+* [Darkwing Duck (TurboGrafx-16) - Прохождение (Normal) (Firstrun)](https://www.youtube.com/watch?v=URZk1qcD-Ag) < at [Paradox](https://www.youtube.com/@Paradoxlivechannel) >
+* [Darkwing Duck (PC Engine) All Bosses (No Damage)](https://www.youtube.com/watch?v=kxkeGwZbHSA) < at [Shadowserg](https://www.youtube.com/@Shadowserg) >
 
 
 
