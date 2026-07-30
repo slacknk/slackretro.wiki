@@ -1,5 +1,11 @@
 # Disney's games
 
+[
+![alt](https://media.retroachievements.org/Images/101005.png)
+![alt](https://media.retroachievements.org/Images/120851.png)
+](https://retroachievements.org)
+
+
 ## Beauty and the Beast
 [SMD] Видео-прохождение:
 * [Beauty and the Beast: Roar of the Beast прохождение | Игра (SEGA Genesis, Mega Drive) Стрим RUS](https://www.youtube.com/watch?v=GcHfxQTWSOk) < at [X - Phantom](https://www.youtube.com/@AlexPhantomX5) >
