@@ -1,5 +1,10 @@
 # Disney's games
 
+## Beauty and the Beast
+[SMD] Видео-прохождение:
+* [Beauty and the Beast: Roar of the Beast прохождение | Игра (SEGA Genesis, Mega Drive) Стрим RUS](https://www.youtube.com/watch?v=GcHfxQTWSOk) < at [X - Phantom](https://www.youtube.com/@AlexPhantomX5) >
+* [Beauty and the Beast: Belles Quest прохождение | Игра (SEGA Genesis, Mega Drive) Стрим RUS](https://www.youtube.com/watch?v=44Yo5GAvBlw) < at [X - Phantom](https://www.youtube.com/@AlexPhantomX5) >
+
 ## Darkwing Duck
 
 ##### PC Engine/TurboGrafx-16
