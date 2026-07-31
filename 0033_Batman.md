@@ -1,4 +1,13 @@
-## Batman
+# Batman
+
+## (1992) [GB] Batman: Return of the Joker 
+[Support Character (Robin)](https://gamefaqs.gamespot.com/gameboy/574707-batman-return-of-the-joker/cheats)
+> At the title screen, press Left, B, and Select together. The game will start with a different sound, confirming correct code entry. Now on every boss stage when you dip under 3 points of health while the boss exceeds 16, you'll receive support from Robin that will fly over the screen, dropping some health. This will only trigger once per boss.
+
+***
+
+
+
 ##### Прохождение: Видео:
 * Batman - The Video Game:
   * [GB] [[DF Stream] Batman - The Video Game (GB)](https://www.youtube.com/watch?v=nClFCpUL-l0) [Transistor]
