@@ -82,6 +82,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Sailor Moon|0033_Sailor-Moon]]
 * [[Shantae|0033_Shantae]]
 * [[Silent Hill|0033_Silent-Hill]]
+* [[Sonic|0033_Splatterhouse]]
 * [Splatterhouse](0033_Splatterhouse)
 * [[Streets of Rage|0033_SoR]]
 * [Suikoden](0033_Suikoden)
