@@ -4,6 +4,10 @@
 [Support Character (Robin)](https://gamefaqs.gamespot.com/gameboy/574707-batman-return-of-the-joker/cheats)
 > At the title screen, press Left, B, and Select together. The game will start with a different sound, confirming correct code entry. Now on every boss stage when you dip under 3 points of health while the boss exceeds 16, you'll receive support from Robin that will fly over the screen, dropping some health. This will only trigger once per boss.
 
+## (1995) [SMD/SNES] Batman Forever
+* [SMD] [Move List](https://gamefaqs.gamespot.com/genesis/366838-batman-forever/faqs/31958) by [OasisWanderer](https://gamefaqs.gamespot.com/community/OasisWanderer) (GameFAQs)
+* [SNES] [Walkthrough, Move List and Guide](https://gamefaqs.gamespot.com/genesis/366838-batman-forever/faqs) (GameFAQs)
+
 ***
 
 
