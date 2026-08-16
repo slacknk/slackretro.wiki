@@ -1,12 +1,21 @@
 # Batman
+* [Batman Part 1 [AVGN 52 - RUS RVV]](https://www.youtube.com/watch?v=s5zC5FW8Yw0)
+* [Batman Part 2 [AVGN 53 - RUS RVV]](https://www.youtube.com/watch?v=3GCrBhg5Tzc) at [RVV AVGN](https://www.youtube.com/@RVVAVGN)
 
+
+***
 ## (1992) [GB] Batman: Return of the Joker 
 [Support Character (Robin)](https://gamefaqs.gamespot.com/gameboy/574707-batman-return-of-the-joker/cheats)
 > At the title screen, press Left, B, and Select together. The game will start with a different sound, confirming correct code entry. Now on every boss stage when you dip under 3 points of health while the boss exceeds 16, you'll receive support from Robin that will fly over the screen, dropping some health. This will only trigger once per boss.
 
+***
 ## (1995) [SMD/SNES] Batman Forever
+Прохождение и Move-лист:
 * [SMD] [Move List](https://gamefaqs.gamespot.com/genesis/366838-batman-forever/faqs/31958) by [OasisWanderer](https://gamefaqs.gamespot.com/community/OasisWanderer) (GameFAQs)
-* [SNES] [Walkthrough, Move List and Guide](https://gamefaqs.gamespot.com/genesis/366838-batman-forever/faqs) (GameFAQs)
+* [SNES] [Guide and Walkthrough](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/29217) by [antseezee](https://gamefaqs.gamespot.com/community/antseezee)
+
+Видео-Прохождение:
+* [Paradox](https://www.youtube.com/@Paradoxlivechannel): Batman Forever (Sega Genesis) - Прохождение (Hard) (2 игрока) [(Firstrun) (Часть 1)](https://www.youtube.com/watch?v=jgEGoAoCnVc) + [(Часть 2)](https://www.youtube.com/watch?v=6ikoy1SahUA&pp=0gcJCfkLAYcqIYzv)
 
 ***
 
