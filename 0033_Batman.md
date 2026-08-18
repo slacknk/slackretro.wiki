@@ -13,6 +13,7 @@
 Прохождение и Move-лист:
 * [SMD] [Move List](https://gamefaqs.gamespot.com/genesis/366838-batman-forever/faqs/31958) by [OasisWanderer](https://gamefaqs.gamespot.com/community/OasisWanderer) (GameFAQs)
 * [SNES] [Guide and Walkthrough](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/29217) by [antseezee](https://gamefaqs.gamespot.com/community/antseezee)
+* [SNES] [Training Holograms Guide (SNES)](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/31828) by [Disco1960](https://gamefaqs.gamespot.com/community/Disco1960)
 
 Видео-Прохождение:
 * [Paradox](https://www.youtube.com/@Paradoxlivechannel): Batman Forever (Sega Genesis) - Прохождение (Hard) (2 игрока) [(Firstrun) (Часть 1)](https://www.youtube.com/watch?v=jgEGoAoCnVc) + [(Часть 2)](https://www.youtube.com/watch?v=6ikoy1SahUA&pp=0gcJCfkLAYcqIYzv)
