@@ -1,5 +1,5 @@
 # Batman
-* [Batman Part 1 [AVGN 52 - RUS RVV]](https://www.youtube.com/watch?v=s5zC5FW8Yw0)
+* [Batman Part 1 [AVGN 52 - RUS RVV]](https://www.youtube.com/watch?v=s5zC5FW8Yw0) at [RVV AVGN](https://www.youtube.com/@RVVAVGN)
 * [Batman Part 2 [AVGN 53 - RUS RVV]](https://www.youtube.com/watch?v=3GCrBhg5Tzc) at [RVV AVGN](https://www.youtube.com/@RVVAVGN)
 
 
@@ -11,16 +11,16 @@
 ***
 ## (1995) [SMD/SNES] Batman Forever
 Прохождение и Move-лист:
-* [SMD] [Move List](https://gamefaqs.gamespot.com/genesis/366838-batman-forever/faqs/31958) by [OasisWanderer](https://gamefaqs.gamespot.com/community/OasisWanderer) (GameFAQs)
-* [SNES] [Guide and Walkthrough](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/29217) by [antseezee](https://gamefaqs.gamespot.com/community/antseezee)
-* [SNES] [Training Holograms Guide (SNES)](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/31828) by [Disco1960](https://gamefaqs.gamespot.com/community/Disco1960)
+* (GameFAQs): [SMD]: [Move List](https://gamefaqs.gamespot.com/genesis/366838-batman-forever/faqs/31958) (The Only Complete Batman Forever Move List) by [OasisWanderer](https://gamefaqs.gamespot.com/community/OasisWanderer)
+* (GameFAQs): [SNES]: [Guide and Walkthrough](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/29217) by [antseezee](https://gamefaqs.gamespot.com/community/antseezee)
+* (GameFAQs): [SNES]: [Training Holograms Guide (SNES)](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/31828) by [Disco1960](https://gamefaqs.gamespot.com/community/Disco1960)
 
-Видео-Прохождение:
-* [Paradox](https://www.youtube.com/@Paradoxlivechannel): Batman Forever (Sega Genesis) - Прохождение (Hard) (2 игрока) [(Firstrun) (Часть 1)](https://www.youtube.com/watch?v=jgEGoAoCnVc) + [(Часть 2)](https://www.youtube.com/watch?v=6ikoy1SahUA&pp=0gcJCfkLAYcqIYzv)
+Видео: Прохождение: SMD: YouTube
+* [Paradox](https://www.youtube.com/@Paradoxlivechannel): [Прохождение (Hard) (2 игрока) (Firstrun) (Часть 1)](https://www.youtube.com/watch?v=jgEGoAoCnVc) + [(Часть 2)](https://www.youtube.com/watch?v=6ikoy1SahUA&pp=0gcJCfkLAYcqIYzv)
+* [X - Phantom](https://www.youtube.com/@AlexPhantomX5): Часть [1](https://www.youtube.com/watch?v=lj-t0k4-Q5I&pp=0gcJCRMMAYcqIYzv) + [2](https://www.youtube.com/watch?v=2oYshXiP580) + [3](https://www.youtube.com/watch?v=22w433GJdYA) и [4](https://www.youtube.com/watch?v=whETxRbTtvA) (финал)
+  * Batman Forever прохождение Coop [ Hard ] (U) | Игра (SEGA Genesis, Mega Drive SMD) 1995 Стрим RUS
 
 ***
-
-
 
 ##### Прохождение: Видео:
 * Batman - The Video Game:
