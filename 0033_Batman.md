@@ -2,6 +2,9 @@
 * [Batman Part 1 [AVGN 52 - RUS RVV]](https://www.youtube.com/watch?v=s5zC5FW8Yw0) at [RVV AVGN](https://www.youtube.com/@RVVAVGN)
 * [Batman Part 2 [AVGN 53 - RUS RVV]](https://www.youtube.com/watch?v=3GCrBhg5Tzc) at [RVV AVGN](https://www.youtube.com/@RVVAVGN)
 
+***
+## (1990) [PCE] Batman
+Видео: Прохождение: YouTube: [Paradox](https://www.youtube.com/@Paradoxlivechannel): [Batman / Vigilante (PC Engine) - Прохождение (Firstrun)](https://www.youtube.com/watch?v=AH3nLWzFj5A)
 
 ***
 ## (1992) [GB] Batman: Return of the Joker 
