@@ -16,6 +16,7 @@
 * (GameFAQs): [SNES]: [Training Holograms Guide (SNES)](https://gamefaqs.gamespot.com/snes/588208-batman-forever/faqs/31828) by [Disco1960](https://gamefaqs.gamespot.com/community/Disco1960)
 
 Видео: Прохождение: SMD: YouTube
+* [HOldZan](https://www.youtube.com/@holdzansgameplay7158): [(100% secret areas & enemies), Sega Genesis, Batman. Прохождение (walkthrough)](https://www.youtube.com/watch?v=vplQWoxL1zs)
 * [Paradox](https://www.youtube.com/@Paradoxlivechannel): [Прохождение (Hard) (2 игрока) (Firstrun) (Часть 1)](https://www.youtube.com/watch?v=jgEGoAoCnVc) + [(Часть 2)](https://www.youtube.com/watch?v=6ikoy1SahUA&pp=0gcJCfkLAYcqIYzv)
 * [X - Phantom](https://www.youtube.com/@AlexPhantomX5): Часть [1](https://www.youtube.com/watch?v=lj-t0k4-Q5I&pp=0gcJCRMMAYcqIYzv) + [2](https://www.youtube.com/watch?v=2oYshXiP580) + [3](https://www.youtube.com/watch?v=22w433GJdYA) и [4](https://www.youtube.com/watch?v=whETxRbTtvA) (финал)
   * Batman Forever прохождение Coop [ Hard ] (U) | Игра (SEGA Genesis, Mega Drive SMD) 1995 Стрим RUS
