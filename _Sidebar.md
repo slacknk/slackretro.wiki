@@ -24,16 +24,21 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * Arcade: [MAME](0002_MAME)
 * ZX: [[Fuse|0002-Fuse]]
 * SNES: [Snes9x](0002-Snes9x)
-* DOS: [ScummVM](0002_ScummVM)
+* DOS: 
+  * [ScummVM](0002_ScummVM)
   * [DOSBox](0002_DOSBox)
-* SMD: [Kega-Fusion](0002-Kega-Fusion)
+* SMD: 
+  * [Kega-Fusion](0002-Kega-Fusion)
   * [Gens-GS](0002-Gens-GS)
-* GBA: [mGBA](0002-mGBA)
+* GBA: 
+  * [mGBA](0002-mGBA)
   * [VBA-M](0002-VBAM)
-* NES: [[puNES|0002_NES-puNES]]
+* NES:
+  * [[puNES|0002_NES-puNES]]
   * [[Nestopia-UE|0002_NES-Nestopia-UE]]
   * [[FCEU-X|0002_NES-FCEUX]]
-* PS1: [[PCSX-R|0002_PS1-PCSXR]]
+* PS1: 
+  * [[PCSX-R|0002_PS1-PCSXR]]
   * [[ePSXe-Lin|0002_PS1-ePSXe-Lin]]
   * [[ePSXe-Win|0002_PS1-ePSXe-Win]]
 
