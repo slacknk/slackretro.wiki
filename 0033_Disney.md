@@ -32,5 +32,20 @@ extra life and continue: [When There's Trouble You Call DW!](https://retroachiev
 >> * Megavolt - 2 Lives 
 >> * Steelbeak - 3 Lives
 
+## Gargoyles
+[MobyGames](https://www.mobygames.com/game//gargoyles) | [GameFAQs](http://www.gamefaqs.com/console/genesis/data/586203.html) | [GOG](https://www.gog.com/en/game/gargoyles_remastered)
+* Gargoyles, 1995 - SMD
+* Gargoyles Remastered, 2023 - PC, NS1, PS4, PS5, XOne, XS-X/S
+
+
+##### Видео: Прохождение: YouTube:
+
+* Gargoyles Remastered, 2023 [PC]:
+  * @[Веталь](https://www.youtube.com/@vetal911): [Проходим Gargoyles Remastered, вышедшую сегодня! PC СТРИМ](https://www.youtube.com/watch?v=lkO48b1SoSM)
+
+* Gargoyles, 1995 [SMD]:
+  * @[Forwinplay](https://www.youtube.com/@Forwinplay): [Gargoyles максимальная сложность (hard). Все секреты (all secrets)](https://www.youtube.com/watch?v=3GWHALEgr18)
+  * @[Чинджер Бгр](https://www.youtube.com/@chinger): [[SEGA] Gargoyles - Запись стрима HARD](https://www.youtube.com/watch?v=PCJay2kQMHM)
+
 
 ***
