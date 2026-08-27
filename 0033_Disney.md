@@ -2,6 +2,7 @@
 
 [
 ![alt](https://media.retroachievements.org/Images/101005.png)
+![alt](https://media.retroachievements.org/Images/049829.png)
 ![alt](https://media.retroachievements.org/Images/120851.png)
 ](https://retroachievements.org)
 
