@@ -46,7 +46,7 @@ extra life and continue: [When There's Trouble You Call DW!](https://retroachiev
 * Gargoyles, 1995 [SMD]:
   * @[Forwinplay](https://www.youtube.com/@Forwinplay): [Gargoyles максимальная сложность (hard). Все секреты (all secrets)](https://www.youtube.com/watch?v=3GWHALEgr18)
   * @[Чинджер Бгр](https://www.youtube.com/@chinger): [[SEGA] Gargoyles - Запись стрима HARD](https://www.youtube.com/watch?v=PCJay2kQMHM)
-  * @[SmokeyDF](https://www.youtube.com/@Smokey332)]: [Gargoyles [Sega MD] - Прохождение](https://www.youtube.com/watch?v=_jCv8FILapI)
+  * @[SmokeyDF](https://www.youtube.com/@Smokey332): [Gargoyles [Sega MD] - Прохождение](https://www.youtube.com/watch?v=_jCv8FILapI)
 
 
 ***
