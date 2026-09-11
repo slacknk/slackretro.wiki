@@ -93,6 +93,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Streets of Rage|0033_SoR]]
 * [Suikoden](0033_Suikoden)
 * [[Taz-Mania|0033_Taz-Mania]]
+* [Tengai Makyou](0033_Tengai-Makyou)
 * [[TMNT|0033_TMNT]]
 * [[Wild ARMs|0033_WARMs]]
 * [[Wonder Boy|0033_WB-MW]]
