@@ -77,6 +77,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Donkey Kong Country|0033_DKC]]
 * [[Doom|0033_Doom]]
 * [[Final Fantasy|0033_FF]]
+* [Ghosts 'n Goblins|0033_GG]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Grandia|0033_Grandia]]
 * [[Kunio-kun|0033_Kunio-kun]]
