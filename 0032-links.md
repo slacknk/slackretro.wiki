@@ -19,6 +19,8 @@
 * Обзоры от [Hardcore Gamer](https://hardcoregamer.com/2012/06/12/graveyard-the-adventure-of-little-ralph/7713/)
 * Обзоры от [HG101](http://www.hardcoregaming101.net/harmful-park/)
 * [The Let's Play Archive](https://lparchive.org)
+* [Sega Retro](https://segaretro.org/)
+* [SMS Power](https://www.smspower.org/)
 
 ## Databases
 * [GOG Database](https://www.gogdb.org/) (Пример: [Blasphemous](https://www.gogdb.org/product/2068474256))
