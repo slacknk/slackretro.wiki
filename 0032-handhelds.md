@@ -88,6 +88,7 @@ Knulli TrimUI Brick - [ZramSwap doesn't activate: zram kernel module missing on 
 * [Anbernic RG40XX H / Самый Оптимальный Анберник](https://www.youtube.com/watch?v=9LWAN6ug_CI) at [Бен](https://www.youtube.com/@edjka_ben)
 * [Trimui Smart Pro](https://www.youtube.com/playlist?list=PLkUhJ1PV2gxtjE7i8pbKoBy94DhsVc3s_) at [Yaranga Plus](https://www.youtube.com/@Yarangaplus)
 * [Я потратил 200.000 рублей на китайские портативки с эмуляторами](https://www.youtube.com/watch?v=0xsfPgN1r0Q) at [Restart](https://www.youtube.com/@RestartVG) + [Илья Геймер](https://www.youtube.com/@ilya_gaymer/videos)
+* [Прошивка Anbernic RG40xxH на knulli](https://www.youtube.com/watch?v=CVt49cAQhAU) at [SEGA на водянке](https://www.youtube.com/@Lexussgamer)
 * [lifeofmisha](https://www.youtube.com/@lifeofmisha_yt)
   * [Trimui Brick: (почти) монолитный кирпичик! Подробный обзор](https://www.youtube.com/watch?v=WAcZWFk0r4g)
   * [Trimui Smart Pro: моя последняя китайская портативка? Подробный обзор](https://www.youtube.com/watch?v=jh3dhxhcl3U)
