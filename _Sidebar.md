@@ -80,6 +80,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Ghosts 'n Goblins|0033_GG]]
 * [[Golden Axe|0033_Golden-Axe]]
 * [[Grandia|0033_Grandia]]
+* [Kujaku Ou](Franchise__Kujaku-Ou)
 * [[Kunio-kun|0033_Kunio-kun]]
 * [Megaten](0033_1-Megaten)
 * [[Mario|0033_Mario]]
