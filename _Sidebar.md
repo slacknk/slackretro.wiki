@@ -79,6 +79,7 @@ _**[Slackware and RetroGaming](https://github.com/slacknk/slackretro/wiki)**_
 * [[Final Fantasy|0033_FF]]
 * [[Ghosts 'n Goblins|0033_GG]]
 * [[Golden Axe|0033_Golden-Axe]]
+* [[Gradius|0033_Gradius]]
 * [[Grandia|0033_Grandia]]
 * [Kujaku Ou](Franchise__Kujaku-Ou)
 * [[Kunio-kun|0033_Kunio-kun]]
